@@ -6,31 +6,6 @@
 <form id="ckform" method="post" enctype="multipart/form-data" class="form-horizontal">
   <div class="row">
     <div class="col-sm-6" id="new-text-metadata">
-  <div id="choose-uri" class="form-group">
-    <label class="col-sm-2 control-label mandatory" for="uri">[% loc('URI') %]</label>
-    <div class="col-sm-10">
-    <input class="form-control ajax-check-uri" type="text" name="uri" id="uri" size="50"
-           value="[% processed_params.uri | html %]"
-           required />
-    <div class="check-success" style="display:none; color:green">
-      <i class="fa fa-check"></i>
-      [% loc('URI is available and valid') %]
-    </div>
-    <div class="check-failure" style="display:none">
-      <i class="fa fa-warning" style="color:red"></i>
-      <span class="check-message" style="color:red"></span>
-    </div>
-    <p class="help-block">
-      [% loc('Please set the URI you desire. Author (if present),
-        title and eventually a number if the URI already exists is
-        usually a good choice') %]
-      <br />
-      [% loc('URI should be be an ASCII string, separated by hyphens, without spaces. E.g. my-author-title-1') %]
-      <br />
-      [% loc('If you leave it blank, it will be automatically populated') %]
-    </p>
-    </div>
-  </div>
   <div id="create-block-title" class="form-group">
     <label for="title" class="col-sm-2 control-label mandatory">[% loc('Title') %]
       ([% loc('mandatory') %])
@@ -63,18 +38,6 @@
 
   [% IF f_class == 'text' %]
 
-  <div id="create-block-listtitle" class="form-group">
-    <label class="col-sm-2 control-label" for="LISTtitle">[% loc('Title for sorting') %]</label>
-    <div class="col-sm-10">
-    <input class="form-control" type="text" name="LISTtitle" id="LISTtitle"
-           maxlength="250" size="30"
-           value="[% processed_params.LISTtitle | html %]" />
-    <p class="help-block">
-      [% loc('You may want to strip the leading “A”, “An”, “The”, and so on from the title') %].
-    </p>
-    </div>
-  </div>
-
   <div id="create-block-author" class="form-group">
     <label class="col-sm-2 control-label" for="author">[% loc('Author') %]</label>
     <div class="col-sm-10">
@@ -88,6 +51,67 @@
     </p>
     </div>
   </div>
+
+  [% END %]
+
+  <div id="create-block-lang" class="form-group">
+    [% SET current_language = processed_params.lang || current_locale_code %]
+    <label class="col-sm-2 control-label" for="lang">[% loc('Language') %]</label>
+    <div class="col-sm-10">
+    <select name="lang" id="lang" class="form-control uri-maker">
+
+    [% known_langs = site.known_langs %]
+    [% FOREACH lang IN known_langs.keys.sort %]
+    <option [% IF current_language == lang %]selected="selected"[% END %]
+            value="[% lang %]">
+      [% known_langs.$lang %]
+    </option>
+    [% END %]
+    </select>
+    </div>
+  </div>
+
+  <div id="choose-uri" class="form-group">
+    <label class="col-sm-2 control-label mandatory" for="uri">[% loc('URI') %]</label>
+    <div class="col-sm-10">
+    <input class="form-control ajax-check-uri" type="text" name="uri" id="uri" size="50"
+           value="[% processed_params.uri | html %]"
+           required />
+    <div class="check-success" style="display:none; color:green">
+      <i class="fa fa-check"></i>
+      [% loc('URI is available and valid') %]
+    </div>
+    <div class="check-failure" style="display:none">
+      <i class="fa fa-warning" style="color:red"></i>
+      <span class="check-message" style="color:red"></span>
+    </div>
+    <p class="help-block">
+      [% loc('Please set the URI you desire. Author (if present),
+        title and eventually a number if the URI already exists is
+        usually a good choice') %]
+      <br />
+      [% loc('URI should be be an ASCII string, separated by hyphens, without spaces. E.g. my-author-title-1') %]
+      <br />
+      [% loc('If you leave it blank, it will be automatically populated') %]
+    </p>
+    </div>
+  </div>
+
+  [% IF f_class == 'text' %]
+
+  <div id="create-block-listtitle" class="form-group">
+    <label class="col-sm-2 control-label" for="LISTtitle">[% loc('Title for sorting') %]</label>
+    <div class="col-sm-10">
+    <input class="form-control" type="text" name="LISTtitle" id="LISTtitle"
+           maxlength="250" size="30"
+           value="[% processed_params.LISTtitle | html %]" />
+    <p class="help-block">
+      [% loc('You may want to strip the leading “A”, “An”, “The”, and so on from the title') %].
+    </p>
+    </div>
+  </div>
+
+
 
   [% FOREACH cct IN site.custom_category_types %]
     [% SET cct_name = cct.header %]
@@ -197,51 +221,9 @@
   </div>
   [% END %]
 
-  <div id="create-block-lang" class="form-group">
-    [% SET current_language = processed_params.lang || current_locale_code %]
-    <label class="col-sm-2 control-label" for="lang">[% loc('Language') %]</label>
-    <div class="col-sm-10">
-    <select name="lang" id="lang" class="form-control uri-maker">
 
-    [% known_langs = site.known_langs %]
-    [% FOREACH lang IN known_langs.keys.sort %]
-    <option [% IF current_language == lang %]selected="selected"[% END %]
-            value="[% lang %]">
-      [% known_langs.$lang %]
-    </option>
-    [% END %]
-    </select>
-    </div>
-  </div>
+  [% IF f_class == 'text' %]
 
-  [% IF site.sl_pdf %]
-    <div class="form-group">
-  <div id="create-block-slides" class="checkbox col-sm-offset-2 col-sm-10">
-    <label>
-      <input type="checkbox"
-             [% IF c.req.params.slides %]checked="checked"[% END %]
-             name="slides" value="yes"/>
-      <strong>[% loc('Produce slides.') %]</strong> [% loc('Every
-        section will generate a slide. You need to do proper
-        sectioning for this to work.') %]
-    </label>
-  </div>
-    </div>
-  [% END %]
-
-  <div id="create-block-pubdate" class="form-group">
-    <label class="col-sm-2 control-label" for="pubdate">[% loc('Publication date on this site') %]</label>
-    <div class="col-sm-10">
-    <input class="form-control" id="pubdate"
-           type="date"
-           value="[% processed_params.pubdate | html %]"
-           name="pubdate" />
-    <p class="help-block">
-      [% loc('Leave it blank if you want it published right away.') %]
-      [% loc('Set a date in the future if you want it deferred.') %]
-    </p>
-    </div>
-  </div>
   [% IF node_selections %]
     <div class="form-group">
       <label class="col-sm-2 control-label"
@@ -300,6 +282,37 @@
                name="no_muse_body" value="1"/>
         <strong>[% loc('Bibliographical entry only, no text') %]</strong>
       </label>
+    </div>
+  </div>
+
+  [% IF site.sl_pdf %]
+    <div class="form-group">
+  <div id="create-block-slides" class="checkbox col-sm-offset-2 col-sm-10">
+    <label>
+      <input type="checkbox"
+             [% IF c.req.params.slides %]checked="checked"[% END %]
+             name="slides" value="yes"/>
+      <strong>[% loc('Produce slides.') %]</strong> [% loc('Every
+        section will generate a slide. You need to do proper
+        sectioning for this to work.') %]
+    </label>
+  </div>
+    </div>
+  [% END %]
+
+  [% END %]
+
+  <div id="create-block-pubdate" class="form-group">
+    <label class="col-sm-2 control-label" for="pubdate">[% loc('Publication date on this site') %]</label>
+    <div class="col-sm-10">
+    <input class="form-control" id="pubdate"
+           type="date"
+           value="[% processed_params.pubdate | html %]"
+           name="pubdate" />
+    <p class="help-block">
+      [% loc('Leave it blank if you want it published right away.') %]
+      [% loc('Set a date in the future if you want it deferred.') %]
+    </p>
     </div>
   </div>
 
