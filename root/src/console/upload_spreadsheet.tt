@@ -23,13 +23,16 @@
   [% loc('Here you can provide a spreadsheet with your bibliographical entries. We are going to create an entry for each record. First you need to set the field names. Empty fields will be ignored.') %]
 </p>
 
+[% IF c.check_any_user_role('admin', 'root') %]
 <p>
-  [% loc('If you need more fields, please see:') %]
+  <a href="[% c.uri_for_action('/settings/categories') %]">
+    [% loc('If you need more fields, please see this page.') %]
+  </a>
 </p>
-<ul>
-  <li><a href="[% c.uri_for_action('/settings/categories') %]">[% loc('Categories') %]</a></li>
-  <li><a href="[% c.uri_for_action('/settings/annotations') %]">[% loc('Annotations') %]</a></li>
-</ul>
+[% END %]
+
+
+
 
 <p>
   [% loc('You can also download the current catalog in CSV (encoding: UTF-8, end of line: LF, separator: comma)')  %]:

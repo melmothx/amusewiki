@@ -1838,25 +1838,30 @@ sub spreadsheet_catalog_specification {
                  name => 'uri',
                  label => $lh->loc("URI"),
                  method => 'uri',
+                 priority => -10,
                 },
                 {
                  name  => 'title',
                  label => $lh->loc("Title"),
                  required => 1,
+                 priority => -9,
                 }
                 ,
                 {
                  name  => 'subtitle',
                  label => $lh->loc("Subtitle"),
+                 priority => -8,
                 },
                 {
                  name  => 'LISTtitle',
                  label => $lh->loc("Title for sorting"),
+                 priority => 95,
                 },
                 {
                  name  => 'author',
                  label => $lh->loc("Author (as displayed)"),
                  required => 1,
+                 priority => -5,
                 }
                );
     foreach my $cct (grep { $_->{active} } @{ $self->custom_category_types || [] }) {
@@ -1867,36 +1872,43 @@ sub spreadsheet_catalog_specification {
                     separator => $cct->{generate_index} ? ';' : '',
                     method => 'category_listing',
                     args => [ $cct->{name}, '; ' ],
+                    priority => $cct->{priority},
                    };
         push @list, $spec;
     }
     push @list, {
                  name  => 'date',
                  label => $lh->loc("Date of the original publication"),
+                 priority => -7
                 };
     foreach my $bi (grep { $_->{active} } @{ $self->built_in_directives_with_active_flag }) {
         push @list, {
                      name => $bi->{name},
                      label => $lh->loc($bi->{description}),
+                     priority => $bi->{priority},
                     };
     }
     push @list, {
                  name => 'source',
                  label => $lh->loc('Source'),
+                 priority => 98,
                 };
     if ($self->multilanguage) {
         push @list, {
                      name => 'uid',
                      label => $lh->loc('Text identifier (shared between translations)'),
+                     priority => 99,
                     };
     }
     push @list, {
                  name => 'lang',
                  label => $lh->loc("Language ISO code (two letters)"),
+                 priority => -5,
                 };
     push @list, {
                  name => 'notes',
                  label => $lh->loc("Additional Notes"),
+                 priority => 100,
                 };
     foreach my $annotation ($self->annotations->active_only->no_files->sorted) {
         push @list, {
@@ -1904,9 +1916,10 @@ sub spreadsheet_catalog_specification {
                      label => $lh->loc($annotation->label),
                      method => 'get_annotation_value',
                      args => [ $annotation->annotation_id ],
+                     priority => $annotation->priority,
                     };
     }
-    return \@list;
+    return [ sort { $a->{priority} <=> $b->{priority} or $a->{name} cmp $b->{name} } @list ];
 }
 
 sub generate_spreadsheet_catalog {

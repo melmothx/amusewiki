@@ -51,7 +51,7 @@
           </td>
           <td>
             <input type="number" name="category-priority-[% ct.category_type %]" style="width:70px"
-                   class="form-control" value="[% ct.priority %]" min="0" required/>
+                   class="form-control" value="[% ct.priority %]" min="0" max="90" step="1" required/>
           </td>
           <td>
             <input type="text" name="category-name_singular-[% ct.category_type %]"
@@ -110,7 +110,8 @@
           <td>
             <input type="number" name="builtin-priority-[% builtindir.name %]" required
                    style="width:70px"
-                   class="form-control" value="[% builtindir.priority %]" min="0" required/>
+                   class="form-control" value="[% builtindir.priority %]"
+                   min="0" max="90" step="1" />
           </td>
           <td>[% loc(builtindir.description) %]</td>
           <td>-</td>
@@ -159,7 +160,8 @@
             <input type="number"
                    class="form-control"
                    name="annotation-priority-[% ann.annotation_id %]"
-                   min="0" step="1"
+                   min="0" max="90"
+                   step="1"
                    required
                    value="[% ann.priority | html %]" />
           <td>
