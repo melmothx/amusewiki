@@ -3,7 +3,7 @@
 use utf8;
 use strict;
 use warnings;
-use Test::More tests => 225;
+use Test::More tests => 233;
 BEGIN { $ENV{DBIX_CONFIG_DIR} = "t" };
 use File::Spec::Functions qw/catdir catfile/;
 use lib catdir(qw/t lib/);
@@ -133,14 +133,23 @@ foreach my $t ($site->titles) {
     }
 }
 
-ok $site->edit_category_types_from_params({
-                                           create => 'pippo',
-                                           publisherx_active => 0,
-                                           publisherx_priority => 4,
-                                           publisherx_name_singular => 'P',
-                                           publisherx_name_plural => 'PP',
-                                           publisherx_assign_xapian_custom_slot => 1,
-                                          });
+{
+    my %params = (
+                  create_category => 'pippo',
+                  'edit-category-publisherx' => 1,
+                  'category-active-publisherx' => 0,
+                  'category-priority-publisherx' => 4,
+                  'category-name_singular-publisherx' => 'P',
+                  'category-name_plural-publisherx' => 'PP',
+                  'category-assign_xapian_custom_slot-publisherx' => 1,
+                 );
+    ok $site->edit_category_types_from_params(\%params);
+    $mech->get_ok('/settings/categories');
+    foreach my $k (sort keys %params) {
+        $mech->content_contains($k);
+    }
+}
+
 {
     my $cc = $site->site_category_types->find({ category_type => 'pippo' });
     ok $cc;
@@ -153,7 +162,7 @@ ok $site->edit_category_types_from_params({
     my $cc = $site->site_category_types->find({ category_type => 'publisherx' });
     ok $cc;
     ok !$cc->active;
-    is $cc->name_plural, 'PP';
+    is $cc->name_plural, 'PP' or die;
     is $cc->name_singular, 'P';
 }
 
