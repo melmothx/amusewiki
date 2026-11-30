@@ -243,15 +243,8 @@ sub newtext :Chained('root') :PathPart('new') :Args(0) {
                   aggregation_selections => \@aggs,
                  );
     }
-    my @annotations = map { $_->values_for_object } $site->annotations->active_only->public_only->sorted->all;
-    foreach my $ann (@annotations) {
-        if ($ann->{type} ne 'file') {
-            my $v = $params->{$ann->{html_form_name}};
-            $ann->{value} = $v if defined $v;
-        }
-    }
-    $c->stash(annotations => \@annotations);
     Dlog_debug { "Annotations: $_" } $c->stash->{annotations};
+    Dlog_debug { "Processed params: $_" } $c->stash->{processed_params};
 }
 
 sub text :Chained('root') :PathPart('edit') :CaptureArgs(1) {

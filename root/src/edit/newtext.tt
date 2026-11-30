@@ -113,37 +113,6 @@
 
 
 
-  [% FOREACH cct IN site.custom_category_types %]
-    [% SET cct_name = cct.header %]
-    [% IF cct.active && !cct.custom_form %]
-      <div id="create-block-[% cct_name %]" class="form-group">
-        <label class="col-sm-2 control-label" for="cct-[% cct_name %]">
-          [% IF cct.generate_index %]
-            [% loc(cct.name_plural) %]
-          [% ELSE %]
-            [% loc(cct.name_singular) %]
-          [% END %]
-        </label>
-        <div class="col-sm-10">
-        <input id="cct-[% cct_name %]" class="form-control[% IF cct.generate_index %] amwautocomplete[% END %]"
-               data-category-type="[% cct.category_type %]"
-               maxlength="250" name="[% cct_name %]"
-               value="[% processed_params.$cct_name | html %]">
-        [% IF cct.generate_index || cct.description%]
-          <p class="help-block">
-            [% IF cct.description %]
-              [% cct.description | html %]
-            [% END %]
-            [% IF cct.generate_index %]
-              [% loc('Comma or semicolon separated list') %]
-            [% END %]
-          </p>
-        [% END %]
-        </div>
-      </div>
-    [% END %]
-  [% END %]
-
   [% IF site.fixed_category_list %]
   <div id="fixed-category-choose" class="form-group">
     <label class="col-sm-2 control-label">[% loc('Categories') %]</label>
@@ -177,7 +146,9 @@
     </p>
     </div>
   </div>
-  [% FOREACH builtindir IN site.built_in_directives_with_active_flag %]
+  [% FOREACH thing IN site.categories_and_annotations %]
+    [% IF thing.is_builtin %]
+    [% SET builtindir = thing.data %]
     [% SET builtindir_name = builtindir.name %]
     [% IF builtindir.active %]
       <div class="form-group">
@@ -192,6 +163,66 @@
                value="[% processed_params.$builtindir_name | html %]" />
         </div>
       </div>
+    [% END %]
+    [% END %]
+
+    [% IF thing.is_category %]
+    [% SET cct = thing.data %]
+    [% SET cct_name = cct.header %]
+    [% IF cct.active && !cct.custom_form %]
+      <div id="create-block-[% cct_name %]" class="form-group">
+        <label class="col-sm-2 control-label" for="cct-[% cct_name %]">
+          [% IF cct.generate_index %]
+            [% loc(cct.name_plural) %]
+          [% ELSE %]
+            [% loc(cct.name_singular) %]
+          [% END %]
+        </label>
+        <div class="col-sm-10">
+        <input id="cct-[% cct_name %]" class="form-control[% IF cct.generate_index %] amwautocomplete[% END %]"
+               data-category-type="[% cct.category_type %]"
+               maxlength="250" name="[% cct_name %]"
+               value="[% processed_params.$cct_name | html %]">
+        [% IF cct.generate_index || cct.description%]
+          <p class="help-block">
+            [% IF cct.description %]
+              [% cct.description | html %]
+            [% END %]
+            [% IF cct.generate_index %]
+              [% loc('Comma or semicolon separated list') %]
+            [% END %]
+          </p>
+        [% END %]
+        </div>
+      </div>
+    [% END %]
+    [% END %]
+
+    [% IF thing.is_annotation  %]
+      [% SET annotation = thing.data %]
+      [% SET anno_name = annotation.html_form_name %]
+    [% IF annotation.active && !annotation.private %]
+      <div class="form-group">
+        <label class="col-sm-2 control-label" for="[% anno_name %]">
+          [% loc(annotation.label) %]
+        </label>
+        <div class="col-sm-10">
+          [% IF annotation.annotation_type == 'file' %]
+            <input id="[% anno_name %]"
+                   name="[% anno_name %]" type="file" />
+          [% ELSIF annotation.annotation_type == 'identifier' %]
+            <input id="[% anno_name %]"
+                   name="[% anno_name %]"
+                   class="form-control" value="[% processed_params.$anno_name | html %]" />
+          [% ELSIF annotation.annotation_type == 'text' %]
+            <textarea
+                id="[% anno_name %]"
+                name="[% anno_name %]"
+                class="form-control">[% processed_params.$anno_name | html %]</textarea>
+          [% END %]
+        </div>
+      </div>
+    [% END %]
     [% END %]
   [% END %]
 
@@ -247,29 +278,6 @@
           <option value="[% agg.value | html %]"[% IF agg.checked %] selected="selected"[% END %]>[% agg.title | html %]</option>
         [% END %]
       </select>
-      </div>
-    </div>
-  [% END %]
-
-  [% FOREACH annotation IN annotations %]
-    <div class="form-group">
-      <label class="col-sm-2 control-label" for="[% annotation.html_form_name %]">
-        [% loc(annotation.label) %]
-      </label>
-      <div class="col-sm-10">
-        [% IF annotation.type == 'file' %]
-          <input id="[% annotation.html_form_name %]"
-                 name="[% annotation.html_form_name %]" type="file" />
-        [% ELSIF annotation.type == 'identifier' %]
-          <input id="[% annotation.html_form_name %]"
-                 name="[% annotation.html_form_name %]"
-                 class="form-control" value="[% annotation.value | html %]" />
-        [% ELSIF annotation.type == 'text' %]
-          <textarea
-              id="[% annotation.html_form_name %]"
-              name="[% annotation.html_form_name %]"
-              class="form-control">[% annotation.value | html %]</textarea>
-        [% END %]
       </div>
     </div>
   [% END %]

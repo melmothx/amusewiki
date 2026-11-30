@@ -224,6 +224,25 @@ sub exposed_oai_pmh_field {
     return $hardcoded{$self->category_type};
 }
 
+sub custom_form {
+    my $self = shift;
+    if ($self->header eq 'cat') {
+        return 1;
+    }
+    else {
+        return 0;
+    }
+}
+
+sub header {
+    my $self = shift;
+    if ($self->category_type eq 'topic' and $self->site->fixed_category_list) {
+        return 'cat';
+    }
+    else {
+        return $self->header_fields->[0];
+    }
+}
 
 # You can replace this text with custom code or comments, and it will be preserved on regeneration
 __PACKAGE__->meta->make_immutable;

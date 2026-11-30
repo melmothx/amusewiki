@@ -1641,14 +1641,9 @@ sub _build_custom_category_types {
                        $ct->get_columns,
                        name => $ct->category_type,
                        fields => $ct->header_fields,
-                       header => $ct->header_fields->[0],
+                       header => $ct->header,
+                       custom_form => $ct->custom_form,
                       );
-        if ($ct->category_type eq 'topic') {
-            if ($self->fixed_category_list) {
-                $details{header} = 'cat';
-                $details{custom_form} = 1;
-            }
-        }
         push @out, \%details;
     }
     return \@out;
@@ -4882,11 +4877,19 @@ sub categories_and_annotations {
                               priority => $_->priority,
                               name => $_->category_type,
                             } } $self->site_category_types->ordered->all;
-    my @annotations = map { +{ data => $_,
-                               priority => $_->{priority},
-                               name => $_->{annotation_name},
-                               is_annotation => 1,
-                             } } $self->annotations->hri->all;
+    my @annotations;
+    foreach my $ann ($self->annotations->all) {
+        my $data = { $ann->get_columns };
+        foreach my $f (qw/html_form_name/) {
+            $data->{$f} = $ann->$f;
+        }
+        push @annotations, {
+                            data => $data,
+                            priority => $data->{priority},
+                            name => $data->{annotation_name},
+                            is_annotation => 1,
+                           };
+    }
     # Dlog_debug { "Things:  $_" } [ @builtins, @categories, @annotations ];
     return [ sort { $a->{priority} <=> $b->{priority} or $a->{name} cmp $b->{name} }
              @builtins, @categories, @annotations ];

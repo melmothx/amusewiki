@@ -8,7 +8,7 @@ BEGIN {
 };
 
 use Data::Dumper;
-use Test::More tests => 288;
+use Test::More tests => 326;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -414,7 +414,7 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
                   "annotation-annotation_type-$id" => 'identifier',
                   "annotation-label-$id" => "Label",
                   "annotation-active-$id" => 1,
-                  "annotation-private-$id" => 1,
+                  "annotation-private-$id" => 0,
                   "annotation-priority-$id" => 9,
                   "annotation-oai_pmh_field-$id" => "test",
                  );
@@ -425,10 +425,41 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
     $site->edit_annotations_from_params(\%params);
     $annotation->discard_changes;
     is $annotation->active, 1;
-    is $annotation->private, 1;
+    is $annotation->private, 0;
     is $annotation->priority, 9;
     is $annotation->label, "Label";
     is $annotation->oai_pmh_field, "test";
     is $annotation->annotation_type, "identifier";
     ok $site->annotations->find({ annotation_name => 'annotxxxx' }), "New annotation created";
+
+}
+
+{
+    $root->get_ok('/action/text/new');
+    my $content = $root->content;
+    my %submit;
+    foreach my $i (@{ $site->spreadsheet_catalog_specification }) {
+        like $content, qr{\Qname="$i->{name}"\E}, "Found $i->{name} in the page";
+        $submit{$i->{name}} = $i->{name};
+    }
+    ok $root->submit_form(with_fields => \%submit,
+                          button => 'go',
+                         ), "Submitted the form";
+    if ($root->uri->path =~ m/edit\/uri\/(\d+)/) {
+        my $revision = $site->revisions->find($1);
+        ok $revision;
+        my $muse_body = $revision->muse_body;
+        my $title = $revision->title;
+        foreach my $i (@{ $site->spreadsheet_catalog_specification }) {
+            my $h = $i->{name};
+            my $m = $i->{method};
+            next if $h eq 'uri';
+            if ($m and $m eq 'get_annotation_value') {
+                is $title->$m(@{$i->{args}}), $h;
+            }
+            else {
+                like $muse_body, qr{\Q#$h $h\E};
+            }
+        }
+    }
 }
