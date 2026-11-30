@@ -39,52 +39,52 @@
             [% END %]
           </td>
           <td>
-            <input type="checkbox" name="[% ct.category_type %]_active" value="1" [% IF ct.active %]checked="checked"[% END %] />
+            <input type="checkbox" name="category-active-[% ct.category_type %]" value="1" [% IF ct.active %]checked="checked"[% END %] />
           </td>
           <td>[% loc('No') %]</td>
           <td>[% IF ct.active %][% loc('Yes') %][% ELSE %][% loc('No') %][% END %]</td>
           <td>
-            <input type="checkbox" name="[% ct.category_type %]_generate_index" value="1" [% IF ct.generate_index %]checked="checked"[% END %] />
+            <input type="checkbox" name="category-generate_index-[% ct.category_type %]" value="1" [% IF ct.generate_index %]checked="checked"[% END %] />
           </td>
           <td>
-            <input type="checkbox" name="[% ct.category_type %]_in_colophon" value="1" [% IF ct.in_colophon %]checked="checked"[% END %] />
+            <input type="checkbox" name="category-in_colophon-[% ct.category_type %]" value="1" [% IF ct.in_colophon %]checked="checked"[% END %] />
           </td>
           <td>
-            <input type="number" name="[% ct.category_type %]_priority" style="width:70px"
+            <input type="number" name="category-priority-[% ct.category_type %]" style="width:70px"
                    class="form-control" value="[% ct.priority %]" min="0" required/>
           </td>
           <td>
-            <input type="text" name="[% ct.category_type %]_name_singular"
+            <input type="text" name="category-name_singular-[% ct.category_type %]"
                    class="form-control"
                    value="[% ct.name_singular | html %]" required/>
           </td>
           <td>
-            <input type="text" name="[% ct.category_type %]_name_plural"
+            <input type="text" name="category-name_plural-[% ct.category_type %]"
                    class="form-control"
                    value="[% ct.name_plural | html %]" required/>
           </td>
           <td>
             [% IF ct.category_type == 'topic' || ct.category_type == 'author' %]
-              <input type="checkbox" name="[% ct.category_type %]_assign_xapian_custom_slot"
+              <input type="checkbox" name="category-assign_xapian_custom_slot-[% ct.category_type %]"
                      value="1"
                      checked="checked" onclick="return false;" />
               <small>[% loc('Built-in') %]</small>
             [% ELSE %]
-              <input type="checkbox" name="[% ct.category_type %]_assign_xapian_custom_slot"
+              <input type="checkbox" name="category-assign_xapian_custom_slot-[% ct.category_type %]"
                      value="1"
                      [% IF ct.xapian_custom_slot %]checked="checked"[% END %]
               />
             [% END %]
           </td>
           <td>
-            <select name="[% ct.category_type %]_oai_pmh_field">
+            <select name="category-oai_pmh_field-[% ct.category_type %]">
               [% SET current_oai_field = ct.exposed_oai_pmh_field %]
               [% INCLUDE 'include/oai_pmh_fields.tt' %]
             </select>
           </td>
           <td>
             <textarea class="form-control"
-                      name="[% ct.category_type %]_description">[% ct.description | html %]</textarea>
+                      name="category-description-[% ct.category_type %]">[% ct.description | html %]</textarea>
           </td>
         </tr>
       [% END %]
@@ -103,12 +103,12 @@
           <td>[% loc('Yes') %]</td>
           <td>[% loc('No') %]</td>
           <td>
-            <input type="checkbox" name="active_built_in_directive_[% builtindir.name %]" value="1" [% IF builtindir.active %]checked="checked"[% END %] />
+            <input type="checkbox" name="builtin-active-[% builtindir.name %]" value="1" [% IF builtindir.active %]checked="checked"[% END %] />
           </td>
           <td>[% loc('No') %]</td>
           <td>[% loc('Built-in') %]</td>
           <td>
-            <input type="number" name="priority_built_in_directive_[% builtindir.name %]" required
+            <input type="number" name="builtin-priority-[% builtindir.name %]" required
                    style="width:70px"
                    class="form-control" value="[% builtindir.priority %]" min="0" required/>
           </td>
@@ -132,7 +132,7 @@
             [% loc('Annotation') %]
             <select class="form-control"
                     required
-                    name="annotation_type-[% ann.annotation_id %]">
+                    name="annotation-annotation_type-[% ann.annotation_id %]">
               <option value="file" [% IF ann.annotation_type == 'file' %]selected="selected"[% END %]>
                 [% loc('File') %]
               </option>
@@ -146,10 +146,10 @@
           </td>
           <td>-</td>
           <td>
-            <input type="checkbox" name="annotation_active-[% ann.annotation_id %]" value="1" [% IF ann.active %]checked="checked"[% END %] />
+            <input type="checkbox" name="annotation-active-[% ann.annotation_id %]" value="1" [% IF ann.active %]checked="checked"[% END %] />
           </td>
           <td>
-            <input type="checkbox" name="annotation_private-[% ann.annotation_id %]" value="1" [% IF ann.private %]checked="checked"[% END %] />
+            <input type="checkbox" name="annotation-private-[% ann.annotation_id %]" value="1" [% IF ann.private %]checked="checked"[% END %] />
           </td>
 
           <td>[% IF ann.active %][% loc('Yes') %][% ELSE %][% loc('No') %][% END %]</td>
@@ -158,14 +158,14 @@
           <td>
             <input type="number"
                    class="form-control"
-                   name="annotation_priority-[% ann.annotation_id %]"
+                   name="annotation-priority-[% ann.annotation_id %]"
                    min="0" step="1"
                    required
                    value="[% ann.priority | html %]" />
           <td>
             <input type="text"
                    class="form-control"
-                   name="annotation_label-[% ann.annotation_id %]"
+                   name="annotation-label-[% ann.annotation_id %]"
                    required
                    value="[% ann.label | html %]" />
           </td>
@@ -174,7 +174,7 @@
           </td>
           <td>[% loc('No') %]</td>
           <td>
-            <select name="annotation_oai_pmh_field-[% ann.annotation_id %]">
+            <select name="annotation-oai_pmh_field-[% ann.annotation_id %]">
               [% SET current_oai_field = ann.oai_pmh_field %]
               [% INCLUDE 'include/oai_pmh_fields.tt' %]
             </select>
@@ -189,6 +189,8 @@
       <tr>
         <td colspan="7">
           [% loc('Create a new category') %]
+          <br>
+          [% loc('Categories compose the headers of the muse file.') %]
           <br>
           [% loc('Please use only lowercase ASCII letters.') %]
         </td>

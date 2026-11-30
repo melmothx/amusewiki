@@ -5460,21 +5460,26 @@ sub edit_annotations_from_params {
     my ($self, $args) = @_;
     my %params = %$args;
     my $guard = $self->result_source->schema->txn_scope_guard;
-    Dlog_debug { "Annotations: $_" } \%params;
+    # Dlog_debug { "Annotations: $_" } \%params;
     my %valid_types = (qw/
                              file file
                              identifier identifier
                              text text
                          /);
+    my %numeric = (qw/active 1
+                      private 1
+                      priority 1/);
     my $changed = 0;
     foreach my $ann ($self->annotations->all) {
         my $id = $ann->annotation_id;
         if ($params{"edit-annotation-$id"}) {
-            if (my $type = $valid_types{$params{"annotation_type-$id"}}) {
+            my $passed_type = $params{"annotation-annotation_type-$id"};
+            if (my $type = $valid_types{$passed_type}) {
                 my %orig = $ann->get_columns;
-                $ann->annotation_type($type);
-                foreach my $col (qw/oai_pmh_field label priority active private/) {
-                    $ann->$col($params{"annotation_" . $col . '-' . $id} // 0);
+                foreach my $col (qw/annotation_type oai_pmh_field label priority active private/) {
+                    $ann->$col($params{join('-', annotation => $col, $id)}
+                               //
+                               ($numeric{$col} ? 0 : '' ));
                 }
                 if ($ann->is_changed) {
                     my %dirty = $ann->get_dirty_columns;
@@ -5484,7 +5489,7 @@ sub edit_annotations_from_params {
                 }
             }
             else {
-                die "Bad type " . $params{"type-$id"};
+                die "Bad annotation type: $passed_type";
             }
         }
     }
@@ -5527,29 +5532,30 @@ sub edit_category_types_from_params {
         foreach my $f (qw/active priority name_singular name_plural generate_index in_colophon
                           oai_pmh_field
                           description/) {
-            my $cgi = $code . '_' . $f;
+            my $cgi = join('-', category => $f, $code);
             if (exists $params{$cgi}) {
                 $cc->$f($params{$cgi})
             }
             elsif ($booleans{$f}) {
                 $cc->$f(0);
             }
-            if ($cc->is_changed) {
-                my %dirty = $cc->get_dirty_columns;
-                Dlog_info { "Updating $code $_" } \%dirty;
-                $cc->update;
-                if ($dirty{generate_index} or $dirty{active}) {
-                    $changed = 2;
-                }
-                else {
-                    $changed ||= 1;
-                }
+        }
+        if ($cc->is_changed) {
+            my %dirty = $cc->get_dirty_columns;
+            Dlog_info { "Updating $code $_" } \%dirty;
+            $cc->update;
+            if ($dirty{generate_index} or $dirty{active}) {
+                $changed = 2;
+            }
+            else {
+                $changed ||= 1;
             }
         }
+        #  Xapian slot
         if ($code eq 'topic' or $code eq 'author') {
-            log_debug { "Skipping built-in $code" };
+            next CATEGORY_TYPE;
         }
-        elsif ($params{$code . "_assign_xapian_custom_slot"}) {
+        elsif ($params{"category-assign_xapian_custom_slot-$code"}) {
             if ($cc->assign_xapian_custom_slot) {
                 $changed = 2;
             }
@@ -5563,12 +5569,12 @@ sub edit_category_types_from_params {
     foreach my $bir (@{ $self->built_in_directives }) {
         $existing{$bir->{name}}++;
         if ($params{"edit-builtin-" . $bir->{name}}) {
-            foreach my $prefix (qw/active priority/) {
-                my $option = $prefix . "_built_in_directive_" . $bir->{name};
-                log_debug { "Updating $option $params{$option}" };
-                my $val = $params{$option} || 0;
+            foreach my $optname (qw/active priority/) {
+                my $option = $optname . "_built_in_directive_" . $bir->{name};
+                my $val = $params{ join('-', builtin => $optname, $bir->{name}) } || 0;
                 my $existing = $self->get_option($option);
                 if (!defined($existing) or $val ne $existing) {
+                    log_debug { "Updating $option: $val" };
                     $self->site_options->update_or_create({
                                                            option_name => $option,
                                                            option_value => $val,
