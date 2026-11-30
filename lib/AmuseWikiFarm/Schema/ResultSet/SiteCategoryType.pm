@@ -25,4 +25,9 @@ sub with_index_page {
     return $self->search({ "$me.generate_index" => 1 });
 }
 
+sub hri {
+    my $self = shift;
+    return $self->search(undef, { result_class => 'DBIx::Class::ResultClass::HashRefInflator' });
+}
+
 1;

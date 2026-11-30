@@ -4852,8 +4852,31 @@ sub built_in_directives_with_active_flag {
     my @directives = @{ $self->built_in_directives };
     foreach my $i (@directives) {
         $i->{active} = $self->get_option("active_built_in_directive_" . $i->{name}) || 0;
+        $i->{priority} = $self->get_option("priority_built_in_directive_" . $i->{name}) || 5;
     }
     return \@directives;
+}
+
+sub categories_and_annotations {
+    my $self = shift;
+    my @builtins = map { +{ data => $_,
+                            is_builtin => 1,
+                            priority => $_->{priority},
+                            name => $_->{name},
+                          } } @{ $self->built_in_directives_with_active_flag };
+    my @categories = map { +{ data => $_,
+                              is_category => 1,
+                              priority => $_->priority,
+                              name => $_->category_type,
+                            } } $self->site_category_types->ordered->all;
+    my @annotations = map { +{ data => $_,
+                               priority => $_->{priority},
+                               name => $_->{annotation_name},
+                               is_annotation => 1,
+                             } } $self->annotations->hri->all;
+    # Dlog_debug { "Things:  $_" } [ @builtins, @categories, @annotations ];
+    return [ sort { $a->{priority} <=> $b->{priority} or $a->{name} cmp $b->{name} }
+             @builtins, @categories, @annotations ];
 }
 
 sub oai_pmh_fields {
@@ -5446,11 +5469,12 @@ sub edit_annotations_from_params {
     my $changed = 0;
     foreach my $ann ($self->annotations->all) {
         my $id = $ann->annotation_id;
-        if ($params{"edit-$id"}) {
+        if ($params{"edit-annotation-$id"}) {
             if (my $type = $valid_types{$params{"annotation_type-$id"}}) {
                 my %orig = $ann->get_columns;
-                foreach my $col (qw/annotation_type oai_pmh_field label priority active private/) {
-                    $ann->$col($params{$col . '-' . $id} // 0);
+                $ann->annotation_type($type);
+                foreach my $col (qw/oai_pmh_field label priority active private/) {
+                    $ann->$col($params{"annotation_" . $col . '-' . $id} // 0);
                 }
                 if ($ann->is_changed) {
                     my %dirty = $ann->get_dirty_columns;
@@ -5464,7 +5488,7 @@ sub edit_annotations_from_params {
             }
         }
     }
-    if ($params{create} and $params{create} =~ m/\A([a-z0-9]+)\z/) {
+    if ($params{create_annotation} and $params{create_annotation} =~ m/\A([a-z0-9]+)\z/) {
         my $name = $1;
         unless ($self->annotations->find({ annotation_name => $name }, { key => "site_id_annotation_name_unique" })) {
             $self->annotations->create({
@@ -5486,19 +5510,29 @@ sub edit_category_types_from_params {
     my $changed = 0;
     my $guard = $self->result_source->schema->txn_scope_guard;
     my %existing;
+    my %booleans = (
+                    active => 1,
+                    priority => 1,
+                    generate_index => 1,
+                    in_colophon => 1
+                   );
+
   CATEGORY_TYPE:
     foreach my $cc ($self->site_category_types->all) {
         $count++;
         my $code = $cc->category_type;
         $existing{code}++;
         # skip editing if not passed
-        next CATEGORY_TYPE unless exists $params{$code . "_active"};
+        next CATEGORY_TYPE unless $params{"edit-category-$code"};
         foreach my $f (qw/active priority name_singular name_plural generate_index in_colophon
                           oai_pmh_field
                           description/) {
             my $cgi = $code . '_' . $f;
             if (exists $params{$cgi}) {
                 $cc->$f($params{$cgi})
+            }
+            elsif ($booleans{$f}) {
+                $cc->$f(0);
             }
             if ($cc->is_changed) {
                 my %dirty = $cc->get_dirty_columns;
@@ -5527,28 +5561,31 @@ sub edit_category_types_from_params {
     }
     # then the built-in directives
     foreach my $bir (@{ $self->built_in_directives }) {
-        my $option = "active_built_in_directive_" . $bir->{name};
         $existing{$bir->{name}}++;
-        if (defined $params{$option}) {
-            log_debug { "Updating $option $params{$option}" };
-            my $existing = $self->get_option($option);
-            if (!defined($existing) or $existing ne $params{$option}) {
-                log_debug { "Updating $option from $existing to $params{$option}" };
-                $self->site_options->update_or_create({
-                                                       option_name => $option,
-                                                       option_value => $params{$option},
-                                                      });
-                $changed ||= 1;
+        if ($params{"edit-builtin-" . $bir->{name}}) {
+            foreach my $prefix (qw/active priority/) {
+                my $option = $prefix . "_built_in_directive_" . $bir->{name};
+                log_debug { "Updating $option $params{$option}" };
+                my $val = $params{$option} || 0;
+                my $existing = $self->get_option($option);
+                if (!defined($existing) or $val ne $existing) {
+                    $self->site_options->update_or_create({
+                                                           option_name => $option,
+                                                           option_value => $val,
+                                                          });
+                    $changed ||= 1;
+                }
             }
         }
     }
-    if ($params{create} and $params{create} =~ m/\A[a-z]{1,16}\z/ and !$existing{$params{create}}) {
+    my $create_category = $params{create_category};
+    if ($create_category and $create_category =~ m/\A[a-z]{1,16}\z/ and !$existing{$create_category}) {
         $self->site_category_types->find_or_create({
-                                                    category_type => $params{create},
+                                                    category_type => $create_category,
                                                     priority => $count + 1,
                                                     active => 1,
-                                                    name_singular => ucfirst($params{create}),
-                                                    name_plural => ucfirst($params{create} . 's'),
+                                                    name_singular => ucfirst($create_category),
+                                                    name_plural => ucfirst($create_category . 's'),
                                                     generate_index => $params{generate_index} ? 1 : 0,
                                                     in_colophon => $params{in_colophon} ? 1 : 0,
                                                    });
