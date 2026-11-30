@@ -8,7 +8,7 @@ BEGIN {
 };
 
 use Data::Dumper;
-use Test::More tests => 271;
+use Test::More tests => 288;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -401,4 +401,34 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
     $mech->get_ok('/library/pinco-pallino-annotation-test?bare=1');
     $mech->content_contains("Test-SLC");
     $mech->content_contains("666 EUR");
+}
+
+{
+    $site->edit_annotations_from_params({ create_annotation => 'annotx' });
+    my $annotation = $site->annotations->find({ annotation_name => 'annotx' });
+    ok $annotation;
+    my $id = $annotation->annotation_id;
+    my %params = (
+                  create_annotation => 'annotxxxx',
+                  "edit-annotation-$id" => 1,
+                  "annotation-annotation_type-$id" => 'identifier',
+                  "annotation-label-$id" => "Label",
+                  "annotation-active-$id" => 1,
+                  "annotation-private-$id" => 1,
+                  "annotation-priority-$id" => 9,
+                  "annotation-oai_pmh_field-$id" => "test",
+                 );
+    $root->get_ok('/settings/categories');
+    foreach my $k (sort keys %params) {
+        $root->content_contains(qq{name="$k"});
+    }
+    $site->edit_annotations_from_params(\%params);
+    $annotation->discard_changes;
+    is $annotation->active, 1;
+    is $annotation->private, 1;
+    is $annotation->priority, 9;
+    is $annotation->label, "Label";
+    is $annotation->oai_pmh_field, "test";
+    is $annotation->annotation_type, "identifier";
+    ok $site->annotations->find({ annotation_name => 'annotxxxx' }), "New annotation created";
 }

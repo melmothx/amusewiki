@@ -146,7 +146,7 @@ foreach my $t ($site->titles) {
     ok $site->edit_category_types_from_params(\%params);
     $mech->get_ok('/settings/categories');
     foreach my $k (sort keys %params) {
-        $mech->content_contains($k);
+        $mech->content_contains(qq{name="$k"});
     }
 }
 
