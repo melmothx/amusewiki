@@ -1848,71 +1848,59 @@ sub spreadsheet_catalog_specification {
                  priority => -8,
                 },
                 {
-                 name  => 'LISTtitle',
-                 label => $lh->loc("Title for sorting"),
-                 priority => 95,
-                },
-                {
                  name  => 'author',
                  label => $lh->loc("Author (as displayed)"),
                  required => 1,
                  priority => -5,
-                }
-               );
-    foreach my $cct (grep { $_->{active} } @{ $self->custom_category_types || [] }) {
-        my $spec = {
-                    name => $cct->{header},
-                    label => $cct->{generate_index} ? $lh->loc($cct->{name_plural}) : $lh->loc($cct->{name_singular}),
-                    help => $cct->{description} || '',
-                    separator => $cct->{generate_index} ? ';' : '',
-                    method => 'category_listing',
-                    args => [ $cct->{name}, '; ' ],
-                    priority => $cct->{priority},
-                   };
-        push @list, $spec;
-    }
-    push @list, {
-                 name  => 'date',
-                 label => $lh->loc("Date of the original publication"),
-                 priority => -7
-                };
-    foreach my $bi (grep { $_->{active} } @{ $self->built_in_directives_with_active_flag }) {
-        push @list, {
-                     name => $bi->{name},
-                     label => $lh->loc($bi->{description}),
-                     priority => $bi->{priority},
-                    };
-    }
-    push @list, {
-                 name => 'source',
-                 label => $lh->loc('Source'),
-                 priority => 98,
-                };
-    if ($self->multilanguage) {
-        push @list, {
-                     name => 'uid',
-                     label => $lh->loc('Text identifier (shared between translations)'),
-                     priority => 99,
-                    };
-    }
-    push @list, {
+                },
+                {
                  name => 'lang',
                  label => $lh->loc("Language ISO code (two letters)"),
                  priority => -5,
-                };
-    push @list, {
+                },
+                {
                  name => 'notes',
                  label => $lh->loc("Additional Notes"),
                  priority => 100,
-                };
-    foreach my $annotation ($self->annotations->active_only->no_files->sorted) {
-        push @list, {
-                     name => $annotation->html_form_name,
-                     label => $lh->loc($annotation->label),
-                     method => 'get_annotation_value',
-                     args => [ $annotation->annotation_id ],
-                     priority => $annotation->priority,
-                    };
+                },
+               );
+    foreach my $thing (@{ $self->categories_and_annotations }) {
+        if ($thing->{is_category}) {
+            my $cct = $thing->{data};
+            if ($cct->active) {
+                push @list, {
+                             name => $cct->header,
+                             label => $cct->generate_index ? $lh->loc($cct->name_plural) : $lh->loc($cct->name_singular),
+                             help => $cct->description || '',
+                             separator => $cct->generate_index ? ';' : '',
+                             method => 'category_listing',
+                             args => [ $cct->category_type, '; ' ],
+                             priority => $cct->priority,
+                            };
+            }
+        }
+        elsif ($thing->{is_builtin}) {
+            my $bi = $thing->{data};
+            if ($bi->{active}) {
+                push @list, {
+                             name => $bi->{name},
+                             label => $lh->loc($bi->{description}),
+                             priority => $bi->{priority},
+                            };
+            }
+        }
+        elsif ($thing->{is_annotation}) {
+            my $ann = $thing->{data};
+            if ($ann->{active}) {
+                push @list, {
+                             name => $ann->{html_form_name},
+                             label => $lh->loc($ann->{label}),
+                             method => 'get_annotation_value',
+                             args => [ $ann->{annotation_id} ],
+                             priority => $ann->{priority},
+                            };
+            }
+        }
     }
     return [ sort { $a->{priority} <=> $b->{priority} or $a->{name} cmp $b->{name} } @list ];
 }
@@ -4833,16 +4821,74 @@ sub bootstrap_alt_theme {
 
 sub built_in_directives {
     my $self = shift;
-    # loc('Copyright notice'); loc('ISBN'); loc('Series Number');
-    # loc('Series Name'); loc('Publisher'); loc('SKU'); loc('First Edition Date');
     my %builtins = (
-                    rights       => { description => 'Copyright notice',   oai_pmh_field => 'rights' },
-                    isbn         => { description => 'ISBN',               oai_pmh_field => 'isbn' },
-                    seriesnumber => { description => 'Series Number',      oai_pmh_field => '' },
-                    seriesname   => { description => 'Series Name',        oai_pmh_field => '' },
-                    publisher    => { description => 'Publisher',          oai_pmh_field => 'publisher' },
-                    sku          => { description => 'SKU',                oai_pmh_field => 'sku' },
-                    datefirst    => { description => 'First Edition Date', oai_pmh_field => '' },
+                    rights       => {
+                                     # loc('Copyright notice'),
+                                     description => 'Copyright notice',
+                                     oai_pmh_field => 'rights',
+                                    },
+                    isbn         => {
+                                     # loc('ISBN')
+                                     description => 'ISBN',
+                                     oai_pmh_field => 'isbn',
+                                    },
+                    seriesnumber => {
+                                     # loc('Series Number'),
+                                     description => 'Series Number',
+                                     oai_pmh_field => '',
+                                    },
+                    seriesname   => {
+                                     # loc('Series Name'),
+                                     description => 'Series Name',
+                                     oai_pmh_field => '',
+                                    },
+                    publisher    => {
+                                     # loc('Publisher'),
+                                     description => 'Publisher',
+                                     oai_pmh_field => 'publisher',
+                                    },
+                    sku          => {
+                                     # loc('SKU'),
+                                     description => 'SKU',
+                                     oai_pmh_field => 'sku',
+                                    },
+                    datefirst    => {
+                                     # loc('First Edition Date')
+                                     description => 'First Edition Date',
+                                     oai_pmh_field => '',
+                                    },
+                    date => {
+                             # loc('Date of the original publication')
+                             # loc('Date');
+                             help => 'Date of the original publication',
+                             description => 'Date',
+                             active_default => 1,
+                             oai_pmh_field => 'date',
+                            },
+                    LISTtitle => {
+                                  # loc('You may want to strip the leading “A”, “An”, “The”, and so on from the title')
+                                  # loc('Title for sorting'),
+                                  active_default => 1,
+                                  oai_pmh_field => '',
+                                  help => 'You may want to strip the leading “A”, “An”, “The”, and so on from the title',
+                                  description => 'Title for sorting',
+                                 },
+                    source => {
+                               # loc('Source')
+                               # loc('For texts from the internet use: Retrieved on DATE from URL')
+                               active_default => 1,
+                               oai_pmh_field => 'source',
+                               help => 'For texts from the internet use: Retrieved on DATE from URL',
+                               description => 'Source',
+                              },
+                    uid => {
+                            # loc('Unique ID')
+                            # loc('This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string) on two different texts, they will appear as the same text in different languages.'
+                            active_default => $self->multilanguage ? 1 : 0,
+                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string) on two different texts, they will appear as the same text in different languages.',
+                            description => 'Unique ID',
+                            oai_pmh_field => '',
+                           },
                    );
     my %oai_pmh_descs = map { $_->{field} => $_->{desc} } @{ $self->oai_pmh_field_descriptions };
     my @out;
@@ -4859,7 +4905,7 @@ sub built_in_directives_with_active_flag {
     my $self = shift;
     my @directives = @{ $self->built_in_directives };
     foreach my $i (@directives) {
-        $i->{active} = $self->get_option("active_built_in_directive_" . $i->{name}) || 0;
+        $i->{active} = $self->get_option("active_built_in_directive_" . $i->{name}) // $i->{active_default} // 0;
         $i->{priority} = $self->get_option("priority_built_in_directive_" . $i->{name}) || 5;
     }
     return \@directives;

@@ -99,20 +99,6 @@
 
   [% IF f_class == 'text' %]
 
-  <div id="create-block-listtitle" class="form-group">
-    <label class="col-sm-2 control-label" for="LISTtitle">[% loc('Title for sorting') %]</label>
-    <div class="col-sm-10">
-    <input class="form-control" type="text" name="LISTtitle" id="LISTtitle"
-           maxlength="250" size="30"
-           value="[% processed_params.LISTtitle | html %]" />
-    <p class="help-block">
-      [% loc('You may want to strip the leading “A”, “An”, “The”, and so on from the title') %].
-    </p>
-    </div>
-  </div>
-
-
-
   [% IF site.fixed_category_list %]
   <div id="fixed-category-choose" class="form-group">
     <label class="col-sm-2 control-label">[% loc('Categories') %]</label>
@@ -132,20 +118,6 @@
   </div>
   [% END %]
 
-  <div id="create-block-date" class="form-group">
-    <label class="col-sm-2 control-label"
-           for="date">[% loc('Date') %]</label>
-    <div class="col-sm-10">
-    <input class="form-control" id="date"
-           size="50"
-           maxlength="250"
-           name="date"
-           value="[% processed_params.date | html %]" />
-    <p class="help-block">
-      [% loc('Date of the original publication') %]
-    </p>
-    </div>
-  </div>
   [% FOREACH thing IN site.categories_and_annotations %]
     [% IF thing.is_builtin %]
     [% SET builtindir = thing.data %]
@@ -161,6 +133,11 @@
                maxlength="250"
                name="[% builtindir_name %]"
                value="[% processed_params.$builtindir_name | html %]" />
+        [% IF builtindir.help %]
+          <p class="help-block">
+            [% loc(builtindir.help) %]
+          </p>
+        [% END %]
         </div>
       </div>
     [% END %]
@@ -225,35 +202,6 @@
     [% END %]
     [% END %]
   [% END %]
-
-  <div id="create-block-source" class="form-group">
-    <label class="col-sm-2 control-label" for="source">[% loc('Source') %]</label>
-    <div class="col-sm-10">
-    <input class="form-control" id="source" size="50" maxlength="250"
-               name="source" value="[% processed_params.source | html %]" />
-    <p class="help-block">
-      [% loc('For texts from the internet use') %]:
-      <code>[% loc('Retrieved on DATE from URL') %]</code>.
-    </p>
-    </div>
-  </div>
-  [% END %]
-
-  [% IF site.multilanguage %]
-  <div id="create-block-uid" class="form-group">
-    <label class="col-sm-2 control-label" for="text-uid">[% loc('Unique ID') %]</label>
-    <div class="col-sm-10">
-    <input class="form-control" name="uid" id="text-uid" type="text"
-           value="[% c.req.params.uid | html %]" />
-    <p class="help-block">
-      [% loc('This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string) on two different texts, they will appear as the same text in different languages.') %]
-    </p>
-    </div>
-  </div>
-  [% END %]
-
-
-  [% IF f_class == 'text' %]
 
   [% IF node_selections %]
     <div class="form-group">
