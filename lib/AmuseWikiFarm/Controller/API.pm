@@ -238,12 +238,7 @@ sub latest :Chained('api') :PathPart('latest') :Args {
                                       title
                                       subtitle
                                       lang
-                                      date
-                                      notes
-                                      source
-                                      list_title
                                       author
-                                      uid
                                       attach
                                       pubdate
                                       status
@@ -252,7 +247,7 @@ sub latest :Chained('api') :PathPart('latest') :Args {
                                       teaser
                                       uri
                                      /,
-                                   (map { $_->{name} } @{ $site->built_in_directives })
+                                   (map { $_->{title_accessor} } @{ $site->built_in_directives })
                                   ],
                        prefetch => [
                                     'muse_headers',
