@@ -238,6 +238,7 @@ sub latest :Chained('api') :PathPart('latest') :Args {
                                       title
                                       subtitle
                                       lang
+                                      notes
                                       author
                                       attach
                                       pubdate
