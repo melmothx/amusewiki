@@ -141,9 +141,6 @@ sub populate_preamble :Chained('match') :PathPart('') :CaptureArgs(0) {
     my $text = $c->stash->{text};
     my $site = $c->stash->{site};
     my $current_uri = $text->full_uri;
-    $c->stash(
-              text_display_categories => $text->display_categories
-             );
     my $rs = $text->children_texts;
     if (my $parent = $text->parent_text) {
         if ($parent->is_published or
@@ -178,19 +175,62 @@ sub populate_preamble :Chained('match') :PathPart('') :CaptureArgs(0) {
         }
         $c->stash(text_display_children => \@out);
     }
+    my @display_categories = @{$text->display_categories};
+    $c->stash(text_display_categories => \@display_categories);
+    my %categories = map { $_->{code} => $_ } @display_categories;
 
     my $ann_rs = $site->annotations->active_only;
     unless ($c->user_exists) {
         $ann_rs = $ann_rs->public_only;
     }
     # same in Controller::Aggregation::populate_annotations
-    my @annotations;
+    my %annotations;
+    my $uri_maker = sub { $c->uri_for($_[0])->as_string };
+    my @annotation_list;
     foreach my $ann ($ann_rs->sorted->all) {
-        push @annotations, $ann->values_for_object($text, sub { $c->uri_for($_[0])->as_string });
+        my $v = $ann->values_for_object($text, $uri_maker);
+        $annotations{$ann->annotation_name} = $v;
+        push @annotation_list, $v;
     }
-    Dlog_debug { "Annotations are  $_"  } \@annotations;
-    $c->stash(annotations => \@annotations) if @annotations;
+    $c->stash(annotations => \@annotation_list);
+    my @metadata;
+    # get the sorted categories, builtin and annotations
+    foreach my $thing (@{ $site->categories_and_annotations }) {
+        my $data = delete $thing->{data};
+        if ($thing->{is_annotation}) {
+            if (my $got = $annotations{$thing->{name}}) {
+                if ($got->{html}) {
+                    $thing->{metadata} = $got;
+                    push @metadata, $thing;
+                }
+            }
+        }
+        elsif ($thing->{is_category}) {
+            if (my $got = $categories{$thing->{name}}) {
+                $thing->{metadata} = $got;
+                push @metadata, $thing;
+            }
+        }
+        elsif ($thing->{is_builtin}) {
+            if ($data->{show_in_preamble}) {
+                if (my $accessor = $data->{title_accessor}) {
+                    # this is already escaped
+                    my $value = $text->$accessor;
+                    if (defined $value and length($value)) {
+                        $thing->{metadata} = {
+                                              html_value => $value,
+                                              description => $data->{description},
+                                              name => $data->{name},
+                                             };
+                        push @metadata, $thing;
+                    }
+                }
+            }
+        }
+    }
+    Dlog_debug { "All metadata are $_" } \@metadata;
     $c->stash(
+              text_metadata => \@metadata,
               collections => [ $text->nodes->sorted->hri->all ],
               aggregations => [ map { $_->final_data } $text->aggregations->sorted->all ],
              );

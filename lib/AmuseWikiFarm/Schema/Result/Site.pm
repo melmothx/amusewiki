@@ -4880,6 +4880,7 @@ sub built_in_directives {
                                   help => 'You may want to strip the leading “A”, “An”, “The”, and so on from the title',
                                   description => 'Title for sorting',
                                   title_accessor => 'list_title',
+                                  show_in_preamble => 0,
                                  },
                     source => {
                                # loc('Source')
@@ -4896,12 +4897,14 @@ sub built_in_directives {
                             help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string) on two different texts, they will appear as the same text in different languages.',
                             description => 'Unique ID',
                             oai_pmh_field => '',
+                            show_in_preamble => 0,
                            },
                    );
     my %oai_pmh_descs = map { $_->{field} => $_->{desc} } @{ $self->oai_pmh_field_descriptions };
     my @out;
     foreach my $f (sort keys %builtins) {
         my $bi = $builtins{$f};
+        $bi->{show_in_preamble} //= 1;
         $bi->{name} = $f;
         $bi->{title_accessor} ||= $f;
         $bi->{oai_pmh_field_desc} = $oai_pmh_descs{$bi->{oai_pmh_field}} || '';
