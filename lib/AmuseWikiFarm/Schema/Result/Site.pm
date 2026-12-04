@@ -2073,17 +2073,24 @@ sub import_text_from_html_params {
     open (my $fh, '>:encoding(utf-8)', $file) or die "Couldn't open $file $!";
 
     my %done;
-    foreach my $directive (qw/title subtitle author LISTtitle SORTauthors
-                              SORTtopics date uid cat
+    my %normalized = map { lc($_) => $_ } keys %$params;
+    foreach my $directive (qw/title
+                              subtitle
+                              author
                               slides
-                              source lang pubdate
+                              lang
+                              pubdate
                              /,
                            (map { $_->{name} }   @{ $self->built_in_directives }),
-                           (map { $_->{header} } @{ $self->custom_category_types || [] }),
+                           (map { @{$_->{fields}} } @{ $self->custom_category_types }),
                           ) {
-        $self->_add_directive($fh, $directive, $params->{$directive}) unless $done{$directive};
-        # avoid duplicate if the custom category overrides the built-in
-        $done{$directive}++
+        # use the capitalization from the parameters, it's case
+        # insensitive anyway, but we keep the backcompatibility
+        if (my $passed = $normalized{lc($directive)}) {
+            $self->_add_directive($fh, $passed, $params->{$passed}) unless $done{$directive};
+            # avoid duplicate if the custom category overrides the built-in
+            $done{$directive}++
+        }
     }
     # add the notes
     foreach my $field (qw/notes teaser/) {
@@ -4872,6 +4879,7 @@ sub built_in_directives {
                                   oai_pmh_field => '',
                                   help => 'You may want to strip the leading “A”, “An”, “The”, and so on from the title',
                                   description => 'Title for sorting',
+                                  title_accessor => 'list_title',
                                  },
                     source => {
                                # loc('Source')
