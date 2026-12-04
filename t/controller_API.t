@@ -3,7 +3,7 @@ use strict;
 use warnings;
 BEGIN { $ENV{DBIX_CONFIG_DIR} = "t" };
 
-use Test::More tests => 44;
+use Test::More tests => 45;
 
 use Test::WWW::Mechanize::Catalyst;
 use AmuseWikiFarm::Utils::Amuse qw/from_json/;
@@ -57,6 +57,7 @@ $mech->get_ok("/api/latest");
 $mech->content_contains(q{"category_id"});
 $mech->content_contains(q{"title_categories"});
 $mech->content_contains(q{"uri"});
+$mech->content_contains(q{"notes"});
 
 $mech->get_ok("/api/get-generated-uri?title=pizza_test");
 $mech->content_contains(q{"pizza-test"});
