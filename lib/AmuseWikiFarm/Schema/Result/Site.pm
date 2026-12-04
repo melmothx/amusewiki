@@ -4904,6 +4904,7 @@ sub built_in_directives {
     foreach my $f (sort keys %builtins) {
         my $bi = $builtins{$f};
         $bi->{name} = $f;
+        $bi->{title_accessor} ||= $f;
         $bi->{oai_pmh_field_desc} = $oai_pmh_descs{$bi->{oai_pmh_field}} || '';
         push @out, $bi;
     }
