@@ -228,17 +228,21 @@ foreach my $text ($site->titles) {
     $mech->get_ok($preview);
     my $preview_html = $mech->content;
     foreach my $f (@indexed) {
-        like $preview_html, qr{<a class="cf-preview-target-url".*?>\&lt\;1\Q$f\E\&gt\;</a>};
+        like $preview_html, qr{<a\s+
+                               href="https://0cc0.amusewiki.org/category/\Q$f\E/\w+"
+                               \s+
+                               class="text-\Q$f\E-item">\&lt\;1\Q$f\E\&gt\;</a>}x;
     }
     foreach my $f (@not_indexed) {
-        like $preview_html, qr{<span class="cf-preview-target-html">\&lt\;1\Q$f\E\&gt\;\; \&lt\;\Q2$f\E\&gt\;</span>};
+        like $preview_html, qr{<span class="text-cf-\Q$f\E-html">\&lt\;1\Q$f\E\&gt\;\; \&lt\;\Q2$f\E\&gt\;</span>};
     }
     $rev->commit_version;
     my $uri = $rev->publish_text;
     $mech->get_ok($uri . '?bare=1');
+    diag $mech->uri;
     my $final_html = $mech->content;
-    diag $final_html;
     foreach my $f (@indexed) {
+        diag "Checking $f";
         like $final_html, qr{<a .*?class="text-\Q$f\Es-item">\&lt\;1\Q$f\E\&gt\;</a>};
         like $final_html, qr{<a .*?class="text-\Q$f\Es-item">\&lt\;2\Q$f\E\&gt\;</a>};
         $mech->get_ok("/category/$f");
@@ -280,13 +284,14 @@ foreach my $text ($site->titles) {
     $mech->get_ok($uri . '?bare=1');
     my $updated_final_html = $mech->content;
     foreach my $f (@indexed, @not_indexed) {
+        diag "Testing $f on " . $mech->uri;
         like $updated_final_html, qr{<a .*?class="text-\Q$f\Es-item">\&lt\;1\Q$f\E\&gt\;</a>};
         like $updated_final_html, qr{<a .*?class="text-\Q$f\Es-item">\&lt\;2\Q$f\E\&gt\;</a>};
     }
     $mech->get_ok($preview);
     my $updated_preview_html = $mech->content;
     foreach my $f (@indexed, @not_indexed) {
-        like $updated_preview_html, qr{<a class="cf-preview-target-url".*?>\&lt\;1\Q$f\E\&gt\;</a>};
+        like $updated_preview_html, qr{<a href=".*?/category/\Q$f\E/(\w+)" class="text-\Q$f\E-item".*?>\&lt\;1\Q$f\E\&gt\;</a>};
         $mech->get_ok("/category/$f");
     }
     $site->site_category_types->search({ category_type => [ @indexed, @not_indexed ] })
