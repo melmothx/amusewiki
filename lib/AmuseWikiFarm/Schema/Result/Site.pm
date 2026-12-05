@@ -4943,6 +4943,7 @@ sub categories_and_annotations {
             $data->{$f} = $ann->$f;
         }
         push @annotations, {
+                            object => $ann,
                             data => $data,
                             priority => $data->{priority},
                             name => $data->{annotation_name},

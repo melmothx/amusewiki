@@ -116,9 +116,7 @@ requires 'Locale::PO';
 
 requires 'Spreadsheet::ParseXLSX';
 requires 'Spreadsheet::ParseExcel';
-requires 'Text::CVS';
-requires 'File::BOM';
-requires 'Encode::Detect';
+requires 'Text::CSV';
 
 test_requires 'Test::More' => '0.88';
 test_requires 'CAM::PDF';

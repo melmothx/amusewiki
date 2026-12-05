@@ -441,7 +441,11 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
     foreach my $i (@{ $site->spreadsheet_catalog_specification }) {
         like $content, qr{\Qname="$i->{name}"\E}, "Found $i->{name} in the page";
         $submit{$i->{name}} = $i->{name};
+        if ($i->{name} =~ m/^annotation-file-/) {
+            $submit{$i->{name}} = 't/files/shot.pdf';
+        }
     }
+    diag $content;
     ok $root->submit_form(with_fields => \%submit,
                           button => 'go',
                          ), "Submitted the form";
@@ -455,7 +459,13 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
             my $m = $i->{method};
             next if $h eq 'uri';
             if ($m and $m eq 'get_annotation_value') {
-                is $title->$m(@{$i->{args}}), $h;
+                my $val = $title->$m(@{$i->{args}});
+                if ($h =~ m/^annotation-file/) {
+                    $mech->get_ok('/' . $val);
+                }
+                else {
+                    is $val, $h, "Found the $h annotation";
+                }
             }
             else {
                 like $muse_body, qr{\Q#$h $h\E};

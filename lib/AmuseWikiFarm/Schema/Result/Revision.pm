@@ -1000,6 +1000,83 @@ sub document_html_headers {
     return $header;
 }
 
+sub text_metadata {
+    my ($self, $opts) = @_;
+    my $uri_maker = $opts->{uri_maker} || sub { return $_[0] };
+    my $site = $self->site;
+    my $ctypes = $site->custom_category_types;
+    my $parsed = muse_file_info($self->f_full_path_name,
+                                $self->working_dir,
+                                {
+                                 skip_path_checking => 1,
+                                 category_types => $ctypes,
+                                 category_uri_use_unicode => $site->category_uri_use_unicode,
+                                });
+    my %category_types = map { $_->{category_type} => $_ } @$ctypes;
+    my @cats = @{ $parsed->{parsed_categories} || [] };
+    Dlog_debug { "text metadata: $_" } +{ ctypes => $ctypes, cats => \@cats };
+    my $headers = $self->document_html_headers;
+    my @metadata;
+    foreach my $thing (@{ $site->categories_and_annotations }) {
+        my $data = delete $thing->{data};
+        if ($thing->{is_annotation}) {
+            if (my $ann = delete $thing->{object}) {
+                if (my $v = $ann->values_for_object($self->title, $uri_maker)) {
+                    if ($v->{html}) {
+                        $thing->{metadata} = $v;
+                        push @metadata, $thing;
+                    }
+                }
+            }
+        }
+        elsif ($thing->{is_builtin}) {
+            if (my $accessor = $data->{title_accessor}) {
+                my $value = $headers->{$accessor};
+                if (defined $value and length($value)) {
+                    $thing->{metadata} = {
+                                          html_value => $value,
+                                          description => $data->{description},
+                                          name => $data->{name},
+                                         };
+                    push @metadata, $thing;
+                }
+            }
+        }
+        elsif ($thing->{is_category}) {
+            Dlog_debug { "Cat: $_" } $thing;
+            if (my $ctype = $category_types{$thing->{name}}) {
+                Dlog_debug { "Ctype: $_" } $ctype;
+                next unless $ctype->{active};
+                if ($ctype->{generate_index}) {
+                    if (my @found = grep { $_->{type} eq $ctype->{name} } @cats) {
+                        Dlog_debug { $_ } \@found;
+                        foreach my $f (@found) {
+                            $f->{uri} = sprintf('/category/%s/%s', $ctype->{category_type}, $f->{uri});
+                        }
+                        $thing->{metadata} = {
+                                              identifier => $ctype->{category_type},
+                                              entries => \@found, # name and uri
+                                              title => @found > 1 ? $ctype->{name_plural} : $ctype->{name_singular},
+                                             };
+                        push @metadata, $thing;
+                    }
+                }
+                else {
+                    if (my $html = $headers->{$ctype->{category_type}}) {
+                        $thing->{metadata} = {
+                                              identifier => $ctype->{category_type},
+                                              title => $ctype->{name_singular},
+                                              html_value => $html,
+                                             };
+                        push @metadata, $thing;
+                    }
+                }
+            }
+        }
+    }
+    return \@metadata;
+}
+
 sub document_preview_fields {
     my $self = shift;
     my $site = $self->site;
