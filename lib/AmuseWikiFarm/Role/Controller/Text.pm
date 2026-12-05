@@ -192,7 +192,7 @@ sub populate_preamble :Chained('match') :PathPart('') :CaptureArgs(0) {
         $annotations{$ann->annotation_name} = $v;
         push @annotation_list, $v;
     }
-    $c->stash(annotations => \@annotation_list);
+    $c->stash(annotations => \@annotation_list) if @annotation_list;
     my @metadata;
     # get the sorted categories, builtin and annotations
     foreach my $thing (@{ $site->categories_and_annotations }) {

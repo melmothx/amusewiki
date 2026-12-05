@@ -12,70 +12,8 @@
     </div>
     [% END %]
     [% END %]
-    <div id="texttitle">
-      <span id="texttitle-label">
-        <strong>[% loc('Title') %]:</strong>
-      </span>
-      [% text.title %]
-    </div>
-    [% IF text.subtitle %]
-    <div id="textsubtitle">
-      <span id="textsubtitle-label">
-        <strong>[% loc('Subtitle') %]:</strong>
-      </span>
-      [% text.subtitle %]
-    </div>
-    [% END %]
 
-    [% FOREACH thing IN text_metadata %]
-    [% IF thing.is_category %]
-      [% SET ctype = thing.metadata %]
-      <div id="[% ctype.identifier %]">
-      <span id="[% ctype.identifier %]-label">
-        <strong>[% loc(ctype.title) %]:</strong>
-      </span>
-      [% IF ctype.entries %]
-        [% FOREACH ccat IN ctype.entries -%]
-        <a href="[% c.uri_for(ccat.uri) %]" class="text-[% ctype.identifier %]-item">[%- lh.site_loc_html(ccat.name) -%]</a>[% UNLESS loop.last %],[% END %]
-        [% END %]
-      [% ELSE %]
-        <span class="text-cf-[% ctype.identifier %]-html">[% ctype.html_value %]</span>
-      [% END %]
-      </div>
-    [% END %]
-
-    [% IF thing.is_builtin %]
-       [% SET builtin = thing.metadata %]
-        <div id="preamble[% builtin.name %]">
-          <span id="preamble[% builtin.name %]-label">
-            <strong>[% loc(builtin.description) %]:</strong>
-            [% builtin.html_value %]
-          </span>
-        </div>
-    [% END %]
-
-    [% IF thing.is_annotation %]
-      [% SET annotation = thing.metadata %]
-        [% IF annotation.html %]
-          <div
-              [% IF annotation.private %]
-                  class="text-annotation text-muted" title="[% loc('Private') %]"
-              [% ELSE %]
-                  class="text-annotation"
-              [% END %]
-          >
-            <strong>[% lh.site_loc_html(annotation.label) %]:</strong>
-            [% IF annotation.url %]
-              <a href="[% annotation.url %]">[% loc('Download') %]</a>
-            [% ELSE %]
-            <span>
-              [% annotation.html %]
-            </span>
-            [% END %]
-          </div>
-        [% END %]
-    [% END %]
-    [% END  %]
+    [% INCLUDE 'include/text-metadata.tt' %]
 
     [% IF text_display_parent %]
       <div id="text_display_parent">
@@ -100,16 +38,6 @@
     [% END %]
     [% END %]
     [% END %]
-
-    [% IF text.notes %]
-    <div id="preamblenotes">
-      <span id="preamblenotes-label">
-        <strong>[% loc('Notes') %]:</strong>
-      </span>
-      [% text.notes %]
-    </div>
-    [% END %]
-
 
     [% SET text_mirror_source = text.mirror_source_landing_page %]
     [% IF text_mirror_source %]

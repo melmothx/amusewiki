@@ -105,8 +105,6 @@ Build-Depends-Indep: libbytes-random-secure-perl,
  libspreadsheet-parseexcel-perl,
  libspreadsheet-parsexlsx-perl,
  libtext-csv-perl,
- libfile-bom-perl,
- libencode-detect-perl,
  amusewiki-texlive
 Standards-Version: 4.5.1
 Homepage: https://amusewiki.org
@@ -214,8 +212,6 @@ Depends: ${misc:Depends}, ${perl:Depends},
  libspreadsheet-parseexcel-perl,
  libspreadsheet-parsexlsx-perl,
  libtext-csv-perl,
- libfile-bom-perl,
- libencode-detect-perl,
  amusewiki-texlive
 Recommends: amusewiki-extra-fonts
 Description: library-oriented wiki engine, publishing and authoring platform
