@@ -6,6 +6,8 @@
               </div>
           <form name="annotate" action="[% c.uri_for_action('annotate/title', text.id) %]"
                 method="POST"
+                class="inline-preamble-editor"
+                id="annotation-editor"
                 enctype="multipart/form-data">
             <table class="table table-striped table-bordered">
               [% FOREACH annotation IN annotations %]

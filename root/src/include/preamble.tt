@@ -57,11 +57,12 @@
     [% END %]
     [% # this is triggered only if there's an user %]
     [% IF annotation_editor %]
-      <div id="edit-annotation" class="collapse" style="margin-top: 20px">
+      <div id="edit-annotation" style="display:none; margin-top: 20px">
         [% IF site_has_collections %]
           <div class="panel panel-default">
             <div class="panel-body">
               <form id="inline_collection_editor"
+                    class="inline-preamble-editor"
                     name="collection-editor" action="[% c.uri_for_action('nodes/title', text.id) %]"
                     method="POST">
                 <div class="text-center">
@@ -115,6 +116,7 @@
           <div class="panel panel-default">
             <div class="panel-body">
               <form name="aggregate" id="inline_aggregation_editor"
+                    class="inline-preamble-editor"
                     action="[% c.uri_for_action('aggregation/title', text.id) %]"
                     method="POST">
                 <div class="text-center">
@@ -229,7 +231,6 @@
       [% IF annotation_editor %]
         <span id="text-annotation-button">
           <a href="#edit-annotation"
-             data-toggle="collapse"
           /><span class="fa fa-pencil-square fa-2x fa-border"
                   aria-hidden="true"
                   title="[% loc('Annotations, collections, aggregations') %]"
@@ -327,7 +328,8 @@
                      $('#annotation-editor-aggregations').children().remove();
                      var dropdown = $('<select>',
                                       { "name": "add_aggregation_id",
-                                        "class": "form-control"
+                                        "class": "form-control",
+                                        "style": "width: 100%",
                                       });
                      dropdown.append($('<option>', { "value": "" }).text('--------------'));
                      for (var i = 0; i < data.length; i++) {
@@ -344,7 +346,8 @@
                      $('#collection-editor').children().remove();
                      var dropdown = $('<select>', {
                          "name": "add_node_id",
-                         "class": "form-control"
+                         "class": "form-control",
+                         "style": "width: 100%",
                      });
                      dropdown.append($('<option>', { "value": "" }).text('--------------'));
                      for (var i = 0; i < data.length; i++) {
@@ -359,3 +362,17 @@
      });
     </script>
   [% END %]
+  <script>
+   $('#text-annotation-button a').on('click', function() {
+       $('#edit-annotation').toggle('slow');
+       $('.inline-preamble-editor button').prop('disabled', false);
+   });
+   $('.inline-preamble-editor').on('input', function() {
+       const id = $(this).attr('id');
+       $('.inline-preamble-editor').each(function() {
+           if ($(this).attr('id') !== id) {
+               $(this).find('button').prop('disabled', true);
+           }
+       });
+   });
+  </script>
