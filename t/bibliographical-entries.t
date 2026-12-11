@@ -8,7 +8,7 @@ BEGIN {
     $ENV{EMAIL_SENDER_TRANSPORT} = 'Test';
 };
 
-use Test::More tests => 54;
+use Test::More tests => 62;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -150,4 +150,25 @@ foreach my $ext (qw/csv xls xlsx/) {
     foreach my $str (@expected) {
         $mech->content_contains($str);
     }
+}
+{
+    $mech->get_ok('/login');
+    ok $mech->submit_form(with_fields => { __auth_user => 'root', __auth_pass => 'root' }), "Logged in";
+    $mech->get_ok('/action/text/new');
+    $mech->submit_form(with_fields => {
+                                       title => 'this is another test',
+                                       no_muse_body => 1,
+                                       attachment => 't/files/big.jpeg'
+                                      },
+                       button => 'go',
+                      );
+    like $mech->uri, qr{/tasks/status/\d+};
+    while (my $j = $site->jobs->dequeue) {
+        $j->dispatch_job;
+        diag $j->logs;
+    }
+    $mech->get_ok('/library/this-is-another-test?bare=1');
+    $mech->content_contains('/attachments/show/t-i-this-is-another-test-1.jpg/edit');
+    $mech->get_ok('/library/this-is-another-test.muse');
+    $mech->content_contains('#ATTACH t-i-this-is-another-test-1.jpg');
 }

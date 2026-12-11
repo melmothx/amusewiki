@@ -2102,6 +2102,20 @@ sub import_text_from_html_params {
     if (my $colophon = $self->_autocreate_colophon($params)) {
         $self->_add_directive($fh, colophon => $colophon);
     }
+    if ($params->{attachments} and ref($params->{attachments}) eq 'ARRAY' ) {
+        my @attachments;
+        foreach my $attachment (@{ $params->{attachments} }) {
+            if (-f $attachment) {
+                my $outcome = $revision->add_attachment($attachment);
+                if ($outcome->{attachment}) {
+                    push @attachments, $outcome->{attachment};
+                }
+            }
+        }
+        if (@attachments) {
+            $self->_add_directive($fh, ATTACH => join(' ', @attachments));
+        }
+    }
     # separator
     print $fh "\n";
 

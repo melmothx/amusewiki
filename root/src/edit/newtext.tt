@@ -256,6 +256,15 @@
     </div>
   [% END %]
 
+  <div id="create-block-attachment" class="form-group">
+    <label class="col-sm-2 control-label" for="attachment">
+      [% loc('Attachment') %]
+    </label>
+    <div class="col-sm-10">
+      <input id="attachment" type="file" name="attachment" />
+    </div>
+  </div>
+
   [% END %]
 
   <div id="create-block-pubdate" class="form-group">
