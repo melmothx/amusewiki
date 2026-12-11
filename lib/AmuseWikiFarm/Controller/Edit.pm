@@ -85,6 +85,17 @@ sub newtext :Chained('root') :PathPart('new') :Args(0) {
             delete $params->{fileupload};
         }
 
+        # usually we have just one though. Revome any eventual param
+        $params->{attachments} = [];
+        foreach my $attachment ($c->request->upload('attachment')) {
+            my $mime_type = AmuseWikiFarm::Utils::Amuse::mimetype($attachment->tempname);
+            my $allowed = $site->allowed_binary_uploads(restricted => !$c->user_exists);
+            if ($allowed->{$mime_type}) {
+                push @{$params->{attachments}}, $attachment->tempname;
+            }
+        }
+        Dlog_debug { "Attachments are $_ " } $params->{attachments};
+
         if (my $fixed_cats = $site->list_fixed_categories) {
             my @out;
             foreach my $cat (@$fixed_cats) {
