@@ -44,8 +44,7 @@ sub list_custom_formats :Chained('settings') :PathPart('formats') :CaptureArgs(0
     }
     push @{$c->stash->{breadcrumbs}}, {
                                        uri => $c->uri_for_action('/settings/formats'),
-                                       label => $c->loc('Custom formats for [_1]',
-                                                        $c->stash->{site}->canonical),
+                                       label => $c->loc('Custom formats'),
                                       };
 }
 
@@ -75,7 +74,7 @@ sub formats :Chained('list_custom_formats') :PathPart('') :Args(0) {
               format_list => \@list,
               f_priority_values => [1..50],
               create_url => $c->uri_for_action('/settings/create_format'),
-              page_title => $c->loc('Custom formats for [_1]', $c->stash->{site}->canonical),
+              page_title => $c->loc('Custom formats'),
              );
 }
 
@@ -220,7 +219,7 @@ sub list_categories :Chained('settings') :PathPart('categories') :CaptureArgs(0)
 sub categories :Chained('list_categories') :PathPart('') :Args(0) {
     my ($self, $c) = @_;
     my $site = $c->stash->{site};
-    my $page_title = $c->loc('Category types for [_1]', $site->canonical);
+    my $page_title = $c->loc('Metadata definitions');
     push @{$c->stash->{breadcrumbs}}, {
                                        uri => $c->uri_for_action('/settings/categories'),
                                        label => $page_title,
