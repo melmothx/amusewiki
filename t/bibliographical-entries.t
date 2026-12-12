@@ -128,9 +128,9 @@ foreach my $ext (qw/csv xls xlsx/) {
         $rev->edit("#attach $got->{attachment}\n" . $rev->muse_body);
         $rev->commit_version;
         $rev->publish_text;
-        # attachment without a description won't get the entry
         push @lacking, map { $t3->full_uri . $_ } ('.tex', '.epub', '.muse', '.zip');
-        push @lacking, $t3->discard_changes->attachments->first->full_uri;
+        # even attachment without a description will get the entry
+        push @expected, $t3->discard_changes->attachments->first->full_uri;
     }
     $bulk = $csx->create_revisions_from_file($file,
                                              {
