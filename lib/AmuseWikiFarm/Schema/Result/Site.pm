@@ -3395,6 +3395,7 @@ sub update_from_params_restricted {
                         ssl_cert          => 'value_or_empty',
                         ssl_ca_cert       => 'value_or_empty',
                         binary_upload_max_size_in_mega => 'value',
+                        mail_from => 'value_or_empty',
                        );
     my $abort;
     foreach my $value (keys %fixed_values) {
