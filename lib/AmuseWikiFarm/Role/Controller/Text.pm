@@ -228,7 +228,7 @@ sub populate_preamble :Chained('match') :PathPart('') :CaptureArgs(0) {
             }
         }
     }
-    Dlog_debug { "All metadata are $_" } \@metadata;
+    # Dlog_debug { "All metadata are $_" } \@metadata;
     $c->stash(
               text_metadata => \@metadata,
               collections => [ $text->nodes->sorted->hri->all ],
@@ -279,7 +279,7 @@ sub text :Chained('populate_preamble') :PathPart('') :Args(0) {
                 push @out, { separator => 1 } if @attachments;
             }
         }
-        Dlog_debug { "PDFs: $_" } \@out;
+        # Dlog_debug { "PDFs: $_" } \@out;
         $c->stash(attached_pdfs => \@out,
                   attached_pdfs_gallery => $is_gallery);
     }

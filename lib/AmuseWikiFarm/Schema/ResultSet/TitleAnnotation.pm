@@ -39,4 +39,13 @@ sub by_type {
                          });
 }
 
+sub with_exposed_oai_pmh_field {
+    my $self = shift;
+    my $me = $self->current_source_alias;
+    return $self->search({ "annotation.oai_pmh_field" => { '!=' => '' } },
+                         {
+                          prefetch => [qw/annotation/],
+                         });
+}
+
 1;
