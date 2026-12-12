@@ -540,13 +540,13 @@
                 <li>
                   <a href="[% c.uri_for_action('/settings/formats') %]">
                     <span class="fa fa-book fa-fw" aria-hidden="true"></span>
-                    [% loc('Custom formats for [_1]', site.canonical) %]
+                    [% loc('Custom formats') %]
                   </a>
                 </li>
                 <li>
                   <a href="[% c.uri_for_action('/settings/categories') %]">
                     <span class="fa fa-cogs fa-fw" aria-hidden="true"></span>
-                    [% loc('Category types for [_1]', site.canonical) %]
+                    [% loc('Metadata definitions') %]
                   </a>
                 </li>
                 <li>
