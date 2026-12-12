@@ -3,7 +3,7 @@
 use strict;
 use warnings;
 use utf8;
-use Test::More tests => 63;
+use Test::More tests => 65;
 BEGIN { $ENV{DBIX_CONFIG_DIR} = "t" };
 
 use File::Spec::Functions qw/catfile catdir/;
@@ -70,7 +70,6 @@ my %old = map { $_ => ($site->$_ || '') } qw/magic_answer
                                              siteslogan
                                              logo
                                              mail_notify
-                                             mail_from
                                              sitegroup
                                              ttdir
                                              canonical
@@ -112,6 +111,7 @@ my @restricted = (qw/active
                      secure_site
                      secure_site_only
                      acme_certificate
+                     mail_from
                      ssl_key
                      ssl_chained_cert
                      ssl_cert
