@@ -60,7 +60,15 @@
           [%- END -%]</textarea>
         </div>
     </div>
-
+    <div class="form-group">
+      <label for="mail_from" class="col-sm-3 control-label">
+        [% loc('Site mail (From field)') %]
+      </label>
+      <div class="col-sm-9">
+        <input type="email"  name="mail_from" id="mail_from"
+               class="form-control email" value="[% esite.mail_from | html %]" />
+      </div>
+    </div>
     <div class="form-group">
       <label for="binary_upload_max_size_in_mega" class="col-sm-3 control-label">
         [% loc('Max size for uploads in Mb') %]
@@ -510,16 +518,6 @@ kpsewhich mylogo.pdf
         <textarea name="mail_notify" id="mail_notify"
                   rows="1"
                   class="form-control">[% esite.mail_notify | html %]</textarea>
-      </div>
-    </div>
-
-    <div class="form-group">
-      <label for="mail_from" class="col-sm-6 control-label">
-        [% loc('Site mail (From field)') %]
-      </label>
-      <div class="col-sm-6">
-        <input type="email"  name="mail_from" id="mail_from"
-               class="form-control email" value="[% esite.mail_from | html %]" />
       </div>
     </div>
 
