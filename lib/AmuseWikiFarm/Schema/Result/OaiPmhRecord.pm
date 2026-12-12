@@ -456,7 +456,8 @@ sub marc21_record {
                     }
                 }
             }
-            foreach my $attachment ($title->attachments->public_only->with_descriptions->all) {
+            # also add the attachments
+            foreach my $attachment ($title->attachments->public_only->all) {
                 foreach my $r ($attachment->oai_pmh_records->not_deleted) {
                     push @{ $rec{full_uri} }, {
                                                u => $base_url . $r->identifier,
@@ -466,19 +467,16 @@ sub marc21_record {
                 }
             }
         }
-
       ANNOTATION:
-        foreach my $ann ($title->title_annotations->public->by_type([qw/text identifier/])) {
+        foreach my $ann ($title->title_annotations->public->with_exposed_oai_pmh_field) {
             my $annotation = $ann->annotation;
-            my $annotation_name = $annotation->annotation_name;
-            my $annotation_value = $ann->annotation_value;
-            next ANNOTATION unless length($annotation_value);
             if (my $oai_field = $annotation->exposed_oai_pmh_field) {
-                $rec{$oai_field} ||= [];
-                push @{$rec{$oai_field}}, $annotation_value;
-            }
-            else {
-                push @{$rec{description}}, $annotation->label . ": " . $annotation_value;
+                my $values = $annotation->values_for_object($title, sub { $base_url . $_[0] });
+                my $got = $values->{url} || $values->{value};
+                if (length $got) {
+                    $rec{$oai_field} ||= [];
+                    push @{$rec{$oai_field}}, $got;
+                }
             }
         }
         my @aggregations;
