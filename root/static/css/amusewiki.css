@@ -175,6 +175,10 @@ img.text-cover-preview {
     max-width: 250px;
 }
 
+img.text-cover-img-mini-no-teaser {
+    height: 80px;
+}
+
 img.text-cover-img-mini {
     max-width: 150px;
     padding: 10px;
