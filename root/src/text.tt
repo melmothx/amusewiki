@@ -65,10 +65,18 @@
   [% ELSE %]
   <div id="htmltextbody">
     [% IF text.valid_cover %]
+    [% IF text.has_text_body %]
     <div id="text-cover-img-container">
       <img id="text-cover-img" src="[% text.valid_cover %]" alt="[% text.valid_cover %]"
            class="img img-responsive" />
     </div>
+    [% ELSE %]
+      <div class="text-center">
+        <img id="text-cover-img" src="[% text.valid_cover %]" alt="[% text.valid_cover %]"
+             style="display:inline-block"
+             class="img img-responsive center-block" />
+      </div>
+    [% END %]
     [% END %]
     [% IF text.is_deferred && text.teaser %]
     <div class="teaser-when-deferred">
