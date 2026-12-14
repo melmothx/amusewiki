@@ -5019,6 +5019,7 @@ sub oai_pmh_field_descriptions {
             { field => 'rights', desc => 'Rights' },
             { field => 'trade_price_value', desc => 'Trade Price Value' },
             { field => 'trade_price_currency', desc => 'Trade Price Currency' },
+            { field => 'full_uri', desc => 'Download Link' },
            ];
 }
 
