@@ -32,7 +32,12 @@
       <a href="[% c.uri_for(text.full_uri) %]">
         <img src="[% c.uri_for(text.cover_small_uri) %]"
              alt="[% text.valid_cover %]"
-             class="text-cover-img-mini img-thumbnail" />
+             [% IF text.teaser %]
+             class="text-cover-img-mini img-thumbnail"
+             [% ELSE %]
+             class="text-cover-img-mini-no-teaser"
+             [% END %]
+        />
       </a>
     [% END %]
     </div>
@@ -62,7 +67,11 @@
       [% END %]
       <span class="amw-read-more-link pull-right">
         <a href="[% c.uri_for(text.full_uri) %]">
+          [% IF text.text_qualification == 'metadata_only' %]
+          [% loc('View all the details') %]
+          [% ELSE %]
           [% loc('Read the whole text...') %]
+          [% END %]
         </a>
         [% PROCESS show_page_nums %]
       </span>
