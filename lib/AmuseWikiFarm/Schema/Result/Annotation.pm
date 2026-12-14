@@ -338,9 +338,15 @@ sub values_for_object {
 sub _validate_file {
     my ($self, $raw) = @_;
     log_debug { "File is $raw (not validated)" };
+    my $site = $self->site;
+    my $adir = $site->annotations_directory;
+    unless ($raw and $raw =~ m{\A\Q$adir\E[a-z0-9/-]+\.[a-z]+\z}) {
+        log_info { "Invalid file found in the raw: $raw under " . $site->repo_root };
+        return undef;
+    }
     my $value;
     try {
-        my $repo_root = Path::Tiny::path($self->site->repo_root)->realpath;
+        my $repo_root = Path::Tiny::path($site->repo_root)->realpath;
         my $file = Path::Tiny::path($repo_root, $raw)->realpath;
         if ($file->exists) {
             # realpaths already resolved above
