@@ -472,8 +472,17 @@ sub marc21_record {
             my $annotation = $ann->annotation;
             if (my $oai_field = $annotation->exposed_oai_pmh_field) {
                 my $values = $annotation->values_for_object($title, sub { $base_url . $_[0] });
-                my $got = $values->{url} || $values->{value};
+                # Dlog_debug { "Annotations: $_" } $values;
+                my $got = $values->{value};
                 if (length $got) {
+                    if ($oai_field eq 'full_uri') {
+                        next ANNOTATION unless $values->{url};
+                        $got = {
+                                u => $values->{url},
+                                q => '',
+                                y => $values->{label} || '',
+                               };
+                    }
                     $rec{$oai_field} ||= [];
                     push @{$rec{$oai_field}}, $got;
                 }

@@ -8,7 +8,7 @@ BEGIN {
 };
 
 use Data::Dumper;
-use Test::More tests => 330;
+use Test::More tests => 333;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -92,6 +92,7 @@ foreach my $type (qw/identifier text file/) {
                                           label => ucfirst($type),
                                           annotation_name => $type,
                                           annotation_type => $type,
+                                          oai_pmh_field => $type eq 'file' ? 'full_uri' : 'description',
                                          });
     $annotation_types{$type} = $ann;
 }
@@ -143,6 +144,18 @@ foreach my $title ($site->titles->all) {
     $root->get_ok($title->full_uri);
     $root->content_contains('Identifier Test x');
     $root->content_contains('Text Test x');
+
+    $mech->get('/oai-pmh?verb=GetRecord&metadataPrefix=marc21&identifier=oai:0annotate0.amusewiki.org:' .
+               $title->full_uri);
+    my $oai_pmh_response = $mech->content;
+    if ($oai_pmh_response =~ m{https://0annotate0.amusewiki.org(/annotation/download/.*?)</subfield>}) {
+        my $annotation_file = $1;
+        $mech->get_ok($annotation_file, "Checked $annotation_file");
+    }
+    else {
+        die "No annotation download in $oai_pmh_response";
+    }
+
 
     foreach my $aoi ($title->oai_pmh_records) {
         my (@relevant) = grep { $_->[0] =~ m/dc:(identifier|description)/ } @{$aoi->dublin_core_record};
