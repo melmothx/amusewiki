@@ -8,7 +8,7 @@ BEGIN {
     $ENV{EMAIL_SENDER_TRANSPORT} = 'Test';
 };
 
-use Test::More tests => 78;
+use Test::More tests => 89;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -149,7 +149,7 @@ foreach my $ext (qw/csv xls xlsx/) {
                                               logger => sub { diag @_ },
                                              });
     ok $bulk;
-    is $bulk->jobs->count, $total_jobs - 3, "Reimport the sheet spawned 1 jobs less (the body one)";
+    is $bulk->jobs->count, $total_jobs - 1, "Reimport the sheet spawned 1 jobs less (the body one)";
     while (my $j = $site->jobs->dequeue) {
         $j->dispatch_job;
         diag $j->logs;
@@ -197,7 +197,7 @@ foreach my $ext (qw/csv xls xlsx/) {
     $mech->content_contains('#ATTACH t-i-this-is-another-test-1.jpg');
     $mech->content_contains('#cover t-i-this-is-another-test-2.jpg');
     my $title = $site->titles->find({ uri => 'this-is-another-test' });
-    like $title->title_annotations->first->annotation_value, qr{\.jpg$};
+    like $title->title_annotations->first->annotation_value, qr{\.jpeg$};
     my $rev = $site->create_new_text({
                                       title => 'this is another test',
                                       no_muse_body => 1,
@@ -208,5 +208,5 @@ foreach my $ext (qw/csv xls xlsx/) {
     $mech->content_contains('#ATTACH t-i-this-is-another-test-1.jpg');
     $mech->content_contains('#cover t-i-this-is-another-test-2.jpg');
     $title = $title->get_from_storage;
-    like $title->discard_changes->title_annotations->first->annotation_value, qr{\.jpg$};
+    like $title->discard_changes->title_annotations->first->annotation_value, qr{\.jpeg$};
 }

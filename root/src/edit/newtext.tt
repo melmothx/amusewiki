@@ -269,6 +269,15 @@
       <input id="attachment" type="file" name="attachment" />
     </div>
   </div>
+  <div id="create-block-coverfile" class="form-group">
+    <label class="col-sm-2 control-label" for="coverfile">
+      [% loc('Cover') %]
+    </label>
+    <div class="col-sm-10">
+      <input id="coverfile" type="file" name="coverfile" />
+    </div>
+  </div>
+
 
   [% END %]
 
