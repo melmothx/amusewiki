@@ -2102,18 +2102,25 @@ sub import_text_from_html_params {
     if (my $colophon = $self->_autocreate_colophon($params)) {
         $self->_add_directive($fh, colophon => $colophon);
     }
-    if ($params->{attachments} and ref($params->{attachments}) eq 'ARRAY' ) {
-        my @attachments;
-        foreach my $attachment (@{ $params->{attachments} }) {
-            if (-f $attachment) {
-                my $outcome = $revision->add_attachment($attachment);
-                if ($outcome->{attachment}) {
-                    push @attachments, $outcome->{attachment};
+    foreach my $param_name (qw/attachment coverfile/) {
+        if ($params->{$param_name} and ref($params->{$param_name}) eq 'ARRAY' ) {
+            my @attachments;
+            foreach my $attachment (@{ $params->{$param_name} }) {
+                if (-f $attachment) {
+                    my $outcome = $revision->add_attachment($attachment);
+                    if ($outcome->{attachment}) {
+                        push @attachments, $outcome->{attachment};
+                    }
                 }
             }
-        }
-        if (@attachments) {
-            $self->_add_directive($fh, ATTACH => join(' ', @attachments));
+            if (@attachments) {
+                if ($param_name eq 'coverfile') {
+                    $self->_add_directive($fh, cover => $attachments[0]);
+                }
+                elsif ($param_name eq 'attachment') {
+                    $self->_add_directive($fh, ATTACH => join(' ', @attachments));
+                }
+            }
         }
     }
     # separator
