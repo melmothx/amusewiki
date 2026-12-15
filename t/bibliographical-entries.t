@@ -8,7 +8,7 @@ BEGIN {
     $ENV{EMAIL_SENDER_TRANSPORT} = 'Test';
 };
 
-use Test::More tests => 62;
+use Test::More tests => 78;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -132,33 +132,57 @@ foreach my $ext (qw/csv xls xlsx/) {
         # even attachment without a description will get the entry
         push @expected, $t3->discard_changes->attachments->first->full_uri;
     }
-    $bulk = $csx->create_revisions_from_file($file,
-                                             {
-                                              logger => sub { diag @_ },
-                                             });
-    ok $bulk;
-    is $bulk->jobs->count, $total_jobs - 3, "Reimport the sheet spawned 3 jobs less";
     while (my $j = $site->jobs->dequeue) {
         $j->dispatch_job;
         diag $j->logs;
     }
     $mech->get_ok('/oai-pmh?verb=ListRecords&metadataPrefix=marc21&set=web');
-    diag $mech->content;
+    my $content = $mech->content;
     foreach my $str (@lacking) {
-        $mech->content_lacks($str);
+        unlike $content, qr{\Q$str\E}, "$str not present before sheet reimport" or die;
     }
     foreach my $str (@expected) {
-        $mech->content_contains($str);
+        like $content, qr{\Q$str\E}, "$str is present before sheet reimport" or die;
+    }
+    $bulk = $csx->create_revisions_from_file($file,
+                                             {
+                                              logger => sub { diag @_ },
+                                             });
+    ok $bulk;
+    is $bulk->jobs->count, $total_jobs - 3, "Reimport the sheet spawned 1 jobs less (the body one)";
+    while (my $j = $site->jobs->dequeue) {
+        $j->dispatch_job;
+        diag $j->logs;
+    }
+    $mech->get_ok('/oai-pmh?verb=ListRecords&metadataPrefix=marc21&set=web');
+    $content = $mech->content;
+    foreach my $str (@lacking) {
+        unlike $content, qr{\Q$str\E}, "$str not present";
+    }
+    foreach my $str (@expected) {
+        like $content, qr{\Q$str\E}, "$str is present";
     }
 }
 {
     $mech->get_ok('/login');
+    # create a file annotation.
+
+    my $annotation = $site->annotations->create({
+                                                 annotation_name => 'blob',
+                                                 annotation_type => 'file',
+                                                 active => 1,
+                                                });
+    ok $annotation->discard_changes->active;
+    ok !$annotation->private;
     ok $mech->submit_form(with_fields => { __auth_user => 'root', __auth_pass => 'root' }), "Logged in";
     $mech->get_ok('/action/text/new');
+    $mech->content_contains('name="' . $annotation->html_form_name);
     $mech->submit_form(with_fields => {
                                        title => 'this is another test',
                                        no_muse_body => 1,
-                                       attachment => 't/files/big.jpeg'
+                                       attachment => 't/files/big.jpeg',
+                                       coverfile => 't/files/big.jpeg',
+                                       $annotation->html_form_name => 't/files/big.jpeg',
                                       },
                        button => 'go',
                       );
@@ -171,4 +195,18 @@ foreach my $ext (qw/csv xls xlsx/) {
     $mech->content_contains('/attachments/show/t-i-this-is-another-test-1.jpg/edit');
     $mech->get_ok('/library/this-is-another-test.muse');
     $mech->content_contains('#ATTACH t-i-this-is-another-test-1.jpg');
+    $mech->content_contains('#cover t-i-this-is-another-test-2.jpg');
+    my $title = $site->titles->find({ uri => 'this-is-another-test' });
+    like $title->title_annotations->first->annotation_value, qr{\.jpg$};
+    my $rev = $site->create_new_text({
+                                      title => 'this is another test',
+                                      no_muse_body => 1,
+                                     }, 'text');
+    $rev->commit_version;
+    $rev->publish_text;
+    $mech->get_ok('/library/this-is-another-test.muse');
+    $mech->content_contains('#ATTACH t-i-this-is-another-test-1.jpg');
+    $mech->content_contains('#cover t-i-this-is-another-test-2.jpg');
+    $title = $title->get_from_storage;
+    like $title->discard_changes->title_annotations->first->annotation_value, qr{\.jpg$};
 }
