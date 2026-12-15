@@ -40,8 +40,16 @@ sub get_records {
         $_->{column} = $_->{name} for @$specification;
     }
     my %map;
+  SPEC:
     foreach my $spec (@$specification) {
         if (my $mapped = $spec->{column}) {
+            if ($spec->{is_annotation}
+                and $spec->{data}
+                and $spec->{data}->{annotation_type}
+                and $spec->{data}->{annotation_type} eq 'file') {
+                # skip the files, we can't really updload them with CSV
+                next SPEC;
+            }
             $map{$mapped} ||= [];
             push @{$map{$mapped}}, $spec->{name};
         }

@@ -1804,11 +1804,27 @@ sub create_new_text {
     # and store it in the params
     $params->{uri} = $uri;
 
+    delete $params->{$_} for (qw/_saved__cover _saved__ATTACH _saved__annotation_files/);
+
     if (my $existing_title = $self->titles->find({ uri => $uri, f_class => $f_class })) {
         # loc("Such URI already exists");
         # allow pure metadata overwriting here
-        if (!$existing_title->has_text_body and !$existing_title->attachments->count and $params->{no_muse_body}) {
+        if (!$existing_title->has_text_body and $params->{no_muse_body}) {
             log_info { "$f_class $uri already exists, removing"};
+            # this will *not* nuke aggregation links, but it's going
+            # to remove collections, so pass them again.
+            $params->{node_id} = [ map { $_->node_id } $existing_title->nodes->all ];
+            $params->{_saved__cover} = $existing_title->cover;
+            $params->{_saved__ATTACH} = $existing_title->attach;
+            $params->{_saved__annotation_files} = [];
+            foreach my $ta ($existing_title->title_annotations->all) {
+                if ($ta->annotation->annotation_type eq 'file') {
+                    push @{ $params->{saved__annotation_files} }, {
+                                                                   annotation_id => $ta->annotation_id,
+                                                                   annotation_value => $ta->annotation_value,
+                                                                  };
+                }
+            }
             $existing_title->delete;
         }
         else {
@@ -2048,6 +2064,13 @@ sub import_text_from_html_params {
         }
     }
     $created->annotate($annotation_updates) if $annotation_updates;
+    # the files didn't go away hopefully, so just restore the db records with annotation id and annotation value
+    if ($params->{saved__annotation_files}) {
+        foreach my $i (@{$params->{saved__annotation_files}}) {
+            Dlog_info { "Restoring annotation files $_" } $i;
+            $created->title_annotations->find_or_create($i);
+        }
+    }
 
     # title->can_spawn_revision will return false, so we have to force
     my $revision = $created->new_revision('force');
@@ -2090,6 +2113,13 @@ sub import_text_from_html_params {
             $self->_add_directive($fh, $passed, $params->{$passed}) unless $done{$directive};
             # avoid duplicate if the custom category overrides the built-in
             $done{$directive}++
+        }
+    }
+    foreach my $field (qw/cover ATTACH/) {
+        # restore saved__cover saved__attach
+        if (my $got = $params->{"_saved__$field"}) {
+            log_info { "Restoring $field $got" };
+            $self->_add_directive($fh, $field, $got);
         }
     }
     # add the notes
