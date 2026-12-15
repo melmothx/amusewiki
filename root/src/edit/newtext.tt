@@ -160,10 +160,15 @@
                data-category-type="[% cct.category_type %]"
                maxlength="250" name="[% cct_name %]"
                value="[% processed_params.$cct_name | html %]">
-        [% IF cct.generate_index || cct.description%]
+        [% IF cct.generate_index || cct.description %]
           <p class="help-block">
+            [% IF cct_name == 'authors' %]
+              [% loc('If not set, the author display is used instead.') %]
+              <br>
+            [% END %]
             [% IF cct.description %]
               [% cct.description | html %]
+              <br>
             [% END %]
             [% IF cct.generate_index %]
               [% loc('Comma or semicolon separated list') %]
