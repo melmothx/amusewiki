@@ -826,13 +826,11 @@ sub get_annotation_value {
     return '' unless $annotation_id;
     my $val = '';
     # same as above
-    foreach my $ta ($self->title_annotations->all) {
-        if ($ta->annotation_id == $annotation_id) {
-            my $aval = $ta->annotation_value;
-            if (defined $aval) {
-                $val = $aval;
-            }
-        }
+    if (my $ta = $self->title_annotations->search({ annotation_id => $annotation_id })->first) {
+        my $values = $ta->annotation->values_for_object($self, sub {
+                                                            $self->site->canonical_url . $_[0],
+                                                        });
+        return $values->{url} // $values->{value} // '';
     }
     return $val;
 }
