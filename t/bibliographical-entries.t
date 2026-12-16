@@ -8,7 +8,7 @@ BEGIN {
     $ENV{EMAIL_SENDER_TRANSPORT} = 'Test';
 };
 
-use Test::More tests => 89;
+use Test::More tests => 95;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -166,7 +166,12 @@ foreach my $ext (qw/csv xls xlsx/) {
 {
     $mech->get_ok('/login');
     # create a file annotation.
-
+    my $node = $site->nodes->create({ uri => 'test' });
+    my $agg = $site->create_aggregation({
+                                         aggregation_name => 'Test',
+                                         aggregation_uri => 'test me',
+                                         titles => [ 'this-is-another-test' ],
+                                        });
     my $annotation = $site->annotations->create({
                                                  annotation_name => 'blob',
                                                  annotation_type => 'file',
@@ -183,6 +188,7 @@ foreach my $ext (qw/csv xls xlsx/) {
                                        attachment => 't/files/big.jpeg',
                                        coverfile => 't/files/big.jpeg',
                                        $annotation->html_form_name => 't/files/big.jpeg',
+                                       node_id => $node->node_id,
                                       },
                        button => 'go',
                       );
@@ -197,9 +203,14 @@ foreach my $ext (qw/csv xls xlsx/) {
     $mech->content_contains('#ATTACH t-i-this-is-another-test-1.jpg');
     $mech->content_contains('#cover t-i-this-is-another-test-2.jpg');
     my $title = $site->titles->find({ uri => 'this-is-another-test' });
-    like $title->title_annotations->first->annotation_value, qr{\.jpeg$};
+    is $title->nodes->count, 1;
+    is $title->aggregations->count, 1;
+    ok !$title->isbn;
+    like $title->title_annotations->first->annotation_value,
+      qr{annotations/blob/text/this-is-another-test.jpe?g};
     my $rev = $site->create_new_text({
                                       title => 'this is another test',
+                                      isbn => '12341234',
                                       no_muse_body => 1,
                                      }, 'text');
     $rev->commit_version;
@@ -208,5 +219,9 @@ foreach my $ext (qw/csv xls xlsx/) {
     $mech->content_contains('#ATTACH t-i-this-is-another-test-1.jpg');
     $mech->content_contains('#cover t-i-this-is-another-test-2.jpg');
     $title = $title->get_from_storage;
-    like $title->discard_changes->title_annotations->first->annotation_value, qr{\.jpeg$};
+    like $title->discard_changes->title_annotations->first->annotation_value,
+      qr{annotations/blob/text/this-is-another-test.jpe?g};
+    is $title->nodes->count, 1;
+    is $title->aggregations->count, 1;
+    is $title->isbn, '12341234';
 }

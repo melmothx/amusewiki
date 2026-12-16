@@ -8,7 +8,7 @@ BEGIN {
 };
 
 use Data::Dumper;
-use Test::More tests => 333;
+use Test::More tests => 335;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -475,7 +475,7 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
                 my $val = $title->$m(@{$i->{args}});
                 if ($h =~ m/^annotation-file/) {
                     my $path = path($site->repo_root, $val);
-                    ok $path->exists, "Found $path file in repo root";
+                    ok $root->get_ok($val, "$val accessible from the web");
                 }
                 else {
                     is $val, $h, "Found the $h annotation";
