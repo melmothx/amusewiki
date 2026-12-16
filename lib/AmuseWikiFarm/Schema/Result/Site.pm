@@ -1819,10 +1819,10 @@ sub create_new_text {
             $params->{_saved__annotation_files} = [];
             foreach my $ta ($existing_title->title_annotations->all) {
                 if ($ta->annotation->annotation_type eq 'file') {
-                    push @{ $params->{saved__annotation_files} }, {
-                                                                   annotation_id => $ta->annotation_id,
-                                                                   annotation_value => $ta->annotation_value,
-                                                                  };
+                    push @{ $params->{_saved__annotation_files} }, {
+                                                                    annotation_id => $ta->annotation_id,
+                                                                    annotation_value => $ta->annotation_value,
+                                                                   };
                 }
             }
             $existing_title->delete;
@@ -2065,8 +2065,8 @@ sub import_text_from_html_params {
     }
     $created->annotate($annotation_updates) if $annotation_updates;
     # the files didn't go away hopefully, so just restore the db records with annotation id and annotation value
-    if ($params->{saved__annotation_files}) {
-        foreach my $i (@{$params->{saved__annotation_files}}) {
+    if (my $saved = delete $params->{_saved__annotation_files}) {
+        foreach my $i (@$saved) {
             Dlog_info { "Restoring annotation files $_" } $i;
             $created->title_annotations->find_or_create($i);
         }
@@ -2117,7 +2117,7 @@ sub import_text_from_html_params {
     }
     foreach my $field (qw/cover ATTACH/) {
         # restore saved__cover saved__attach
-        if (my $got = $params->{"_saved__$field"}) {
+        if (my $got = delete $params->{"_saved__$field"}) {
             log_info { "Restoring $field $got" };
             $self->_add_directive($fh, $field, $got);
         }
