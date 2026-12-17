@@ -449,8 +449,12 @@ sub upload_spreadsheet :Chained('root') :PathPart('upload-catalog-spreadsheet') 
 
 sub download_spreadsheet :Chained('root') :PathPart('download-catalog-spreadsheet') :Args(0) {
     my ($self, $c) = @_;
-    my $file = $c->stash->{site}->generate_spreadsheet_catalog;
+    my $site = $c->stash->{site};
+    my $file = $site->generate_spreadsheet_catalog;
     $c->response->content_type('text/csv');
+    my $filename = join('-', catalog => $site->id, DateTime->now->iso8601);
+    $filename =~ s/\W/-/g;
+    $c->response->headers->header('Content-Disposition', "attachment; filename=$filename.csv");
     $c->response->body($file->slurp_utf8);
 }
 
