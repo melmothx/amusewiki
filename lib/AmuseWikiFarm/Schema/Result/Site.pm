@@ -5006,57 +5006,51 @@ sub categories_and_annotations {
              @builtins, @categories, @annotations ];
 }
 
+sub oai_pmh_field_specifications {
+    my @all = (
+               { desc => 'Contributor',             spec => [ contributor => '720', '0', '0', qw/a e/], },
+               { desc => 'General Note (Coverage)', spec => [ coverage    => '500', ' ', ' ', 'a' ], },
+               { desc => 'Creator',                 spec => [ creator     => '100', ' ', ' ', qw/a e/], },
+               { desc => 'Publication Place',       spec => [ pub_place   => '260', ' ', ' ', 'a' ], },
+               { desc => 'Publisher',               spec => [ publisher   => '260', ' ', ' ', 'b' ], },
+               { desc => 'Date',                    spec => [ date        => '260', ' ', ' ', 'c' ], },
+               { desc => '',                        spec => [ date        => '363', ' ', ' ', 'i' ], },
+               { desc => 'Description',             spec => [ description => '520', ' ', ' ', 'a' ], },
+               { desc => 'SKU',                     spec => [ sku         => '024', '8', ' ', 'a' ], },
+               { desc => 'Language',                spec => [ language    => '546', ' ', ' ', 'a' ], },
+               { desc => 'Relation',                spec => [ relation    => '787', '0', ' ', 'n' ], },
+               { desc => 'Rights',                  spec => [ rights      => '540', ' ', ' ', 'a' ], },
+               { desc => 'Source',                  spec => [ source      => '786', '0', ' ', 'n' ], },
+               { desc => 'Subject',                 spec => [ subject     => '653', ' ', ' ', 'a' ], },
+               { desc => 'Title',                   spec => [ title       => '245', '0', '0', 'a' ], },
+               { desc => 'Subtitle',                spec => [ subtitle    => '246', '3', '3', 'a' ], },
+               { desc => '',                        spec => [ type        => '655', '7', ' ', qw/a 2/], },
+               { desc => '',                        spec => [ type        => '336', ' ', ' ', 'a' ], },
+               { desc => 'Trade Price Value',       spec => [ trade_price_value    => '365', ' ', ' ', 'b' ], },
+               { desc => 'Trade Price Currency',    spec => [ trade_price_currency => '365', ' ', ' ', 'c' ], },
+               { desc => 'Material Description',    spec => [ material_description => '300', ' ', ' ', 'a' ], },
+               { desc => 'Edition Statement',       spec => [ edition_statement    => '250', ' ', ' ', 'a' ], },
+               { desc => 'Shelf Location Code',     spec => [ slc         => '852', ' ', ' ', 'c' ], },
+               { desc => 'ISBN',                    spec => [ isbn        => '020', ' ', ' ', 'a' ], },
+               { desc => 'Download Link',           spec => [ full_uri    => '856', ' ', ' ', qw/u q y/], },
+               { desc => '',                        spec => [ aggregation => '773', ' ', ' ', qw/t g o 6 z d q  /], },
+               { desc => '',                        spec => [ aggregated =>  '774', ' ', ' ', qw/t   o 6 z d   8/], },
+              );
+    return @all;
+}
+
 sub oai_pmh_fields {
-    my @datafields = (
-                      [ contributor => '720', '0', '0', qw/a e/],
-                      [ coverage    => '500', ' ', ' ', 'a' ],
-                      # [ creator     => '720', ' ', ' ', qw/a e/],
-                      [ creator     => '100', ' ', ' ', qw/a e/],
-                      # date needs refinements
-                      [ pub_place   => '260', ' ', ' ', 'a' ],
-                      [ publisher   => '260', ' ', ' ', 'b' ],
-                      [ date        => '260', ' ', ' ', 'c' ],
-                      [ date        => '363', ' ', ' ', 'i' ],
-                      [ description => '520', ' ', ' ', 'a' ],
-                      [ sku         => '024', '8', ' ', 'a' ],
-                      [ language    => '546', ' ', ' ', 'a' ],
-                      [ relation    => '787', '0', ' ', 'n' ],
-                      [ rights      => '540', ' ', ' ', 'a' ],
-                      [ source      => '786', '0', ' ', 'n' ],
-                      [ subject     => '653', ' ', ' ', 'a' ],
-                      [ title       => '245', '0', '0', 'a' ],
-                      [ subtitle    => '246', '3', '3', 'a' ],
-                      [ type        => '655', '7', ' ', 'a', '2' ],
-                      [ type        => '336', ' ', ' ', 'a' ],
-                      [ trade_price_value => '365', ' ', ' ', 'b' ],
-                      [ trade_price_currency => '365', ' ', ' ', 'c' ],
-                      # koha full call number is 952 o
-                      [ slc         => '852', ' ', ' ', 'c' ],
-                      [ isbn        => '020', ' ', ' ', 'a' ],
-                      [ full_uri    => '856', ' ', ' ', qw/u q y/],
-                      [ aggregation => '773', ' ', ' ', qw/t g o 6 z d q  /],
-                      [ aggregated =>  '774', ' ', ' ', qw/t   o 6 z d   8/],
-                     );
-    return [ sort { $a->[1] cmp $b->[1] } @datafields ];
+    my $self = shift;
+    return [ sort { $a->[1] cmp $b->[1] } map { $_->{spec} } $self->oai_pmh_field_specifications ];
 }
 
 # selectable ones
 sub oai_pmh_field_descriptions {
-    return [
-            { field => 'contributor', desc => 'Contributor' },
-            { field => 'creator', desc => 'Creator' },
-            { field => 'pub_place', desc => 'Publication Place' },
-            { field => 'publisher', desc => 'Publisher' },
-            { field => 'date', desc => 'Date' },
-            { field => 'description', desc => 'Description' },
-            { field => 'sku', desc => 'SKU' },
-            { field => 'isbn', desc => 'ISBN' },
-            { field => 'slc', desc => 'Shelf Location Code' },
-            { field => 'subject', desc => 'Subject' },
-            { field => 'rights', desc => 'Rights' },
-            { field => 'trade_price_value', desc => 'Trade Price Value' },
-            { field => 'trade_price_currency', desc => 'Trade Price Currency' },
-            { field => 'full_uri', desc => 'Download Link' },
+    my $self = shift;
+    # only the ones with a description
+    return [ map { +{ field => $_->{spec}->[0], desc => $_->{desc} } }
+             grep { $_->{desc} }
+             $self->oai_pmh_field_specifications
            ];
 }
 
