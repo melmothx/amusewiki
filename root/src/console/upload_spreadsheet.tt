@@ -67,7 +67,7 @@
           <input type="file" id="spreadsheet-file" name="spreadsheet-file" required/>
         </td>
         <td>
-          [% loc('The file can be a CSV (UTF-8 encoded, line ending LF), a XLS or a XLSX') %]
+          [% loc('The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX') %]
         </td>
       </tr>
       <tr>
