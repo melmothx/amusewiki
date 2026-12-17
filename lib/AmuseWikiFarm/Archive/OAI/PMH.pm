@@ -75,7 +75,13 @@ sub update_site_records {
 
     my @files;
 
+    my %ctypes = map { $_->category_type => 1 } $site->site_category_types->active->with_index_page->all;
+    Dlog_debug { "Ctypes are $_" } \%ctypes;
     foreach my $cat ($site->categories) {
+        unless ($ctypes{$cat->type}) {
+            log_debug { "Skipping category " . $cat->oai_pmh_set_spec };
+            next;
+        }
         $cat_sets{$cat->oai_pmh_set_spec} = $site->oai_pmh_sets->update_or_create({
                                                                                    set_spec => $cat->oai_pmh_set_spec,
                                                                                    set_name => $cat->name,
@@ -132,7 +138,9 @@ sub update_site_records {
                           # lookup the collections from the prebuild tree
                           sets => [ $webset,
                                     (map { $node_sets{$_} } @{ $node_tree->{$title_id} || [] }),
-                                    (map { $cat_sets{$_->oai_pmh_set_spec} } $title->categories),
+                                    (map { $cat_sets{$_->oai_pmh_set_spec} }
+                                     grep { $ctypes{$_->type} }
+                                     $title->categories),
                                   ]
                          };
         }

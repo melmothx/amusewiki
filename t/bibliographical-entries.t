@@ -8,7 +8,7 @@ BEGIN {
     $ENV{EMAIL_SENDER_TRANSPORT} = 'Test';
 };
 
-use Test::More tests => 95;
+use Test::More tests => 106;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -164,6 +164,7 @@ foreach my $ext (qw/csv xls xlsx/) {
     }
 }
 {
+    $mech->get_ok('/logout');
     $mech->get_ok('/login');
     # create a file annotation.
     my $node = $site->nodes->create({ uri => 'test' });
@@ -175,8 +176,25 @@ foreach my $ext (qw/csv xls xlsx/) {
     my $annotation = $site->annotations->create({
                                                  annotation_name => 'blob',
                                                  annotation_type => 'file',
+                                                 oai_pmh_field => 'full_uri',
                                                  active => 1,
                                                 });
+
+    my $anx = $site->annotations->create({
+                                          annotation_type => 'text',
+                                          annotation_name => 'materialdescription',
+                                          oai_pmh_field => 'material_description',
+                                          active => 1,
+                                         });
+    $site->site_category_types->create({
+                                        category_type => 'edition',
+                                        active => 1,
+                                        priority => 10,
+                                        name_singular => 'Edition',
+                                        name_plural => 'Editions',
+                                        oai_pmh_field => 'edition_statement',
+                                        generate_index => 0,
+                                       });
     ok $annotation->discard_changes->active;
     ok !$annotation->private;
     ok $mech->submit_form(with_fields => { __auth_user => 'root', __auth_pass => 'root' }), "Logged in";
@@ -189,6 +207,8 @@ foreach my $ext (qw/csv xls xlsx/) {
                                        coverfile => 't/files/big.jpeg',
                                        $annotation->html_form_name => 't/files/big.jpeg',
                                        node_id => $node->node_id,
+                                       $anx->html_form_name => 'This is the material description',
+                                       edition => 'This is the edition statement',
                                       },
                        button => 'go',
                       );
@@ -208,10 +228,20 @@ foreach my $ext (qw/csv xls xlsx/) {
     ok !$title->isbn;
     like $title->title_annotations->first->annotation_value,
       qr{annotations/blob/text/this-is-another-test.jpe?g};
+
+    $mech->get('/oai-pmh?verb=GetRecord&metadataPrefix=marc21&identifier=oai:0biblioentry0.amusewiki.org:' .
+               $title->full_uri);
+    my $content = $mech->content;
+    like $content, qr{This is the material description};
+    like $content, qr{This is the edition statement};
+    like $content, qr{this-is-another-test.jpe?g};
+    diag $content;
+    sleep 1;
     my $rev = $site->create_new_text({
                                       title => 'this is another test',
                                       isbn => '12341234',
                                       no_muse_body => 1,
+                                      authors => 'Pippo',
                                      }, 'text');
     $rev->commit_version;
     $rev->publish_text;
@@ -224,4 +254,22 @@ foreach my $ext (qw/csv xls xlsx/) {
     is $title->nodes->count, 1;
     is $title->aggregations->count, 1;
     is $title->isbn, '12341234';
+    while (my $j = $site->jobs->dequeue) {
+        $j->dispatch_job;
+        diag $j->logs;
+    }
+    sleep 1;
+    $mech->get('/oai-pmh?verb=GetRecord&metadataPrefix=marc21&identifier=oai:0biblioentry0.amusewiki.org:' .
+               $title->full_uri);
+    $content = $mech->content;
+    # file, preserved
+    like $content, qr{this-is-another-test.jpe?g};
+    # not present because we didn't pass them back
+    unlike $content, qr{This is the material description};
+    unlike $content, qr{This is the edition statement};
+    like $content, qr{<setSpec>category:author:pippo</setSpec>};
+    unlike $content, qr{<setSpec>category:edition};
+    like $content, qr{this is another test};
+    like $content, qr{12341234};
+    diag $content;
 }
