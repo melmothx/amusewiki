@@ -19,8 +19,26 @@
   </form>
 [% ELSE %]
 
+
+
+
+
+<p class="text-center">
+  <a class="btn btn-primary" href="[% c.uri_for_action('/console/download_spreadsheet') %]">
+    [% loc('Download Current Catalog CSV') %]
+  </a>
+</p>
+
+<h2 class="text-center">[% loc('Spreadsheet import') %]</h2>
+
 <p>
   [% loc('Here you can provide a spreadsheet with your bibliographical entries. We are going to create an entry for each record. First you need to set the field names. Empty fields will be ignored.') %]
+</p>
+<p>
+  [% loc('The default settings reflect the CSV we provide above, so you can do local changes on the CSV leaving the headers intact and upload it again to have the changes applied.') %]
+</p>
+<p>
+  [% loc('Records trying to overwrite entries with a text body will be ignored.') %]
 </p>
 
 [% IF c.check_any_user_role('admin', 'root') %]
@@ -30,17 +48,6 @@
   </a>
 </p>
 [% END %]
-
-
-
-
-<p>
-  [% loc('You can also download the current catalog in CSV (encoding: UTF-8, end of line: LF, separator: comma)')  %]:
-</p>
-
-<p class="text-center">
-  <a class="btn btn-primary" href="[% c.uri_for_action('/console/download_spreadsheet') %]">Download Catalog</a>
-</p>
 
 <form action="" method="POST" enctype="multipart/form-data">
   <table class="table table-striped">
