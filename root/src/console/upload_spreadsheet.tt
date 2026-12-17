@@ -29,7 +29,7 @@
   </a>
 </p>
 
-<h2 class="text-center">[% loc('Spreadsheet import') %]</h2>
+<h2 class="text-center">[% loc('Spreadsheet Import') %]</h2>
 
 <p>
   [% loc('Here you can provide a spreadsheet with your bibliographical entries. We are going to create an entry for each record. First you need to set the field names. Empty fields will be ignored.') %]
@@ -67,7 +67,7 @@
           <input type="file" id="spreadsheet-file" name="spreadsheet-file" required/>
         </td>
         <td>
-          [% loc('The file can be a CSV, a XLS or a XLSX') %]
+          [% loc('The file can be a CSV (UTF-8 encoded, line ending LF), a XLS or a XLSX') %]
         </td>
       </tr>
       <tr>
