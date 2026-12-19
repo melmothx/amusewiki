@@ -1842,7 +1842,8 @@ HTML => muse conversion
 
 # this should be used to build the creation form
 sub spreadsheet_catalog_specification {
-    my $self = shift;
+    my ($self, $opts) = @_;
+    $opts ||= {};
     my $lh = $self->localizer;
     my @list = (
                 {
@@ -1880,6 +1881,7 @@ sub spreadsheet_catalog_specification {
                  priority => 100,
                 },
                );
+  THING:
     foreach my $thing (@{ $self->categories_and_annotations }) {
         if ($thing->{is_category}) {
             my $cct = $thing->{data};
@@ -1908,6 +1910,9 @@ sub spreadsheet_catalog_specification {
         elsif ($thing->{is_annotation}) {
             my $ann = $thing->{data};
             if ($ann->{active}) {
+                if ($ann->{annotation_type} eq 'file' and !$opts->{include_files}) {
+                    next THING;
+                }
                 push @list, {
                              name => $ann->{html_form_name},
                              label => $lh->loc($ann->{label}),
@@ -1931,7 +1936,7 @@ sub generate_spreadsheet_catalog {
                               always_quote => 1,
                              }) or die Text::CSV->error_diag;
     my $fh = $file->filehandle('>', ':encoding(utf-8)');
-    my $spec = $self->spreadsheet_catalog_specification;
+    my $spec = $self->spreadsheet_catalog_specification({include_files => 1});
     my @headers = map { $_->{name} } @$spec;
     $csv->say($fh, \@headers);
     foreach my $title ($self->titles->texts_only->published_or_deferred_all

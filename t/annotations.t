@@ -451,7 +451,7 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
     $root->get_ok('/action/text/new');
     my $content = $root->content;
     my %submit;
-    foreach my $i (@{ $site->spreadsheet_catalog_specification }) {
+    foreach my $i (@{ $site->spreadsheet_catalog_specification({ include_files => 1 })}) {
         like $content, qr{\Qname="$i->{name}"\E}, "Found $i->{name} in the page";
         $submit{$i->{name}} = $i->{name};
         if ($i->{name} =~ m/^annotation-file-/) {
@@ -467,7 +467,7 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
         ok $revision;
         my $muse_body = $revision->muse_body;
         my $title = $revision->title;
-        foreach my $i (@{ $site->spreadsheet_catalog_specification }) {
+        foreach my $i (@{ $site->spreadsheet_catalog_specification({ include_files => 1 })}) {
             my $h = $i->{name};
             my $m = $i->{method};
             next if $h eq 'uri';
