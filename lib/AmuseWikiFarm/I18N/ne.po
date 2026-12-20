@@ -16,64 +16,51 @@ msgstr ""
 "X-Generator: Poedit 3.6\n"
 
 #. ($filename)
-#: lib/AmuseWikiFarm/Schema/Result/Revision.pm:548
 msgid "%1 doesn't exist"
 msgstr "%1 अवस्थित छैन।"
 
 #. ([$total])
-#: lib/AmuseWikiFarm/Role/Controller/Jobs.pm:30
 msgid "%1 jobs deleted"
 msgstr "%1 वटा कार्यहरु हटाइयो।"
 
 #. ([$total])
-#: lib/AmuseWikiFarm/Role/Controller/Jobs.pm:42
 msgid "%1 jobs rescheduled"
 msgstr "%1 वटा कार्य पुन: तालिकिकरण गरियो।"
 
 #. ($c->stash->{site}->full_name)
 #. (site.full_name)
-#: lib/AmuseWikiFarm/Controller/Help.pm:35 root/src/help/opds.tt:2
 msgid "%1 on mobile"
 msgstr "मोबाइलमा %1"
 
 # .
 #. (text.pages_estimated)
-#: root/src/include/show_type_and_number_of_pages.tt:45
 msgid "%1 pp."
 msgstr "%1 पृष्ठ"
 
 # .
-#: root/src/user/edit.tt:30 root/src/user/edit.tt:47
 msgid "(leave blank to keep the current one)"
 msgstr "(यसलाई अपरिवर्तित राख्नका लागि खाली छोड्नुहोस्।)"
 
-#: root/src/include/bbform.tt:257
 msgid "(narrowest)"
 msgstr "(सबभन्दा साँघुरो)"
 
 # .
-#: root/src/edit/edit.tt:227
 msgid "(smart quotes, links, footnotes, etc.)"
 msgstr "(स्मार्ट क्वोटहरु, लिङ्क, पादटिप्पणी आदि)"
 
-#: root/src/admin/edit.tt:673
 msgid "(use that as main link in static mirror as well)"
 msgstr "(यसलाई इश्त्याटिक मीररमा पनि मुख्य लिंकको रूपमा प्रयोग गर्नुहोस्।)"
 
-#: root/src/include/bbform.tt:256
 msgid "(widest)"
 msgstr "(सबैभन्दा फराकिलो)"
 
 # .
-#: root/src/edit/edit.tt:426
 msgid "A blank line (or more blank lines) starts a new paragraph."
 msgstr "एक खाली लाइन (वा थप खाली लाइनहरू) ले नयाँ अनुच्छेद सुरु गर्छ।"
 
-#: lib/AmuseWikiFarm/Controller/Nodes.pm:115
 msgid "A collection with this URI already exists"
 msgstr "यो URI भएको सङ्ग्रह पहिले नै अवस्थित छ।"
 
-#: root/src/bookbuilder/index.tt:167
 msgid ""
 "A cover image was already added, but you can replace it uploading\n"
 "              a new one."
@@ -82,7 +69,6 @@ msgstr ""
 " गरेर यसलाई बदल्न सक्नुहुन्छ।"
 
 # .
-#: root/src/edit/edit.tt:544
 msgid ""
 "A footnote is a line which starts with a number between square\n"
 "          brackets, with no leading whitespace."
@@ -91,209 +77,168 @@ msgstr ""
 " कोष्ठकभित्रको अंकबाट सुरु हुन्छ र यसको कुनै अग्रगामी रिक्तस्थान हुँदैन।"
 
 # .
-#: root/src/edit/edit.tt:429
 msgid "A line which starts with 2 or more whitespaces is a quotation."
 msgstr "दुई वा बढी रिक्तस्थानबाट सुरु हुने लाइन उद्धरण हो।"
 
 # .
-#: root/src/edit/edit.tt:436
 msgid "A line which starts with 20 or more whitespaces is right-aligned."
 msgstr "२० वा सोभन्दा बढी रिक्तस्थानबाट सुरु हुने लाइन दायाँतर्फ संरेखित हुन्छ।"
 
 # .
-#: root/src/edit/edit.tt:432
 msgid "A line which starts with 6 or more whitespaces is centered."
 msgstr "६ वा सोभन्दा बढी रिक्तस्थानले सुरु हुने लाइन केन्द्रित हुन्छ।"
 
-#: root/src/admin/edit.tt:696
 msgid ""
 "A list of links and labels to insert into the top\n"
 "            bar. One per line, first the url, then the label,\n"
 "            separated by a space, e.g. \"http://test.me Test site\""
 msgstr ""
 "माथिल्लो बारमा\n"
-" राख्ने लिङ्क र लेबलहरूको सूची। प्रत्येक पङ्क्तिमा एउटा प्रविष्टि राख्नुहोस्: पहिले URL, त्यसपछि खाली ठाउँ र लेबल\n"
+" राख्ने लिङ्क र लेबलहरूको सूची। प्रत्येक पङ्क्तिमा एउटा प्रविष्टि राख्नुहोस्: पहिले URL, "
+"त्यसपछि खाली ठाउँ र लेबल\n"
 "; उदाहरणका लागि, \"http://test.me Test site\"।"
 
 #. (location)
-#: mkits/newtext/body.txt:1
+msgid "A new bibliographical entry has been created at %1"
+msgstr ""
+
+#. (location)
 msgid "A new text has been created at %1"
 msgstr "%1 मा नयाँ पाठ सिर्जना गरिएको छ।"
 
 # .
-#: root/src/edit/edit.tt:689
 msgid "A nice title"
 msgstr "एउटा राम्रो शीर्षक"
 
 # .
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1399
 msgid "A4 imposed PDF"
 msgstr "A4 साइजको PDF"
 
-#: root/src/admin/edit.tt:2
 msgid "A4 paper"
 msgstr "A4 कागज"
 
-#: root/src/admin/edit.tt:3
 msgid "A5 paper"
 msgstr "A5 कागज"
 
-#: root/src/admin/edit.tt:4
 msgid "A6 paper (also suitable for e-readers)"
 msgstr "A6 कागज (ई-रीडरका लागि पनि उपयुक्त)"
 
-#: root/src/edit/revs.tt:41
 msgid "Abandoned editing in progress, feel free to check the diff and resume"
 msgstr ""
 
-#: root/src/console/git_display.tt:81 root/src/console/git_display.tt:86
 msgid "Access token"
 msgstr "एक्सेस टोकन"
 
-#: root/src/bookbuilder/index.tt:19 root/src/console/alias_display.tt:154
-#: root/src/console/git_display.tt:16 root/src/include/preamble.tt:140
-#: root/src/include/preamble.tt:193 root/src/publish/pending.tt:17
 msgid "Action"
 msgstr "कार्य"
 
-#: root/src/admin/edit.tt:264
 msgid "Activate the blog-style look and feel"
 msgstr ""
 
-#: root/src/admin/edit.tt:111 root/src/admin/list.tt:13
-#: root/src/admin/show_user_details.tt:38 root/src/admin/show_users.tt:11
-#: root/src/console/list_categories.tt:13 root/src/federation/show.tt:32
-#: root/src/settings/annotations.tt:45 root/src/settings/categories.tt:12
-#: root/src/settings/formats.tt:11 root/src/siteadmin/show_users.tt:11
 msgid "Active"
 msgstr "सक्रिय"
 
-#: root/src/federation/show.tt:106 root/src/include/preamble.tt:162
-#: root/src/include/preamble.tt:215
 msgid "Add"
 msgstr "थप्नुहोस्"
 
 # .
-#: root/src/bookbuilder/index.tt:164
 msgid "Add a cover image (PNG or JPG)"
 msgstr "आवरण छवि थप्नुहोस् (PNG वा JPG)।"
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:66 root/src/layout.tt:326
-#: root/src/layout.tt:660 root/src/layout.tt:663 root/src/layout.tt:818
 msgid "Add a new text"
 msgstr "नयाँ पाठ थप्नुहोस्।"
 
-#: root/src/edit/edit.tt:185
 msgid "Add an attachment"
 msgstr "संलग्न फाइल थप्नुहोस्।"
 
 # .
-#: root/src/include/bbform.tt:914
 msgid "Add crop marks to the PDF"
 msgstr "PDF मा क्रप मार्क थप्नुहोस्।"
 
-#: root/src/console/git_display.tt:73
 msgid "Add new remote repository"
 msgstr ""
 
-#: root/src/edit/edit.tt:288
 msgid "Add non-breaking spaces where appropriate for the language"
 msgstr "भाषाका लागि उपयुक्त भएको ठाउँमा विच्छेदन नगरिएका खाली स्पेसहरू थप्नुहोस्।"
 
-#: root/src/admin/edit.tt:821
-msgid "Add paginator for text listing when the number of texts is greater than (integer)"
+msgid ""
+"Add paginator for text listing when the number of texts is greater than "
+"(integer)"
 msgstr ""
 
-#: root/src/library/bbselect.tt:4
 msgid "Add sections to the bookbuilder"
 msgstr "बुकबिल्डरमा खण्डहरू थप्नुहोस्।"
 
-#: root/src/aggregation/edit.tt:206
 msgid "Add text"
 msgstr "पाठ थप्नुहोस्।"
 
 # .
-#: root/src/help/opds.tt:93
 msgid "Add the OPDS URL"
 msgstr "तल दिइएको OPDS URL थप्नुहोस्।"
 
-#: root/src/library/bbselect.tt:42 root/src/library/bbselect.tt:81
 msgid "Add the selected parts to the bookbuilder"
 msgstr "छानिएका भागहरू बुकबिल्डरमा थप्नुहोस्।"
 
-#: root/src/library/bbselect.tt:31
 msgid "Add the whole text"
 msgstr "पूरै पाठ थप्नुहोस्।"
 
-#: root/src/include/preamble.tt:316 root/src/include/preamble.tt:317
 msgid "Add this text to the bookbuilder"
 msgstr "यो पाठ बुकबिल्डरमा थप्नुहोस्।"
 
-#: root/src/settings/categories.tt:15
 msgid "Add to colophon"
 msgstr "कोलोफोनमा थप्नुहोस्।"
 
-#: root/src/aggregation/aggregation.tt:21
-#: root/src/aggregation/aggregation.tt:24 root/src/nodes/display.tt:35
-#: root/src/nodes/display.tt:38
 msgid "Add to the Bookbuilder"
 msgstr "बुकबिल्डरमा थप्नुहोस्।"
 
-#: root/src/federation/show.tt:97
-msgid "Add up to 20 URLs. They need to be Amusewiki URLs, either the whole site, a text or a category. Examples:"
+msgid ""
+"Add up to 20 URLs. They need to be Amusewiki URLs, either the whole site, a "
+"text or a category. Examples:"
 msgstr ""
 
 #. ($ok)
-#: lib/AmuseWikiFarm/Controller/Federation.pm:102
 msgid "Added %1 sources."
 msgstr "%1 वटा स्रोत थपियो।"
 
+msgid "Additional Notes"
+msgstr ""
+
 # .
-#: root/src/edit/edit.tt:725
-msgid "Additional information (full date, original title, translators, credits, etc)."
+msgid ""
+"Additional information (full date, original title, translators, credits, "
+"etc)."
 msgstr "थप जानकारी (पूरा मिति, मूल शीर्षक, अनुवादक, श्रेय आदि)।"
 
-#: root/src/admin/edit.tt:129
 msgid "Additional nginx configuration"
 msgstr ""
 
-#. (c.uri_for_action('/console/unpublished')
 #. (c.uri_for_action("/console/unpublished").path)
-#: root/src/help/faq.tt:76 root/src/help/faq.tt:77
+#. (c.uri_for_action('/console/unpublished')
 msgid ""
 "After the approval of the\n"
 "  change, it will appear under %1. There is a big red\n"
 "  button for each deleted text, and you can proceed with the purging."
 msgstr ""
 
-#: root/src/admin/jobs.tt:26
 msgid "Age:"
 msgstr "उमेर:"
 
-#: root/src/include/preamble.tt:194
 msgid "Aggregation"
 msgstr "समुच्चयन"
 
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:47
 msgid "Aggregation editing is disabled (autoimport file present)"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:27
-#: root/src/aggregation/manage.tt:54 root/src/include/preamble.tt:189
-#: root/src/layout.tt:486
 msgid "Aggregations"
 msgstr "समुच्चयनहरू"
 
-#: root/src/console/alias_display.tt:118 root/src/console/alias_display.tt:86
 msgid "Alias"
 msgstr "उपनाम"
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:250
 msgid "Alias can't point to itself"
 msgstr "उपनामले आफैँलाई लक्षित गर्न सक्दैन।"
 
 # .
-#: root/src/edit/edit.tt:621
 msgid ""
 "All kind of lists start with one or more leading\n"
 "        whitespace."
@@ -301,31 +246,28 @@ msgstr ""
 "सबै प्रकारका सूचीहरू एक वा बढी सुरुका रिक्तस्थानबाट\n"
 " सुरु हुन्छन्।"
 
-#: lib/AmuseWikiFarm/Controller/Category.pm:214 root/src/library.tt:16
 msgid "All languages"
 msgstr "सबै भाषाहरू"
 
-#: lib/AmuseWikiFarm/Controller/Publish.pm:82 root/src/layout.tt:462
 msgid "All revisions"
 msgstr "सबै संशोधनहरू"
 
-#: lib/AmuseWikiFarm/Controller/Admin.pm:68
 msgid "All sites"
 msgstr "सबै साइटहरू"
 
-#: root/src/admin/show_users.tt:1
 msgid "All users"
 msgstr "सबै प्रयोगकर्ताहरू"
 
-#: root/src/admin/edit.tt:651
-msgid "Allow Unicode URIs for categories (author, topics). Recommended for non-latin scripts."
+msgid ""
+"Allow Unicode URIs for categories (author, topics). Recommended for non-"
+"latin scripts."
 msgstr ""
 
-#: root/src/admin/edit.tt:440
-msgid "Allow binary uploads to logged in users: list of whitespace separate file extensions"
+msgid ""
+"Allow binary uploads to logged in users: list of whitespace separate file "
+"extensions"
 msgstr ""
 
-#: root/src/edit/edit.tt:798
 msgid ""
 "Also produce slides\n"
 "          from the document. Each section, no matter how deep, will\n"
@@ -341,201 +283,149 @@ msgstr ""
 " खण्ड हटाउन त्यसको मुख्य भागमा\n"
 " “noslide” भन्ने टिप्पणी राख्नुहोस्।"
 
-#: root/src/attachments/edit.tt:22 root/src/attachments/list.tt:21
 msgid "Alternate Text"
 msgstr "वैकल्पिक पाठ"
 
-#: root/src/edit/newtext.tt:295
-msgid ""
-"An URI is a string which uniquely identifies the text\n"
-"      in the archive. In theory, it could be anything, but if you want\n"
-"      to set it yourself, please stick with the convention: author\n"
-"      name, title, language, eventual number for disambiguation, e.g.\n"
-"      errico-malatesta-anarchy-2. Please note that this is normally\n"
-"      not needed"
+msgid "Annotation"
 msgstr ""
-"URI भनेको अभिलेखमा कुनै पाठलाई\n"
-" अद्वितीय रूपमा चिनाउने स्ट्रिङ हो। सैद्धान्तिक रूपमा जुनसुकै कुरा हुन सक्छ, तर आफैँ सेट गर्न\n"
-" चाहनुहुन्छ भने लेखकको नाम\n"
-", शीर्षक, भाषा र आवश्यक परे छुट्याउने सङ्ख्या प्रयोग गर्ने प्रचलन अपनाउनुहोस्; उदाहरण:\n"
-" errico-malatesta-anarchy-2। सामान्यतया यो आफैँ सेट गर्न \n"
-"आवश्यक पर्दैन।"
 
-#: root/src/include/annotation-editor.tt:5 root/src/layout.tt:493
 msgid "Annotations"
 msgstr "टिप्पणीहरू"
 
-#: root/src/settings/annotations.tt:8
-msgid "Annotations are text metadata which are not included in the muse file. Examples could be: prices, catalog numbers, shelf location, working copies of large binary files, internal comments."
+msgid ""
+"Annotations are text metadata which are not included in the muse file. "
+"Examples could be: prices, catalog numbers, shelf location, working copies "
+"of large binary files, internal comments."
 msgstr ""
 
-#. ($site->canonical)
-#: lib/AmuseWikiFarm/Controller/Settings.pm:264
-msgid "Annotations for %1"
-msgstr "%1 का लागि टिप्पणीहरु"
-
-#: root/src/include/preamble.tt:303 root/src/include/preamble.tt:304
 msgid "Annotations, collections, aggregations"
 msgstr "टिप्पणीहरू, सङ्ग्रहहरू, समुच्चयनहरू"
 
-#: root/src/aggregation/list_aggregations.tt:23
 msgid "Anthologies"
 msgstr "सङ्ग्रहहरु"
 
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:303
-#: root/src/aggregation/list_aggregations.tt:3 root/src/layout.tt:258
 msgid "Anthologies and periodicals"
 msgstr "सङ्ग्रहहरू र आवधिक प्रकाशनहरू"
 
-#: root/src/aggregation/edit.tt:69
 msgid "Anthology Name"
 msgstr "सङ्ग्रहको नाम"
 
-#: root/src/admin/edit.tt:1368
 msgid "Apache is not currently supported"
 msgstr ""
 
 # .
-#: root/src/layout.tt:243
 msgid "Archive"
 msgstr "अभिलेखालय"
 
-#: lib/AmuseWikiFarm/Controller/Monthly.pm:35
-#: lib/AmuseWikiFarm/Controller/Monthly.pm:39 root/src/admin/edit.tt:776
-#: root/src/layout.tt:307 root/src/layout.tt:308
 msgid "Archive by month"
 msgstr "महिनाअनुसार अभिलेख"
 
-#: root/src/git/git.tt:2
 msgid "Archive history"
 msgstr "अभिलेखको इतिहास"
 
-#: root/src/layout.tt:135
 msgid "Are you sure?"
 msgstr "के तपाईं निश्चित हुनुहुन्छ?"
 
-#: root/src/edit/edit.tt:89
 msgid "As cover in the header"
 msgstr "हेडरमा आवरणको रूपमा"
 
-#: root/src/edit/edit.tt:88
 msgid "As regular image in the body"
 msgstr "मुख्य भागमा साधारण छविका रूपमा"
 
-#: root/src/edit/newtext.tt:329
 msgid "Assign text to aggregations"
 msgstr ""
 
-#: root/src/edit/newtext.tt:319
 msgid "Assign text to collections"
 msgstr ""
 
-#: root/static/js/amw-batch-upload.js:89
 msgid "Attach"
 msgstr "संलग्न गर्नुहोस्।"
 
-#: root/src/edit/edit.tt:76
 msgid "Attached images"
 msgstr "संलग्न गरिएका चित्रहरू"
 
-#: lib/AmuseWikiFarm/Controller/Attachments.pm:33 mkits/commit/body.txt:28
-#: root/src/layout.tt:500 root/src/publish/pending.tt:15
+msgid "Attachment"
+msgstr ""
+
 msgid "Attachments"
 msgstr "संलग्न फाइलहरू"
 
-#: lib/AmuseWikiFarm/Schema/Result/Title.pm:1905
-#: root/src/bookbuilder/index.tt:121 root/src/console/unpublished.tt:9
-#: root/src/edit/newtext.tt:78
 msgid "Author"
 msgstr "लेखक"
 
+msgid "Author (as displayed)"
+msgstr ""
+
 # .
-#: root/src/include/bbform.tt:615
 msgid "Author and title. If one side document: title."
 msgstr "लेखक र शीर्षक। यदि एकतर्फी दस्तावेज हो भने: शीर्षक।"
 
-#: root/src/console/git_display.tt:153
 msgid "Authorize your IP"
 msgstr ""
 
-#: root/src/console/git_display.tt:168
 msgid "Authorize your IP, if needed"
 msgstr "आवश्यक परेमा आफ्नो आईपी प्रमाणित गर्नुहोस्।"
 
-#: lib/AmuseWikiFarm/Schema/Result/Title.pm:1905
 msgid "Authors"
 msgstr "लेखकहरू"
 
-#: root/src/admin/edit.tt:798
 msgid "Authors and topics listing"
 msgstr "लेखक र विषयहरूको सूची"
 
 # .
-#: root/src/edit/edit.tt:700
 msgid "Authors for indexing"
 msgstr "अनुक्रमणिका का लागि लेखकहरू"
 
 # .
-#: root/src/include/bbform.tt:299 root/src/include/bbform.tt:325
-#: root/src/include/bbform.tt:349 root/src/include/bbform.tt:373
 msgid "Auto"
 msgstr "स्वतः"
 
-#: root/src/edit/preview.tt:83
 msgid "Automatically generated"
 msgstr "स्वचालित रूपमा सिर्जना गरिएको"
 
-#: root/src/admin/edit.tt:1359
 msgid "Automatically request and renew SSL certificates from Let's Encrypt"
 msgstr ""
 
-#: root/src/admin/edit.tt:446
 msgid "Available"
 msgstr "उपलब्ध"
 
-#: root/src/edit/edit.tt:125
 msgid "Available category tags for header"
 msgstr "हेडरका लागि उपलब्ध श्रेणी ट्यागहरू"
 
 # .
-#: root/src/include/bbform.tt:550
-msgid "Avoid hyphenation on the last word of a sentence (it could result in bad spacing)"
+msgid ""
+"Avoid hyphenation on the last word of a sentence (it could result in bad "
+"spacing)"
 msgstr "वाक्यको अन्तिम शब्दमा हाइफन नलगाउनुहोस्। (यसले खाली ठाउँको मिलान बिगार्न सक्छ।)"
 
-#: root/src/bookbuilder/index.tt:4
 msgid "Back to the text"
 msgstr "पाठमा फर्कनुहोस्।"
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:266
 msgid "Bad request"
 msgstr "गलत अनुरोध"
 
-#: lib/AmuseWikiFarm/Controller/API.pm:87
 msgid "Bad type. This is a bug"
 msgstr "गलत प्रकार। यो एक त्रुटि हो"
 
-#: root/src/admin/edit.tt:1068
 msgid "Beamer color theme"
 msgstr ""
 
-#: root/src/admin/edit.tt:1051
 msgid "Beamer theme"
 msgstr ""
 
-#: root/src/admin/edit.tt:487
 msgid "Beside topics and authors you can add more categories here"
 msgstr ""
 
+msgid "Bibliographical entry only, no text"
+msgstr ""
+
 # .
-#: root/src/admin/edit.tt:950 root/src/include/bbform.tt:266
 msgid "Binding correction in millimeters (additional inner margin)"
 msgstr "बाइन्डिङ सुधार मिलिमिटरमा (थप भित्री मार्जिन)"
 
-#: root/src/bookcovers/edit.tt:89
 msgid "Bleed Width (mm)"
 msgstr "ब्लिड चौडाइ (मि.मि.)"
 
-#: root/src/include/bbform.tt:822
 msgid ""
 "Blocks of 16 pages to be folded twice and then bound\n"
 "                together."
@@ -543,7 +433,6 @@ msgstr ""
 "१६ पृष्ठका पानाका समूहलाई दुई पटक मोडेर एकसाथ बाँध्ने\n"
 " व्यवस्था।"
 
-#: root/src/include/bbform.tt:802
 msgid ""
 "Blocks of 8 pages to be folded twice and then bound\n"
 "                together."
@@ -551,46 +440,35 @@ msgstr ""
 "८ पृष्ठका पानाका समूहलाई दुई पटक मोडेर एकसाथ बाँध्ने\n"
 " व्यवस्था।"
 
-#: root/src/admin/edit.tt:249
 msgid "Blog"
 msgstr ""
 
-#: root/src/edit/footnotes.tt:14 root/src/include/edit_node.tt:140
 msgid "Body"
 msgstr "मुख्य भाग"
 
-#: root/src/include/markitup.tt:45
 msgid "Bold"
 msgstr "बोल्ड"
 
-#: lib/AmuseWikiFarm/Controller/BookCovers.pm:17 root/src/layout.tt:524
 msgid "Book Covers"
 msgstr "पुस्तकका आवरणहरू (Covers)"
 
-#: lib/AmuseWikiFarm/Controller/BookBuilder.pm:72 root/src/layout.tt:623
-#: root/src/layout.tt:627
 msgid "Bookbuilder"
 msgstr "बुकबिल्डर"
 
-#: root/src/admin/edit.tt:528
 msgid "Bookbuilder page limit (integer)"
 msgstr "बुकबिल्डरको पृष्ठ सीमा (पूर्णाङ्क)"
 
 # .
-#: root/src/bookbuilder/index.tt:236
 msgid "Build it"
 msgstr "निर्माण गर्नुहोस्।"
 
-#: root/src/settings/categories.tt:69 root/src/settings/categories.tt:98
 msgid "Built-in"
 msgstr "निर्मित"
 
-#: root/src/edit/edit.tt:150
 msgid "Bump Publication Date"
 msgstr "प्रकाशन मिति अद्यावधिक गर्नुहोस्।"
 
 # .
-#: root/src/include/bbform.tt:530
 msgid ""
 "By default, secondary footnotes use arabic numbering\n"
 "        between parens. With this option they will use per-page alpha\n"
@@ -600,84 +478,68 @@ msgstr ""
 " प्रयोग गर्छन्। यो विकल्पद्वारा तिनीहरूले प्रत्येक\n"
 " पृष्ठमा अल्फा अंक प्रयोग गर्नेछन्।"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/Title.pm:465 root/src/search/index.tt:73
 msgid "By number of pages, ascending"
 msgstr "पृष्ठ सङ्ख्याअनुसार, बढ्दो क्रममा"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/Title.pm:475 root/src/search/index.tt:76
 msgid "By number of pages, descending"
 msgstr "पृष्ठ सङ्ख्याअनुसार, घट्दो क्रममा"
 
-#: root/src/search/index.tt:58
 msgid "By relevance"
 msgstr "सान्दर्भिकताअनुसार"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/Title.pm:420
 msgid "By sku ascending"
 msgstr "SKU अनुसार बढ्दो क्रममा"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/Title.pm:427
 msgid "By sku descending"
 msgstr "SKU अनुसार घट्दो क्रममा"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/Title.pm:434 root/src/search/index.tt:61
 msgid "By title A-Z"
 msgstr "शीर्षकअनुसार क देखि ज्ञ"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/Title.pm:441 root/src/search/index.tt:64
 msgid "By title Z-A"
 msgstr "शीर्षकअनुसार ज्ञ देखि क"
 
-#: root/src/admin/edit.tt:391
 msgid "CSS Alternate Theme (Dark mode, optional)"
 msgstr "CSS वैकल्पिक थिम (अँध्यारो मोड, वैकल्पिक)"
 
-#: root/src/admin/edit.tt:375
 msgid "CSS Theme"
 msgstr ""
 
-#: root/src/aggregation/edit.tt:228 root/src/include/bulk_job.tt:37
 msgid "Cancel"
 msgstr "रद्द गर्नुहोस्।"
 
-#: root/src/admin/list.tt:20
 msgid "Canonical name"
 msgstr "प्रामाणिक नाम"
 
-#: root/src/edit/newtext.tt:118
+msgid "Catalog Spreadsheets"
+msgstr ""
+
 msgid "Categories"
 msgstr "श्रेणीहरू"
 
-#: lib/AmuseWikiFarm/Controller/Category.pm:294
+msgid "Categories compose the headers of the muse file."
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
 msgid "Category editing is disabled (autoimport file present)"
 msgstr ""
 
-#. ($site->canonical)
-#. (site.canonical)
-#: lib/AmuseWikiFarm/Controller/Settings.pm:223 root/src/layout.tt:544
-msgid "Category types for %1"
-msgstr "%1 का लागि श्रेणी प्रकारहरू"
-
 # .
-#: root/src/edit/edit.tt:771 root/src/include/bbform.tt:644
 msgid "Center all the sectioning titles."
 msgstr "सबै खण्ड शीर्षकहरूलाई केन्द्रमा राख्नुहोस्।"
 
 # .
-#: root/src/edit/edit.tt:767 root/src/include/bbform.tt:637
 msgid "Center the chapter titles."
 msgstr "अध्याय शीर्षकहरूलाई केन्द्रमा राख्नुहोस्।"
 
-#: root/src/edit/edit.tt:55 root/src/publish/pending.tt:24
 msgid "Changes"
 msgstr "परिवर्तनहरू"
 
-#: lib/AmuseWikiFarm/Controller/Tasks.pm:86
 msgid "Changes applied"
 msgstr "परिवर्तनहरू लागू गरियो।"
 
-#: lib/AmuseWikiFarm/Controller/Settings.pm:239
-#: lib/AmuseWikiFarm/Controller/Settings.pm:280
 msgid "Changes applied."
 msgstr "परिवर्तनहरू लागू गरियो।"
 
@@ -685,632 +547,469 @@ msgstr "परिवर्तनहरू लागू गरियो।"
 #. ($c->stash->{revision}->title->uri)
 #. (revision.title.uri)
 #. (author_title)
-#: lib/AmuseWikiFarm/Controller/Edit.pm:714 mkits/commit/body.txt:1
-#: root/src/edit/diff.tt:4
 msgid "Changes for %1"
 msgstr "%1 का परिवर्तनहरू:"
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:631
 msgid "Changes saved, thanks! They are now waiting to be published"
 msgstr "परिवर्तनहरू प्राप्त भए, धन्यवाद! अब ती प्रकाशित हुन पर्खिरहेका छन्।"
 
-#: root/src/help/faq.tt:87
 msgid ""
 "Changing urls is a poor practice. Anyway, if you know what you’re\n"
 "doing, you can delete an existing text and point to another adding a\n"
 "#DELETED directive in the text header with a special syntax:"
 msgstr ""
 
-#: root/src/edit/edit.tt:408
 msgid "Chapter"
 msgstr "अध्याय"
 
 # .
-#: root/src/include/bbform.tt:616
 msgid "Chapter and section. If one side document: chapter."
 msgstr "अध्याय र खण्ड। यदि एकतर्फी दस्तावेज हो भने: अध्याय।"
 
-#: root/src/include/markitup.tt:22
 msgid "Chapter, only for chapter divisions in books"
 msgstr "अध्याय, पुस्तकहरूमा अध्याय विभाजनका लागि मात्र"
 
 # .
-#: root/src/edit/edit.tt:160 root/src/edit/edit.tt:368
 msgid "Cheatsheet for the markup"
 msgstr "मार्कअपको लागि सङ्केत-पत्र"
 
-#: root/src/federation/show.tt:68
 msgid "Check"
 msgstr "जाँच गर्नुहोस्"
 
-#: root/src/admin/list.tt:108
 msgid "Check mail sending and send mail to:"
 msgstr "मेल पठाउने जाँच गर्नुहोस् र यहाँ मेल पठाउनुहोस्:"
 
 # .
-#: root/src/admin/edit.tt:913 root/src/include/bbform.tt:170
 msgid "Choose a paper format"
 msgstr "कागजको ढाँचा छान्नुहोस्:"
 
-#: root/src/bookcovers/listing.tt:85
 msgid "Choose a template"
 msgstr "टेम्प्लेट छान्नुहोस्।"
 
-#: root/src/bookbuilder/index.tt:63
 msgid "Clear the book list"
 msgstr "पुस्तक सूची खाली गर्नुहोस्।"
 
 # .
-#: root/src/bookbuilder/index.tt:409
 msgid "Click here to start a new bookbuilder session"
 msgstr "नयाँ बुकबिल्डर सत्र सुरु गर्न यहाँ क्लिक गर्नुहोस्।"
 
-#: root/src/bookbuilder/fonts.tt:6
 msgid "Click on the images to get the sample PDF"
 msgstr "नमूना PDF प्राप्त गर्न तस्बिरहरूमा क्लिक गर्नुहोस्।"
 
-#: root/src/bookcovers/listing.tt:59 root/src/bookcovers/listing.tt:61
-#: root/src/settings/formats.tt:12
 msgid "Clone"
 msgstr "प्रतिलिपि बनाउनुहोस्।"
 
-#: root/src/text.tt:15 root/src/text.tt:237 root/src/text.tt:255
-#: root/src/text.tt:7
 msgid "Close"
 msgstr "बन्द गर्नुहोस्।"
 
-#: root/src/settings/annotations.tt:16 root/src/settings/annotations.tt:41
-#: root/src/settings/categories.tt:9 root/src/settings/formats.tt:8
 msgid "Code"
 msgstr "कोड"
 
-#: root/src/include/preamble.tt:141
 msgid "Collection"
 msgstr "सङ्ग्रह"
 
-#: lib/AmuseWikiFarm/Controller/Nodes.pm:111
 msgid "Collection created"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Nodes.pm:173
 msgid "Collection has been deleted"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Nodes.pm:168
 msgid "Collection has been updated"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Nodes.pm:30 root/src/include/preamble.tt:136
-#: root/src/layout.tt:265 root/src/layout.tt:480 root/src/nodes/node_root.tt:5
 msgid "Collections"
 msgstr "सङ्ग्रहहरू"
 
-#: root/src/edit/preview.tt:95
 msgid "Colophon (displayed in the generated files):"
 msgstr "कोलोफोन (उत्पन्न फाइलहरूमा प्रदर्शन गरिएको):"
 
-#: root/src/include/editing-options.tt:29
-msgid "Columns for the left side of the editing page, with the editing box (out of 12)"
+msgid ""
+"Columns for the left side of the editing page, with the editing box (out of "
+"12)"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:701 root/src/edit/edit.tt:716
-#: root/src/edit/newtext.tt:108
 msgid "Comma or semicolon separated list"
 msgstr "अल्पविराम वा अर्धविरामले छुट्याइएको सूची"
 
-#: root/src/bookcovers/edit.tt:152 root/src/bookcovers/listing.tt:24
 msgid "Comments"
 msgstr "टिप्पणीहरू"
 
-#: root/src/console/git_fine_diff.tt:20 root/src/console/git_fine_diff.tt:24
 msgid "Commit ID"
 msgstr "कमिट ID"
 
-#: root/src/admin/jobs.tt:64 root/src/include/bulk_job.tt:15
 msgid "Completed"
 msgstr "पूरा भयो"
 
-#: root/src/include/js-diff.tt:7
 msgid "Computing of differences took"
 msgstr ""
 
-#: root/src/help/opds.tt:102
 msgid "Confirm"
 msgstr "पुष्टि गर्नुहोस्"
 
-#: root/src/include/mirror-infos.tt:10
 msgid "Conflict"
 msgstr "विरोध"
 
 # .
-#: root/src/edit/edit.tt:763 root/src/include/bbform.tt:567
 msgid "Continuous footnote numbering across the whole document."
 msgstr "सम्पूर्ण पाठभरि निरन्तर फुटनोट क्रमाङ्कन।"
 
-#: root/src/utils/import.tt:20
 msgid "Convert to archive markup"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4648
 msgid "Copyright notice"
 msgstr "प्रतिलिपि अधिकार सूचना"
 
-#: lib/AmuseWikiFarm/Archive/BookBuilder.pm:1109
 msgid "Couldn't add the text"
 msgstr "पाठ थप्न सकिएन"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1777
 msgid "Couldn't automatically generate the URI!"
 msgstr "यूआरआई स्वचालित रूपमा उत्पन्न गर्न सकिएन!"
 
-#: lib/AmuseWikiFarm/Controller/BookBuilder.pm:139
 msgid "Couldn't build that"
 msgstr "त्यो बनाउन सकिएन"
 
-#: root/src/bookcovers/edit.tt:34
+msgid "Cover"
+msgstr ""
+
 msgid "Cover Height (mm)"
 msgstr "आवरण उचाइ (मि.मि.)"
 
-#: root/src/bookcovers/edit.tt:45
 msgid "Cover Width (mm)"
 msgstr "आवरण चौडाइ (मि.मि.)"
 
-#: lib/AmuseWikiFarm/Controller/BookCovers.pm:175
 msgid "Cover removed"
 msgstr "आवरण हटाइयो"
 
-#: root/src/bookcovers/listing.tt:93 root/src/console/alias_display.tt:105
-#: root/src/console/alias_display.tt:137 root/src/edit/newtext.tt:350
-#: root/src/nodes/node_root.tt:12 root/src/nodes/node_root.tt:76
 msgid "Create"
 msgstr "सिर्जना गर्नुहोस्"
 
-#: root/src/bookcovers/edit.tt:6
 msgid "Create a book cover"
 msgstr ""
 
-#: root/src/aggregation/edit.tt:11 root/src/aggregation/manage.tt:159
 msgid "Create a new aggregation"
 msgstr ""
 
-#: root/src/aggregation/series.tt:15 root/src/aggregation/series.tt:18
 msgid "Create a new aggregation for this series"
 msgstr ""
 
-#: root/src/settings/annotations.tt:96
 msgid "Create a new annotation."
 msgstr ""
 
-#: root/src/settings/categories.tt:107
-msgid "Create a new category type. Please use only lowercase ASCII letters"
+msgid "Create a new category"
 msgstr ""
 
-#: root/src/nodes/display.tt:26 root/src/nodes/display.tt:30
 msgid "Create a new child collection"
 msgstr ""
 
-#: root/src/settings/formats.tt:87
 msgid "Create a new format"
 msgstr ""
 
 # .
-#: root/src/layout.tt:518 root/src/user/create.tt:3
 msgid "Create a new librarian"
 msgstr ""
 
-#: root/src/aggregation/edit_series.tt:11 root/src/aggregation/manage.tt:51
 msgid "Create a new series"
 msgstr ""
 
-#: root/src/layout.tt:437
 msgid "Create a new special page"
 msgstr ""
 
-#: root/src/aggregation/aggregation.tt:14
-#: root/src/aggregation/aggregation.tt:17
 msgid "Create a new text for this aggregation"
 msgstr ""
 
-#: root/src/nodes/display.tt:19 root/src/nodes/display.tt:23
 msgid "Create a new text for this collection"
 msgstr ""
 
-#: root/src/admin/show_users.tt:63 root/src/admin/show_users.tt:77
-#: root/src/siteadmin/show_users.tt:55
 msgid "Create a new user"
 msgstr ""
 
-#: root/src/console/git_display.tt:138
-msgid "Create a public repository on GitLab, GitHub or similar services (or on your own server). "
+msgid ""
+"Create a public repository on GitLab, GitHub or similar services (or on your "
+"own server). "
 msgstr ""
 
-#: root/src/console/alias_display.tt:110
 msgid "Create a topic alias"
 msgstr ""
 
-#: root/src/console/alias_display.tt:78
 msgid "Create an author alias"
 msgstr ""
 
-#: root/src/admin/list.tt:94
 msgid "Create new site"
 msgstr ""
 
-#: root/src/user/create.tt:52
 msgid "Create user and mail password"
 msgstr ""
 
-#: root/src/admin/jobs.tt:58 root/src/bookcovers/listing.tt:20
-#: root/src/console/git_display.tt:87
 msgid "Created"
 msgstr "सिर्जना गरियो।"
 
-#: root/src/admin/show_users.tt:8 root/src/siteadmin/show_users.tt:8
 msgid "Created by"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:113 root/src/publish/pending.tt:98
 msgid "Created new text"
 msgstr "नयाँ पाठ सिर्जना गरियो।"
 
-#: root/src/tasks/rebuild.tt:14
 msgid "Current time"
 msgstr "हालको समय"
 
-#. ($c->stash->{site}->canonical)
-#. (site.canonical)
-#: lib/AmuseWikiFarm/Controller/Settings.pm:48
-#: lib/AmuseWikiFarm/Controller/Settings.pm:78 root/src/layout.tt:538
-msgid "Custom formats for %1"
+msgid "Custom formats"
 msgstr ""
 
-#: root/src/admin/edit.tt:362
 msgid "Custom home page"
 msgstr "अनुकूलित गृह पृष्ठ"
 
-#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:144
-#: root/src/bookbuilder/index.tt:132 root/src/edit/preview.tt:39
-#: root/src/include/preamble.tt:56 root/src/publish/pending.tt:26
 msgid "Date"
 msgstr "मिति"
 
 # .
-#: root/src/edit/edit.tt:720 root/src/edit/newtext.tt:134
 msgid "Date of the original publication"
 msgstr "मूल प्रकाशनको मिति"
 
-#: root/src/aggregation/edit.tt:109 root/src/aggregation/manage.tt:70
 msgid "Day"
 msgstr "दिन"
 
 # .
-#: root/src/include/bbform.tt:391
 msgid "Default"
 msgstr "पूर्वनिर्धारित"
 
-#: root/src/admin/edit.tt:347
 msgid "Default sorting for the category text list"
 msgstr "श्रेणीको पाठसूचीका लागि पूर्वनिर्धारित क्रमबद्धता"
 
-#: root/src/admin/edit.tt:841
 msgid "Default value if blank:"
 msgstr "खाली भएमा पूर्वनिर्धारित मान:"
 
-#: root/src/layout.tt:468
 msgid "Deferred/Deleted texts"
 msgstr "स्थगित/हटाइएका पाठहरू"
 
 # .
-#: root/src/admin/jobs.tt:76 root/src/admin/show_users.tt:33
-#: root/src/admin/show_users.tt:9 root/src/attachments/orphans.tt:24
-#: root/src/bookbuilder/index.tt:285 root/src/bookbuilder/index.tt:45
-#: root/src/category-details-edit.tt:22 root/src/console/alias_display.tt:177
-#: root/src/publish/pending.tt:21 root/src/siteadmin/show_users.tt:9
 msgid "Delete"
 msgstr "हटाउनुहोस्"
 
-#: root/src/include/edit_node.tt:167
 msgid "Delete permanently"
 msgstr ""
 
 #. (remote.name)
-#: root/src/console/git_display.tt:46
 msgid "Delete remote repository %1"
 msgstr ""
 
-#: root/src/attachments/orphans.tt:59
 msgid "Delete selected attachments"
 msgstr "छानिएका संलग्नकहरू मेटाउनुहोस्।"
 
-#: root/src/publish/pending.tt:133
 msgid ""
 "Deleting a revision is safe if a text has been\n"
 "    published. Otherwise deleting it you'll lose the unpublished changes"
 msgstr ""
 
-#: root/src/aggregation/edit.tt:136 root/src/aggregation/edit_series.tt:68
-#: root/src/attachments/edit.tt:32 root/src/attachments/list.tt:24
-#: root/src/settings/edit_format.tt:25 root/src/settings/formats.tt:10
 msgid "Description"
 msgstr "विवरण"
 
-#: root/src/edit/edit.tt:631 root/src/edit/edit.tt:632
 msgid "Description item"
 msgstr "विवरण वस्तु"
 
 # .
-#: root/src/edit/edit.tt:635
 msgid ""
 "Description lists use a double colon to separate the\n"
 "        term and the description."
 msgstr ""
 
-#: root/src/edit/newtext.tt:13 root/src/edit/newtext.tt:283
-msgid "Desired URI"
-msgstr "चाहिएको URI"
-
-#: root/src/console/alias_display.tt:151 root/src/include/mirror-infos.tt:25
 msgid "Destination"
 msgstr "गन्तव्य"
 
-#: root/src/federation/show.tt:28
 msgid "Details"
 msgstr "विवरणहरू"
 
-#: root/src/search/index.tt:39
 msgid "Did you mean:"
 msgstr "के तपाईंले यो भन्न खोज्नुभएको हो?:"
 
-#: root/src/console/git_fine_diff.tt:7
 msgid "Diff"
 msgstr "भिन्न"
 
-#: root/src/edit/revs.tt:18
 msgid "Differences"
 msgstr "फरकहरू"
 
-#: root/src/admin/edit.tt:153
 msgid ""
 "Directory with templates in the site repository, e.g.\n"
 "        \"templates\" (ASCII only). Do not set it unless you know\n"
 "        exactly what you are doing"
 msgstr ""
 
-#: root/src/admin/edit.tt:555
 msgid "Disable /mirror/ URL for anonymous users"
 msgstr ""
 
-#: root/src/admin/edit.tt:628
+msgid "Display only, this goes into the title page"
+msgstr ""
+
 msgid "Display the latest entries on special pages"
 msgstr ""
 
-#: root/src/include/markitup.tt:85
 msgid "Display url as"
 msgstr ""
 
 # .
-#: root/src/admin/edit.tt:930 root/src/include/bbform.tt:247
 msgid "Division factor"
 msgstr "विभाजन कारक"
 
 # .
-#: root/src/include/bbform.tt:489
 msgid "Do not create a cover page and start the text on the first page"
 msgstr "आवरण पृष्ठ नबनाउनुहोस् र पहिलो पृष्ठबाटै पाठ सुरु गर्नुहोस्।"
 
-#: root/src/admin/edit.tt:604
 msgid "Do not enforce save message"
 msgstr ""
 
-#: root/src/admin/edit.tt:123
 msgid "Do not redirect aliases to canonical"
 msgstr ""
 
 # .
-#: root/src/include/bbform.tt:522
 msgid "Do not use bold fonts"
 msgstr "बोल्ड फन्टहरू प्रयोग नगर्नुहोस्।"
 
 # .
-#: root/src/bookbuilder/index.tt:242
 msgid "Do you also need a cover?"
 msgstr "के तपाईंलाई आवरण पनि चाहिन्छ?"
 
-#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:142
 msgid "Document type"
 msgstr "कागजातको प्रकार"
 
-#: root/src/federation/show.tt:29
 msgid "Domain"
 msgstr "डोमेन"
 
 # .
-#: lib/AmuseWikiFarm/Controller/Tasks.pm:87 root/src/help/opds.tt:110
 msgid "Done"
 msgstr "सम्पन्न भयो।"
 
 # .
-#: root/src/edit/edit.tt:682
 msgid "Double bars"
 msgstr "दुईवटा ठाडा धर्काहरु"
 
-#: root/src/aggregation/edit.tt:158 root/src/bookcovers/edit.tt:12
-#: root/src/bookcovers/edit.tt:235 root/src/bookcovers/edit.tt:247
-#: root/src/bookcovers/listing.tt:23 root/src/include/annotation-display.tt:13
 msgid "Download"
 msgstr "डाउनलोड गर्नुहोस्।"
 
-#: root/src/include/preamble.tt:246
+msgid "Download Backup"
+msgstr ""
+
+msgid "Download Current Catalog CSV"
+msgstr ""
+
 msgid "Downloads"
 msgstr "डाउनलोडहरू"
 
-#: root/src/include/edit_node.tt:50 root/src/include/edit_node.tt:75
 msgid "Drag to reorder"
 msgstr "पुनःक्रमबद्ध गर्न तान्नुहोस्।"
 
-#: root/src/search/index.tt:23
 msgid "E.g. some word AND title:\"My Title\" AND author:Author OR year:2017"
-msgstr "उदाहरणका लागि केही शब्द र शीर्षक: \"मेरो शीर्षक\" र लेखक: लेखनाथ पौडेल वा वर्ष: २०१७"
+msgstr ""
+"उदाहरणका लागि केही शब्द र शीर्षक: \"मेरो शीर्षक\" र लेखक: लेखनाथ पौडेल वा वर्ष: २०१७"
 
-#: root/src/admin/edit.tt:664
 msgid "EPUB"
 msgstr "EPUB"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1237
 msgid "EPUB (for mobile devices)"
 msgstr "EPUB (मोबाइल उपकरणका लागि)"
 
-#: root/src/include/bbform.tt:23
 msgid "EPUB + HTML"
 msgstr "EPUB+HTML"
 
-#: root/src/include/bulk_job.tt:19
 msgid "ETA"
 msgstr "ETA"
 
-#: lib/AmuseWikiFarm/Controller/BookCovers.pm:95
-#: root/src/aggregation/aggregation.tt:11 root/src/aggregation/series.tt:12
-#: root/src/bookcovers/listing.tt:45 root/src/bookcovers/listing.tt:47
-#: root/src/console/alias_display.tt:185 root/src/console/translations.tt:53
-#: root/src/nodes/display.tt:16
 msgid "Edit"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:170
 msgid "Edit Aggregation"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:61
 msgid "Edit Series"
 msgstr ""
 
-#: root/src/include/attachment.tt:49
 msgid "Edit attachment description"
 msgstr ""
 
 #. ($format->format_name)
-#: lib/AmuseWikiFarm/Controller/Settings.pm:149
 msgid "Edit format %1"
 msgstr ""
 
-#: root/src/layout.tt:589
 msgid "Edit full site configuration"
 msgstr ""
 
 # .
-#: root/src/admin/edit.tt:1313 root/src/user/edit.tt:17
-#: root/src/user/edit_options.tt:16
 msgid "Edit screen layout options"
 msgstr ""
 
 #. (esite.id)
-#: root/src/admin/edit.tt:20
 msgid "Edit site %1"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Settings.pm:33 root/src/layout.tt:532
 msgid "Edit site configuration"
 msgstr "साइट कन्फिगरेसन सम्पादन गर्नहोस्।"
 
-#: root/src/help/faq.tt:48
 msgid "Edit the text you want to unpublish and add this line to the header:"
 msgstr "तपाईंले अप्रकाशित गर्न चाहनुभएको पाठ सम्पादन गर्नुहोस् र हेडरमा यो लाइन थप्नुहोस्:"
 
-#: root/src/include/preamble.tt:284 root/src/include/preamble.tt:285
 msgid "Edit this text"
 msgstr "यो पाठ सम्पादन गर्नुहोस्।"
 
 # .
 #. (user.username)
-#: root/src/admin/show_user_details.tt:6 root/src/user/edit.tt:5
-#: root/src/user/edit_options.tt:4
 msgid "Edit user %1"
 msgstr ""
 
 # .
-#: lib/AmuseWikiFarm/Controller/Edit.pm:224 root/src/edit/edit.tt:114
-#: root/src/edit/edit.tt:19 root/src/edit/revs.tt:3
 msgid "Editing"
 msgstr ""
 
-#: root/src/settings/annotations.tt:17
-msgid "Effect"
-msgstr "प्रभाव"
-
-#: root/src/admin/show_user_details.tt:27 root/src/admin/show_users.tt:10
-#: root/src/siteadmin/show_users.tt:10 root/src/user/create.tt:37
-#: root/src/user/edit.tt:46
 msgid "Email"
 msgstr "इमेल"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:300
 msgid "Email sent!"
 msgstr "इमेल पठाइयो!"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:344
 msgid "Email updated"
 msgstr "इमेल अद्यावधिक गरियो।"
 
-#: root/src/user/edit.tt:12 root/src/user/edit_options.tt:11
 msgid "Email, password, locale"
 msgstr "इमेल, पासवर्ड, भाषा/क्षेत्र"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/User.pm:121
 msgid "Emails do not match"
 msgstr "इमेल ठेगानाहरू मेल खाँदैनन्।"
 
-#: root/src/include/bbform.tt:116
 msgid "Embed fonts in the EPUB file"
 msgstr ""
 
-#: root/src/admin/edit.tt:324
 msgid "Enable \"What links here\" feature"
 msgstr ""
 
-#: root/src/admin/edit.tt:340
 msgid "Enable search suggestions (did you mean...)"
 msgstr "खोज सुझावहरू सक्षम गर्नुहोस् (के तपाईं ... लाई जनाउँदै हुनुहुन्छ?)"
 
-#: root/src/admin/edit.tt:316
 msgid "Enable title ordering by SKU"
 msgstr ""
 
-#: root/src/admin/edit.tt:615
 msgid "Enforce e-mail on submission"
 msgstr ""
 
-#: root/src/publish/pending.tt:84
 msgid "Erase this revision"
 msgstr "यो संशोधन हटाउनुहोस्।"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1835
 msgid "Error converting the upload file. Is it an HTML file?"
 msgstr "अपलोड गरिएको फाइल रूपान्तरण गर्दा त्रुटि भयो। के यो HTML फाइल हो?"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:303
 msgid "Error sending mail!"
 msgstr "इमेल पठाउन त्रुटि भयो!"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1851
 msgid "Error while converting the HTML. Sorry."
 msgstr ""
 
 #. ($res->{error} || "Unknwon error")
-#: lib/AmuseWikiFarm/Controller/Federation.pm:170
 msgid "Error: %1"
 msgstr "त्रुटि: %1"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:389 root/src/admin/jobs.tt:73
-#: root/src/attachments/list.tt:30
 msgid "Errors"
 msgstr "त्रुटिहरू"
 
-#: lib/AmuseWikiFarm/Archive/StaticIndexes.pm:132
 msgid "Estimated pages"
 msgstr "अनुमानित पृष्ठ सङ्ख्या"
 
-#: root/src/help/opds.tt:6
 msgid ""
 "Even if this site has a responsive, mobile-friendly layout,\n"
 "  it does not provide a dedicated mobile application."
@@ -1318,7 +1017,6 @@ msgstr ""
 "यो साइटको लेआउट मोबाइलमैत्री र प्रतिक्रियाशील भए पनि\n"
 " यसले छुट्टै मोबाइल एप उपलब्ध गराउँदैन।"
 
-#: root/src/edit/newtext.tt:199
 msgid ""
 "Every\n"
 "        section will generate a slide. You need to do proper\n"
@@ -1328,228 +1026,177 @@ msgstr ""
 " खण्डबाट एउटा स्लाइड बन्नेछ। यो सुविधा काम गर्न खण्डहरूको सही\n"
 " विभाजन गर्नु आवश्यक छ।"
 
-#: root/src/include/bbform.tt:732
 msgid ""
 "Exactly like 2up, but the sheets are meant to be cut\n"
 "        horizontally first and then stack on each other. This way you\n"
 "        can print, for example, A6 booklets on A4."
 msgstr ""
 
-#: root/src/edit/edit.tt:541 root/src/edit/edit.tt:547
-#: root/src/edit/edit.tt:560 root/src/edit/edit.tt:562
-#: root/src/include/edit_node.tt:87 root/src/include/edit_node.tt:96
 msgid "Example"
 msgstr "उदाहरण"
 
-#: root/src/include/mirror-infos.tt:26
 msgid "Exception"
 msgstr "अपवाद"
 
-#: root/src/console/alias_display.tt:142
 msgid "Existing redirections"
 msgstr "विद्यमान पुनर्निर्देशनहरू"
 
-#: mkits/git_action/body.txt:5
 msgid "Expected pages"
 msgstr "अपेक्षित पृष्ठहरू"
 
-#: root/src/settings/annotations.tt:23
-msgid "Exposed to OAI-PMH as shelf location code"
-msgstr ""
-
-#: root/src/settings/annotations.tt:29
-msgid "Exposed to OAI-PMH as trade price"
-msgstr ""
-
-#: root/src/include/bulk_job.tt:12
 msgid "Failed"
 msgstr "असफल"
 
 #. ("$name $url")
-#: lib/AmuseWikiFarm/Controller/Console.pm:93
 msgid "Failed to add remote repository %1"
 msgstr ""
 
 #. ($name)
-#: lib/AmuseWikiFarm/Controller/Console.pm:107
 msgid "Failed to remove Remote repository %1"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Federation.pm:40
-#: root/src/federation/details.tt:4 root/src/federation/show.tt:14
-#: root/src/federation/show.tt:4 root/src/layout.tt:568
-#: root/src/tasks/show_bulk_job.tt:15
+msgid "Failure parsing your file"
+msgstr ""
+
 msgid "Federation"
 msgstr "संघ"
 
-#: root/src/admin/edit.tt:657
 msgid "Feed enclosure method (OPDS and RSS)"
 msgstr "फिड इनक्लोजर विधि (OPDS र RSS)"
 
-#: root/src/federation/show.tt:81
 msgid "Fetch"
 msgstr ""
 
-#: root/src/settings/annotations.tt:74
+msgid "Field separator for multiple values"
+msgstr ""
+
 msgid "File"
 msgstr "फाइल"
 
-#: root/static/js/amw-batch-upload.js:83
 msgid "File already in the body"
 msgstr "फाइल पहिले नै शरीरमा छ"
 
-#: root/src/settings/formats.tt:14
 msgid "File extension"
 msgstr "फाइल एक्सटेन्सन"
 
-#: lib/AmuseWikiFarm/Controller/API.pm:132
-#: lib/AmuseWikiFarm/Controller/API.pm:133
 msgid "File format not allowed"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/API.pm:134
 msgid "File too big"
 msgstr "फाइल धेरै ठूलो छ।"
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:557
 msgid "File uploaded!"
 msgstr "फाइल अपलोड भयो!"
 
-#: root/src/federation/show.tt:31
 msgid "Files"
 msgstr "फाइलहरू"
 
-#: lib/AmuseWikiFarm/Controller/Attachments.pm:68
-#: root/src/attachments/list.tt:83 root/src/attachments/orphans.tt:6
 msgid "Files not referenced by any text"
 msgstr "कुनै पनि पाठद्वारा सन्दर्भित नगरिएका फाइलहरू"
 
-#: root/src/include/bbform.tt:1010
-msgid "Fill with blank pages before the last page if the signature is not full."
+msgid ""
+"Fill with blank pages before the last page if the signature is not full."
 msgstr "सिग्नेचर पूरा नभए अन्तिम पृष्ठअघि खाली पृष्ठहरू थप्नुहोस्।"
 
-#: root/src/edit/edit.tt:226
 msgid "Filters"
 msgstr "फिल्टरहरू"
 
 # .
-#: root/src/help/opds.tt:85
 msgid "Find the add catalogue menu."
 msgstr ""
 
 # .
-#: root/src/help/opds.tt:71
 msgid "Find the network library menu, or equivalent."
 msgstr ""
 
-#: root/src/bookcovers/listing.tt:25
 msgid "Finished"
 msgstr "समाप्त भयो"
 
-#: root/src/static-indexes.tt:96
 msgid "First"
 msgstr "पहिलो"
 
 # .
-#: root/src/edit/edit.tt:693
 msgid "First Author and Second Author"
 msgstr "पहिलो लेखक र दोस्रो लेखक"
 
-#: root/src/edit/edit.tt:698
 msgid "First Author, Second Author"
 msgstr "पहिलो लेखक, दोस्रो लेखक"
 
-#: root/src/edit/edit.tt:807
+msgid "First Edition Date"
+msgstr ""
+
 msgid "First slide"
 msgstr "पहिलो स्लाइड"
 
-#: root/src/admin/edit.tt:672
 msgid "First text attachment or EPUB"
 msgstr "पहिलो पाठ संलग्नक वा EPUB"
 
-#: root/src/help/faq.tt:73
 msgid "First you have to unpublish it via #DELETED."
 msgstr "पहिले #DELETED मार्फत प्रकाशनबाट हटाउनुपर्छ।"
 
 # .
-#: root/src/edit/edit.tt:245
 msgid "Fix typography (smart quotes)"
 msgstr "टायपोग्राफी (स्मार्ट कोट्स) ठीक गर्नुहोस्।"
 
-#: root/src/include/bbform.tt:881
 msgid "Fixed 16 pages signatures on 2 sheets, with double individual folding."
 msgstr ""
 
-#: root/src/include/bbform.tt:862
 msgid "Fixed 16 pages signatures on a single sheet, with triple folding."
 msgstr ""
 
-#: root/src/bookbuilder/schemas.tt:37 root/src/include/bbform.tt:846
-msgid "Fixed signatures of 8 pages, to be cut horizontally, folded individually, and bound together."
+msgid ""
+"Fixed signatures of 8 pages, to be cut horizontally, folded individually, "
+"and bound together."
 msgstr ""
 
-#: root/src/admin/edit.tt:480
 msgid "Fixed topic list"
 msgstr ""
 
-#: root/src/bookcovers/edit.tt:67
 msgid "Flap Width (mm)"
 msgstr "फ्ल्याप चौडाइ (मि.मि.)"
 
-#: root/src/bookcovers/edit.tt:125
 msgid "Folding Margin"
 msgstr "फोल्डिङ मार्जिन"
 
-#: root/src/bookcovers/edit.tt:162
 msgid "Font"
 msgstr "फन्ट"
 
 # .
-#: lib/AmuseWikiFarm/Controller/BookBuilder.pm:401
-#: root/src/bookbuilder/fonts.tt:4 root/src/include/bbform.tt:37
 msgid "Font preview"
 msgstr "फन्ट पूर्वावलोकन"
 
-#: root/src/admin/edit.tt:970
 msgid "Font size"
 msgstr "फन्ट साइज"
 
-#: root/src/edit/footnotes.tt:15
 msgid "Footnote"
 msgstr "पादटिप्पणी"
 
 #. ($rev->title->uri)
-#: lib/AmuseWikiFarm/Controller/Edit.pm:720
 msgid "Footnote report for %1"
 msgstr "%1 का पादटिप्पणी प्रतिवेदन"
 
-#: root/src/edit/edit.tt:47
 msgid "Footnote report in other tab"
 msgstr "अर्को ट्याबमा पादटिप्पणी रिपोर्ट"
 
-#: root/src/edit/edit.tt:384 root/src/edit/edit.tt:49 root/src/edit/edit.tt:536
 msgid "Footnotes"
 msgstr "पादटिप्पणीहरू"
 
-#: root/src/edit/footnotes.tt:3
 msgid "Footnotes Report"
 msgstr "पादटिप्पणी प्रतिवेदन"
 
 #. ($error->{footnotes},                                      $error->{footnotes_found},                                      $error->{references},                                      $error->{references_found})
-#: lib/AmuseWikiFarm/Controller/Edit.pm:457
-msgid "Footnotes mismatch: found %1 footnotes (%2) and found %3 footnote references in the body (%4), ignoring changes."
+msgid ""
+"Footnotes mismatch: found %1 footnotes (%2) and found %3 footnote references "
+"in the body (%4), ignoring changes."
 msgstr ""
 
-#: root/src/edit/newtext.tt:164
-msgid "For texts from the internet use"
+msgid "For texts from the internet use: Retrieved on DATE from URL"
 msgstr ""
 
 # .
-#: root/src/admin/edit.tt:1101 root/src/include/bbform.tt:574
 msgid "For texts without a table of content, start text on the very first page"
 msgstr "विषयसूची नभएका पाठहरूको लागि, पहिलो पृष्ठमै पाठ सुरु गर्नुहोस्।"
 
-#: root/src/console/alias_display.tt:23
 msgid ""
 "For topics and authors redirections, you can create them\n"
 "  here"
@@ -1558,96 +1205,71 @@ msgstr ""
 " यहाँ सिर्जना गर्न सक्नुहुन्छ।"
 
 # .
-#: root/src/edit/edit.tt:500
 msgid "Force a line break."
 msgstr "पङ्क्ति विच्छेद अनिवार्य गर्नुहोस्।"
 
-#: root/src/publish/pending.tt:54
 msgid "Force publishing"
 msgstr ""
 
-#: root/src/settings/formats.tt:81
 msgid "Format name"
 msgstr "ढाँचाको नाम"
 
-#: lib/AmuseWikiFarm/Controller/Settings.pm:100
 msgid "Format successfully created"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Settings.pm:142
 msgid "Format successfully updated"
 msgstr ""
 
-#: root/src/admin/edit.tt:871
 msgid "Formats"
 msgstr "ढाँचाहरू"
 
 # .
-#: lib/AmuseWikiFarm/Controller/Listing.pm:41
-#: lib/AmuseWikiFarm/Role/Controller/RegularListing.pm:31
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:5007
 msgid "Full list of texts"
 msgstr "पाठहरूको पूर्ण सूची"
 
-#: root/src/admin/edit.tt:1239
 msgid "Full tag cloud"
 msgstr "पूर्ण ट्याग क्लाउड"
 
-#: root/src/search/index.tt:20
 msgid "Full text search"
 msgstr "पूर्ण पाठ खोज"
 
-#: root/src/admin/edit.tt:1125
 msgid "Full width, fluid layout"
 msgstr ""
 
-#: root/src/admin/edit.tt:219
 msgid "General configuration"
 msgstr "सामान्य कन्फिगरेसन"
 
-#: root/src/settings/categories.tt:14
-msgid "Generate Index"
+msgid "Generate Index Page"
 msgstr ""
 
 # .
-#: root/src/admin/edit.tt:8
 msgid "Generic (fits in A4 and Letter)"
 msgstr "सामान्य (A4 र लेटर साइज कागजमा मिल्ने)"
 
-# .
-#: root/src/edit/newtext.tt:291
-msgid "Get generated URI"
-msgstr "URI सिर्जना गर्नुहोस्।"
-
-#: root/src/console/git_display.tt:144
-msgid "Get the repository HTTPS URL, e.g. https://example.com/git/test and add it using the form you can find above. You can have one personal repository."
+msgid ""
+"Get the repository HTTPS URL, e.g. https://example.com/git/test and add it "
+"using the form you can find above. You can have one personal repository."
 msgstr ""
 
 # .
-#: root/src/console/git_fine_diff.tt:4
 msgid "Git"
 msgstr "गिट"
 
 # .
-#: lib/AmuseWikiFarm/Controller/Console.pm:78
-#: root/src/tasks/show_bulk_job.tt:10
 msgid "Git console"
 msgstr "गिट कन्सोल"
 
 # .
-#: lib/AmuseWikiFarm/Controller/Console.pm:50
 msgid "Git is not enabled on this site"
 msgstr ""
 
 # .
-#: root/src/admin/edit.tt:1151
 msgid ""
 "HTML code to append to each regular page, inserted\n"
 "            verbatim, so be careful"
 msgstr ""
 
 # .
-#: root/src/admin/edit.tt:1135
 msgid ""
 "HTML to append to each special page, inserted\n"
 "            verbatim, now you have a chance to screw up everything, so\n"
@@ -1655,75 +1277,66 @@ msgid ""
 msgstr ""
 
 # .
-#: root/src/admin/edit.tt:1195
 msgid "HTML to insert in the footer of the layout, below the links"
 msgstr "लिङ्कहरूको तल, लेआउटको फुटरमा राख्ने HTML"
 
-#: root/src/admin/edit.tt:1210
 msgid "HTML to insert into the left sidebar"
 msgstr ""
 
-#: root/src/admin/edit.tt:1224
 msgid "HTML to insert into the right sidebar"
 msgstr ""
 
-#: root/src/admin/edit.tt:1181
 msgid "HTML to insert on the bottom of the layout, above the footer"
 msgstr ""
 
-#: root/src/admin/edit.tt:1167
-msgid "HTML to insert on the top of the layout, behind the navigation bar and below the banner"
+msgid ""
+"HTML to insert on the top of the layout, behind the navigation bar and below "
+"the banner"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:166 root/src/utils/import.tt:8
 msgid "HTML/Word Importer"
 msgstr "HTML/वर्ड इम्पोर्टर"
 
 # .
-#: root/src/admin/edit.tt:6
 msgid "Half Letter paper"
 msgstr "आधा लेटर साइज कागज"
 
 # .
-#: root/src/settings/categories.tt:10
 msgid "Headers"
 msgstr "हेडरहरू"
 
 # .
-#: root/src/include/markitup.tt:17 root/src/include/markitup.tt:22
-#: root/src/include/markitup.tt:27 root/src/include/markitup.tt:32
-#: root/src/include/markitup.tt:37
 msgid "Heading"
 msgstr "हेडिंग"
 
 # .
-#: root/src/edit/edit.tt:377 root/src/edit/edit.tt:402
 msgid "Headings"
 msgstr "हेडिंगहरु"
 
 # .
-#: root/src/include/bbform.tt:212 root/src/include/bbform.tt:963
 msgid "Height:"
 msgstr "उचाइ:"
 
 # .
-#: root/src/console/translations.tt:7 root/src/console/translations.tt:8
 msgid "Help"
 msgstr "सहयोग"
 
 # .
-#: root/src/settings/categories.tt:20
 msgid "Help Text"
 msgstr "सहयोग पाठ"
 
 # .
-#: root/src/include/bbform.tt:126
 msgid "Here you can find a preview of the Beamer themes and color themes"
 msgstr ""
 
+msgid ""
+"Here you can provide a spreadsheet with your bibliographical entries. We are "
+"going to create an entry for each record. First you need to set the field "
+"names. Empty fields will be ignored."
+msgstr ""
+
 # .
-#: root/src/bookbuilder/index.tt:270
 msgid ""
 "Here you can save or load your templates. The text list\n"
 "      and the cover image are excluded by the saved settings. You can\n"
@@ -1731,61 +1344,49 @@ msgid ""
 msgstr ""
 
 # .
-#: root/src/admin/edit.tt:931
 msgid "Higher division factor means narrower margins"
 msgstr "उच्च विभाजन कारकले साँघुरो मार्जिन जनाउँछ।"
 
-#: root/src/admin/edit.tt:668
 msgid "Highest priority format"
 msgstr ""
 
 # .
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:299
 msgid "Home"
 msgstr "गृहपृष्ठ"
 
 # .
-#: root/src/console/git_display.tt:101
 msgid "How are you going to access Git?"
 msgstr "तपाईं Git कसरी पहुँच गर्नुहुनेछ?"
 
 # .
-#: root/src/help/faq.tt:27 root/src/help/faq.tt:8
 msgid "How do I create a landing page?"
 msgstr "ल्यान्डिङ पेज कसरी बनाउने?"
 
 # .
-#: root/src/help/faq.tt:15 root/src/help/faq.tt:6
 msgid "How do I create a special page?"
 msgstr "विशेष पृष्ठ कसरी बनाउने?"
 
 # .
-#: root/src/help/faq.tt:44 root/src/help/faq.tt:9
 msgid "How do I delete a text?"
 msgstr "टेक्स्ट कसरी हटाउने?"
 
 # .
-#: root/src/help/faq.tt:20 root/src/help/faq.tt:7
 msgid "How do I modify a special page?"
 msgstr "विशेष पृष्ठ कसरी परिमार्जन गर्ने?"
 
 # .
-#: root/src/help/faq.tt:10 root/src/help/faq.tt:65
 msgid "How do I purge a text?"
 msgstr "टेक्स्टलाई स्थायी रूपमा कसरी हटाउने?"
 
 # .
-#: root/src/help/faq.tt:11 root/src/help/faq.tt:83
 msgid "How do I redirect to another page?"
 msgstr "अर्को पृष्ठमा पुनर्निर्देशन कसरी गर्ने?"
 
 # .
-#: root/src/user/create.tt:59 root/src/user/edit.tt:79
 msgid "How to choose a password"
 msgstr "पासवर्ड कसरी छान्ने?"
 
 # .
-#: root/src/help/opds.tt:10
 msgid ""
 "However, you can browse, search, download and read the texts\n"
 "  from mobile reading applications which support the so-called OPDS\n"
@@ -1796,54 +1397,46 @@ msgstr ""
 "ब्राउज, खोज, डाउनलोड र पढ्न सक्नुहुन्छ।"
 
 # .
-#: root/src/user/human.tt:22
 msgid "I am human"
 msgstr "म मानिस हुँ।"
 
 # .
-#: root/src/console/git_display.tt:106
 msgid "I have a system user with SSH access"
 msgstr ""
 
 # .
-#: root/src/include/bbform.tt:654
 msgid "I want an imposed (ready to print) PDF"
 msgstr "मलाई छपाईका लागि तयार (इम्पोज्ड) PDF चाहिन्छ।"
 
 # .
-#: root/src/console/git_display.tt:110
 msgid "I will provide my remote repository"
 msgstr ""
 
 # .
-#: root/src/aggregation/manage.tt:12 root/src/aggregation/manage.tt:60
-#: root/src/bookcovers/listing.tt:18 root/src/include/mirror-infos.tt:22
 msgid "ID"
 msgstr "परिचय"
 
 # .
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4648
-#: root/src/aggregation/aggregation.tt:55 root/src/aggregation/edit.tt:127
-#: root/src/aggregation/manage.tt:72
 msgid "ISBN"
 msgstr "ISBN"
 
 # .
-#: root/src/admin/jobs.tt:43 root/src/admin/list.tt:12
 msgid "Id"
 msgstr "परिचय"
 
 # .
-#: root/src/settings/annotations.tt:77
 msgid "Identifier"
 msgstr "परिचयकर्ता"
 
 # .
-#: root/src/edit/newtext.tt:49
-msgid "If by chance another text with the same author and title exists, choose the desired URI using the field below inserting author, title and a number, e.g. my-author-my-title-1"
-msgstr "यदि संयोगवश सोही लेखक र शीर्षक भएको अर्को पाठ अवस्थित छ भने, तलको फिल्डमा लेखक, शीर्षक र एउटा संख्या राखेर इच्छित URI चयन गर्नुहोस्, जस्तै my-author-my-title-1।"
+msgid ""
+"If by chance another text with the same author and title exists, choose the "
+"desired URI using the field below inserting author, title and a number, e.g. "
+"my-author-my-title-1"
+msgstr ""
+"यदि संयोगवश सोही लेखक र शीर्षक भएको अर्को पाठ अवस्थित छ भने, तलको फिल्डमा लेखक, "
+"शीर्षक र एउटा संख्या राखेर इच्छित URI चयन गर्नुहोस्, जस्तै my-author-my-title-1।"
 
-#: mkits/resetpassword/body.txt:6
 msgid ""
 "If it was not your intention, please just ignore this mail and\n"
 "your password will not be changed."
@@ -1851,25 +1444,26 @@ msgstr ""
 "यदि यो तपाईंको उद्देश्य थिएन भने यो इमेल बेवास्ता गर्नुहोस्\n"
 "; तपाईंको पासवर्ड परिवर्तन हुने छैन।"
 
-#: mkits/git_conflict/body.txt:7
-msgid "If it's not the case, please open a bug report at https://github.com/melmothx/amusewiki/issues"
+msgid ""
+"If it's not the case, please open a bug report at https://github.com/"
+"melmothx/amusewiki/issues"
 msgstr ""
 
-#. ('ssl/' _ esite.canonical _ '/key.pem')
-#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
-#. ('ssl/' _ esite.canonical _ '/cert.pem')
-#. ('ssl/' _ esite.canonical _ '/chain.pem')
 #. ("ssl/' _ esite.canonical _ '/key.pem")
 #. ("ssl/' _ esite.canonical _ '/fullchain.pem")
 #. ("ssl/' _ esite.canonical _ '/cert.pem")
 #. ("ssl/' _ esite.canonical _ '/chain.pem")
-#: root/src/admin/edit.tt:1382 root/src/admin/edit.tt:1396
-#: root/src/admin/edit.tt:1410 root/src/admin/edit.tt:1424
+#. ('ssl/' _ esite.canonical _ '/key.pem')
+#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
+#. ('ssl/' _ esite.canonical _ '/cert.pem')
+#. ('ssl/' _ esite.canonical _ '/chain.pem')
 msgid "If not set %1 will be looked up from the application directory."
 msgstr ""
 
+msgid "If not set, the author display is used instead."
+msgstr ""
+
 # .
-#: root/src/edit/edit.tt:782
 msgid ""
 "If present, hide the\n"
 "          generated formats and the information box. This makes sense\n"
@@ -1878,28 +1472,28 @@ msgid ""
 "          files."
 msgstr ""
 
-#: root/src/admin/edit.tt:744
-msgid "If set to a number greater than 0, automatically generate a teaser, with roughly this length"
+msgid ""
+"If set to a number greater than 0, automatically generate a teaser, with "
+"roughly this length"
 msgstr ""
 
-#: root/src/admin/edit.tt:298
 msgid ""
 "If the publication of a text is deferred, list it\n"
 "            with the teaser and the cover without providing access to\n"
 "            the body"
 msgstr ""
 
-#: root/src/admin/edit.tt:567
-msgid "If the user is allowed to publish, speed up the process skipping the revision page if there are no conflicts and automatically redirect to the published text once it is done."
+msgid ""
+"If the user is allowed to publish, speed up the process skipping the "
+"revision page if there are no conflicts and automatically redirect to the "
+"published text once it is done."
 msgstr ""
 
 # .
-#: mkits/commit/body.txt:10
 msgid "If the user provided a mail, it's listed in the mail's CC field"
 msgstr "यदि प्रयोगकर्ताले इमेल प्रदान गर्नुभएको छ भने, यो इमेलको CC फिल्डमा सूचीबद्ध हुन्छ।"
 
 # .
-#: root/src/edit/edit.tt:737
 msgid ""
 "If this line\n"
 "          is present, set the publication date (on this site) to the\n"
@@ -1916,7 +1510,6 @@ msgstr ""
 " RSS र विशेष पृष्ठहरूमा अपडेट ट्रिगर गर्नेछ।"
 
 # .
-#: root/src/edit/edit.tt:753
 msgid ""
 "If this line is\n"
 "          present and the reason is set to something, the text will be\n"
@@ -1927,7 +1520,6 @@ msgstr ""
 " पाठ अभिलेखमा भण्डारण गरिनेछ, तर प्रकाशित गरिने छैन।"
 
 # .
-#: root/src/edit/edit.tt:790
 msgid ""
 "If this line is present, do not create a title page,\n"
 "          but instead start the text on the very first page and\n"
@@ -1940,40 +1532,36 @@ msgstr ""
 " नयाँ पृष्ठमा सुरु हुने छैनन्)।"
 
 # .
-#: root/src/edit/edit.tt:759
 msgid "If this line is present, do not display the table of contents."
 msgstr "यदि यो लाइन उपस्थित छ भने, तालिका प्रदर्शन नगर्नुहोस्।"
 
 # .
-#: root/src/include/bbform.tt:660
 msgid "If you asked for imposition, select an imposition schema"
-msgstr "यदि तपाईंले इम्पोजिसनको लागि अनुरोध गर्नुभएको छ भने, इम्पोजिसन स्किमा चयन गर्नुहोस्:"
+msgstr ""
+"यदि तपाईंले इम्पोजिसनको लागि अनुरोध गर्नुभएको छ भने, इम्पोजिसन स्किमा चयन गर्नुहोस्:"
 
-#: root/src/admin/edit.tt:1449 root/src/tasks/rebuild.tt:3
 msgid ""
 "If you edit some format options, like fonts or paper\n"
 "      dimensions, you may want to rebuild the generated files"
 msgstr ""
 
-#: mkits/resetpassword/body.txt:1
 msgid ""
 "If you forgot your password, you can choose a new one visiting\n"
 "this link (click on it or copy and paste it in your browser):"
 msgstr ""
 
-# .
-#: root/src/edit/newtext.tt:238
-msgid "If you have a file in .doc or .odt, you can easily convert it saving it as HTML"
-msgstr " यदि तपाईंसँग .doc वा .odt फाइल छ भने, तपाईं सजिलैसँग \"Save as HTML\" सुविधा प्रयोग गरेर यसलाई HTML मा रूपान्तरण गर्न सक्नुहुन्छ।"
+msgid "If you leave it blank, it will be automatically populated"
+msgstr ""
 
-#: root/src/tasks/rebuild.tt:7
+msgid "If you need more fields, please see this page."
+msgstr ""
+
 msgid ""
 "If you request a rebuild when one is ongoing, you will\n"
 "    abort the current one."
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:671
 msgid ""
 "If you use it as a teaser image, the image will also\n"
 "      be placed on the first page of the PDF. You can set its width\n"
@@ -1987,64 +1575,55 @@ msgstr ""
 " पाठ चौडाइ अनुपात हो।\n"
 " 1 पूर्ण पाठ चौडाइ हो, 0.5 आधा हो।"
 
-#: root/src/help/faq.tt:34
 msgid ""
 "If your site doesn’t have that, just create a special page and assign\n"
 "the uri \"index\"."
 msgstr ""
 
-#: root/src/help/faq.tt:39
 msgid ""
 "If your site is multilanguage, you can create a language-specific\n"
 "  landing page creating, e.g. \"/special/index-it\", i.e., the\n"
 "  URI \"index\", a dash, and the locale code."
 msgstr ""
 
-#: root/static/js/amw-batch-upload.js:112
 msgid "Image already set as cover"
 msgstr ""
 
 #. ($w, $h, $limit, $limit)
-#: lib/AmuseWikiFarm/Controller/Edit.pm:396
 msgid "Image dimensions %1 x %2 exceed limit of %3 x %4 pixels"
 msgstr ""
 
-# .
-#: root/src/edit/newtext.tt:219
 msgid ""
-"Image uploading may be done on the next step, when you can\n"
-"        review and preview the upload."
+"Image uploading and table formatting may be done on the next step, when you "
+"can review and preview the upload."
 msgstr ""
-"छवि अपलोड अर्को चरणमा गर्न सकिन्छ, जहाँ तपाईंले\n"
-" अपलोडको पूर्वावलोकन र समीक्षा गर्न सक्नुहुन्छ।"
 
 # .
-#: root/src/include/markitup.tt:60
 msgid "Image url"
 msgstr "छवि यूआरएल"
 
 # .
-#: root/src/edit/edit.tt:393 root/src/edit/edit.tt:656
 msgid "Images"
 msgstr "छविहरू"
 
 # .
-#: root/src/bookbuilder/index.tt:443
 msgid "Import session"
 msgstr "सत्र आयात गर्नुहोस्।"
 
+msgid "Import this sheet"
+msgstr ""
+
 # .
-#: lib/AmuseWikiFarm/Controller/BookBuilder.pm:407
-#: root/src/bookbuilder/schemas.tt:3 root/src/include/bbform.tt:649
 msgid "Imposition schemas"
 msgstr "इम्पोजिसन स्किमाहरू"
 
-#: root/src/edit/edit.tt:576
+msgid "In Creation Form"
+msgstr ""
+
 msgid "In both case you will get a reverse indentation."
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:539
 msgid ""
 "In the text, a number within square brackets is interpreted as a\n"
 "          footnote reference, if such footnote exists."
@@ -2053,9 +1632,8 @@ msgstr ""
 " अवस्थित छ भने, पादटिप्पणी सन्दर्भको रूपमा लिइन्छ।"
 
 # .
-#. (c.uri_for_action('/opds/start')
 #. (c.uri_for_action("/opds/start"))
-#: root/src/help/opds.tt:59
+#. (c.uri_for_action('/opds/start')
 msgid ""
 "In this example, we use FBreader, but the procedure is\n"
 "  pretty much the same for all applications. All you have to do is to\n"
@@ -2065,75 +1643,62 @@ msgstr ""
 " लगभग उस्तै हुन्छ। तपाईंले गर्नुपर्ने काम भनेको\n"
 " नेटवर्क लाइब्रेरीहरूमा %1 थप्नु मात्र हो।"
 
-#: root/src/aggregation/manage.tt:108 root/src/aggregation/manage.tt:138
 msgid "Inherited from the series"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:472
 msgid "Inline elements"
 msgstr "इनलाइन तत्वहरू"
 
 # .
-#: root/src/edit/edit.tt:207 root/static/js/amw-batch-upload.js:86
 msgid "Insert the file into the body at the cursor position"
 msgstr "कर्सर रहेको स्थानमा फाइललाई मुख्य भागमा थप्नुहोस्।"
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:302 root/src/layout.tt:444
+msgid "Internal"
+msgstr ""
+
 msgid "Internal list of translations"
 msgstr ""
 
 # .
-#: lib/AmuseWikiFarm/Controller/Federation.pm:222
 msgid "Invalid ID"
 msgstr "अमान्य आईडी"
 
 # .
-#: lib/AmuseWikiFarm/Controller/API.pm:91
 msgid "Invalid URI"
 msgstr "अमान्य URI"
 
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:125
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:227
 msgid "Invalid data!"
 msgstr "अमान्य डाटा!"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/User.pm:90
 msgid "Invalid email"
 msgstr "अमान्य इमेल"
 
 # .
-#: lib/AmuseWikiFarm/Controller/Federation.pm:214
 msgid "Invalid field"
 msgstr "अमान्य क्षेत्र"
 
 # .
-#: lib/AmuseWikiFarm/Controller/Admin.pm:130
 msgid "Invalid name"
 msgstr "अमान्य नाम"
 
 # .
-#: lib/AmuseWikiFarm/Controller/Federation.pm:210
 msgid "Invalid parameter"
 msgstr "अमान्य प्यारामिटर"
 
 # .
-#: lib/AmuseWikiFarm/Controller/Federation.pm:218
 msgid "Invalid target"
 msgstr "अमान्य लक्ष्य"
 
 # .
-#: lib/AmuseWikiFarm/Schema/ResultSet/User.pm:80
 msgid "Invalid username"
 msgstr "अमान्य प्रयोगकर्ता नाम"
 
 # .
-#: root/src/aggregation/edit.tt:37
 msgid "Issue"
 msgstr "समस्या"
 
 # .
-#: root/src/edit/edit.tt:553
 msgid ""
 "It is possible to have an additional set of\n"
 "          footnotes which you use to annote the text (e.g. critical\n"
@@ -2150,7 +1715,6 @@ msgstr ""
 " पादटिप्पणी सन्दर्भहरू राख्न अनुमति छ।"
 
 # .
-#: root/src/edit/edit.tt:745
 msgid ""
 "It is recommended to always set a publication\n"
 "                    date, so the system does not need to rely on the\n"
@@ -2164,626 +1728,453 @@ msgstr ""
 " सम्पादनमा मात्र अद्यावधिक गर्नुहोस् र\n"
 " साना सम्पादनहरूमा यसलाई अपरिवर्तित राख्नुहोस्।"
 
-#: root/src/help/faq.tt:22
 msgid ""
 "It works the same as for regular page, but the link is hidden. Just\n"
 "append \"/edit\" to the url of the page."
 msgstr ""
 
-#: root/src/include/markitup.tt:42
 msgid "Italic"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:381
 msgid "Italics, bold, monospace and code, linebreaks..."
 msgstr "इटालीक, बोल्ड, मोनोस्पेस र कोड, लाइनब्रेकहरू..."
 
 # .
-#: root/src/admin/edit.tt:449
 msgid "JPG, PNG and PDF are always allowed."
 msgstr "JPG, PNG र PDF सधैं प्रयोग गर्न अनुमति छ।"
 
-#: root/src/layout.tt:556
 msgid "Job status"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Admin.pm:161
-#: lib/AmuseWikiFarm/Controller/Tasks.pm:211
 msgid "Jobs"
 msgstr ""
 
-#: root/src/layout.tt:601
 msgid "Jobs (all sites)"
 msgstr ""
 
-#: root/src/tasks/display.tt:13 root/src/tasks/display.tt:85
 msgid "Jobs waiting before yours:"
 msgstr ""
 
-#: root/src/bookbuilder/schemas.tt:24
 msgid "Just packs 2 consecutives logical pages on a physical one."
 msgstr ""
 
 # .
-#: root/src/edit/newtext.tt:341
-msgid ""
-"Keep in mind that I’m cleaning the text and give it\n"
-"        back to you in the markup used on this site. It’s up to you to\n"
-"        check it and finally upload it. Some rarely used markup will\n"
-"        be lost in the process. Please check the preview on the next\n"
-"        step, where you can also insert images."
-msgstr ""
-"टेक्स्टलाई यस साइटमा प्रयोग हुने मार्कअपमा ढाँचाबद्ध गरी\n"
-" तपाईंलाई फिर्ता दिइनेछ। यसलाई जाँच गरी अन्ततः\n"
-" अपलोड गर्नु तपाईंमाथि निर्भर छ। केही दुर्लभ रूपमा प्रयोग हुने मार्कअपहरू\n"
-" यस प्रक्रियामा हराउन सक्छन्। कृपया अर्को चरणमा पूर्वावलोकन गरी \n"
-" जाँच गर्नुहोस्, जहाँ तपाईं छविहरू पनि समावेश गर्न सक्नुहुन्छ।"
-
-# .
-#: root/src/include/bbform.tt:34
 msgid "Keep in mind that some character may be missing in the required font."
 msgstr "ध्यान दिनुहोस् कि आवश्यक फन्टमा केही अक्षरहरू नहुन सक्छन्।"
 
-# .
-#: root/src/edit/newtext.tt:223
-msgid ""
-"Keep in mind that unusually\n"
-"        complex formatting will be stripped. Is it possible to add\n"
-"        tables and images only on the next step."
-msgstr ""
-" ध्यान दिनुहोस् कि जटिल\n"
-" ढाँचाहरू हटाइनेछन्। अर्को चरणमा मात्र\n"
-" तालिका र छविहरू थप्न सकिन्छ।"
-
-# .
-#: root/src/settings/annotations.tt:42
-msgid "Label"
-msgstr "लेबल"
-
-#: root/src/admin/edit.tt:409 root/src/admin/list.tt:16
-#: root/src/bookcovers/edit.tt:176 root/src/edit/newtext.tt:180
 msgid "Language"
 msgstr "भाषा"
 
+msgid "Language ISO code (two letters)"
+msgstr ""
+
 # .
-#: root/src/edit/edit.tt:733
 msgid "Language code of the document (2 or 3 letters). "
 msgstr "पाठको भाषा कोड (२ वा ३ अक्षर)।"
 
-#: root/src/layout.tt:388 root/src/layout.tt:392
 msgid "Language selection"
 msgstr "भाषा छनोट"
 
-#: root/src/admin/edit.tt:689
 msgid "Languages supported"
 msgstr "समर्थित भाषाहरू"
 
-#: root/src/static-indexes.tt:97
 msgid "Last"
 msgstr "अन्तिम"
 
 # .
-#: root/src/tasks/rebuild.tt:18
 msgid "Last successful rebuild"
 msgstr "अन्तिम सफल पुनर्निर्माण"
 
-#: root/src/edit/revs.tt:16 root/src/include/mirror-infos.tt:27
 msgid "Last updated"
 msgstr ""
 
 # .
-#: lib/AmuseWikiFarm/Controller/Latest.pm:58
-#: lib/AmuseWikiFarm/Controller/OPDS.pm:57
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:5020 root/src/admin/edit.tt:787
-#: root/src/layout.tt:298 root/src/layout.tt:299 root/src/layout.tt:809
-#: root/src/text.tt:178
 msgid "Latest entries"
 msgstr "नवीनतम प्रविष्टिहरू"
 
-#: root/src/admin/edit.tt:1113
 msgid "Layout"
 msgstr "लेआउट"
 
 # .
-#: root/src/edit/newtext.tt:312
 msgid "Leave it blank if you want it published right away."
 msgstr "यदि तपाईं यसलाई तुरुन्तै प्रकाशित गर्न चाहनुहुन्छ भने यसलाई खाली छोड्नुहोस्।"
 
-#: root/src/edit/newtext.tt:268
 msgid "Leave this empty to have it automatically generated"
 msgstr ""
 
 # .
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1415
 msgid "Letter imposed PDF"
 msgstr "लेटर साइजको PDF"
 
 # .
-#: root/src/admin/edit.tt:5
 msgid "Letter paper"
 msgstr "लेटर साइजको कागज"
 
 # .
-#: root/src/include/bbform.tt:386
 msgid "Line spacing"
 msgstr "पंक्ति अन्तर"
 
-#: root/src/include/markitup.tt:75
 msgid "Link"
 msgstr "लिङ्क"
 
 # .
-#: root/src/edit/edit.tt:392 root/src/edit/edit.tt:642
 msgid "Links"
 msgstr "लिङ्कहरू"
 
-#: root/src/include/edit_node.tt:85 root/src/nodes/node_root.tt:63
 msgid "List of paths to attach to this collection, one per line."
 msgstr ""
 
 # .
-#: root/src/console/unpublished.tt:1
 msgid "List of texts on hold"
 msgstr "अवधीमा राखिएका पाठहरूको सूची"
 
 # .
-#: root/src/edit/edit.tt:391 root/src/edit/edit.tt:619
 msgid "Lists"
 msgstr "सूचीहरू"
 
-#: root/src/bookbuilder/index.tt:282
 msgid "Load"
 msgstr "लोड गर्नुहोस्।"
 
 # .
-#: root/src/bookbuilder/index.tt:436
 msgid "Load another session by token"
 msgstr "टोकनद्वारा अर्को सत्र लोड गर्नुहोस्।"
 
 # .
 #. ($pname)
-#: lib/AmuseWikiFarm/Controller/BookBuilder.pm:352
 msgid "Loaded \"%1\" configuration"
 msgstr ""
 
 # .
-#: root/src/static-indexes.tt:91
 msgid "Loading"
 msgstr "लोड हुँदैछ।"
 
 # .
-#: root/src/include/mirror-infos.tt:11
 msgid "Local"
 msgstr "स्थानीय"
 
 # .
-#: root/src/federation/show.tt:117 root/src/federation/show.tt:7
 msgid "Local pages"
 msgstr "स्थानीय पृष्ठहरू"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:347
 msgid "Locale updated"
 msgstr ""
 
 # .
-#: lib/AmuseWikiFarm/Controller/Edit.pm:362
 msgid "Locked editing, no upload possible"
 msgstr "सम्पादन लक गरिएको छ, अपलोड गर्न सम्भव छैन।"
 
 # .
-#: root/src/user/login.tt:21
 msgid "Log in"
 msgstr "लग इन"
 
 # .
-#: lib/AmuseWikiFarm/Role/Controller/HumanLoginScreen.pm:215
 msgid "Login"
 msgstr "लगइन"
 
-#: root/src/layout.tt:614
 msgid "Logout"
 msgstr ""
 
-#: root/src/help/faq.tt:17
 msgid "Look into the account’s menu, there is an entry for that."
 msgstr ""
 
 # .
-#: root/src/user/login.tt:28
 msgid "Lost your password?"
 msgstr "पासवर्ड बिर्सनुभयो?"
 
-#: root/src/admin/edit.tt:470
 msgid "Magic answer"
 msgstr ""
 
-#: root/src/admin/edit.tt:460
 msgid "Magic question"
 msgstr ""
 
-#: root/src/admin/list.tt:18
 msgid "Mail from"
 msgstr ""
 
-#: root/src/admin/edit.tt:43 root/src/admin/list.tt:88
 msgid "Main canonical hostname, without protocol"
 msgstr ""
 
-#: root/src/admin/edit.tt:1003
 msgid "Main font"
 msgstr "मुख्य फन्ट"
 
-# .
-#: root/src/edit/newtext.tt:206
-msgid "Main text"
-msgstr "मुख्य पाठ"
-
-#: lib/AmuseWikiFarm/Controller/Help.pm:40 root/src/help/faq.tt:2
-#: root/src/layout.tt:608
 msgid "Maintainer's FAQ"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:644
 msgid "Make a link clickable"
 msgstr "यसरी लिङ्क क्लिक गर्न मिल्ने बनाउनुहोस्।"
 
 # .
-#: root/src/edit/edit.tt:254
 msgid "Make all links active"
 msgstr "सबै लिङ्कहरू सक्रिय बनाउनुहोस्।"
 
 # .
-#: root/src/edit/edit.tt:276
 msgid "Make all non-breaking spaces explicit and visible as ~~"
 msgstr "सबै गैर-विराम चिन्हहरूलाई स्पष्ट र दृश्यमान रूपमा ~~ को रूपमा देखाउनुहोस्।"
 
 # .
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:40
-#: root/src/aggregation/manage.tt:3
 msgid "Manage aggregations"
 msgstr ""
 
 # .
-#: lib/AmuseWikiFarm/Controller/Console.pm:320 root/src/layout.tt:474
 msgid "Manage categories"
 msgstr ""
 
 # .
-#: root/src/console/list_categories.tt:40
-msgid "Manage category types"
-msgstr ""
-
-# .
-#: root/src/include/bbform.tt:240
 msgid "Margins: please choose a division factor or set width and height"
 msgstr "हाशिया: (कृपया विभाजन कारक छान्नुहोस् वा चौडाइ र उचाइ सेट गर्नुहोस्।)"
 
-#: root/src/bookcovers/edit.tt:100
 msgid "Mark Length (mm)"
 msgstr ""
 
-#: root/src/admin/edit.tt:538
 msgid "Max image dimension in pixels, applies to both width and height"
 msgstr ""
 
-#: root/src/admin/edit.tt:66
 msgid "Max size for uploads in Mb"
 msgstr ""
 
 # .
-#: root/src/publish/pending.tt:25
 msgid "Message"
 msgstr "सन्देश"
 
+msgid "Metadata definitions"
+msgstr ""
+
+msgid "Metadata only"
+msgstr ""
+
 #. (8)
-#: root/src/user/reset_password_confirm.tt:18
-#: root/src/user/reset_password_confirm.tt:28
 msgid "Minimum %1 characters"
 msgstr ""
 
-#: root/src/include/mirror-infos.tt:23
 msgid "Mirror"
 msgstr ""
 
-#: root/src/include/preamble.tt:112
 msgid "Mirror of:"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:652
 msgid "Missing #title header in the text!"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:244
 msgid "Missing alias"
 msgstr ""
 
 # .
-#: root/src/include/bbform.tt:35
 msgid "Missing character will be reported"
 msgstr "हराएका अक्षरहरू रिपोर्ट गरिनेछन्।"
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:247
 msgid "Missing redirection"
 msgstr ""
 
-#: root/src/aggregation/edit.tt:30 root/src/include/preamble.tt:168
-#: root/src/include/preamble.tt:221
 msgid "Missing? Create one"
 msgstr ""
 
-#: root/src/layout.tt:635 root/src/layout.tt:813
 msgid "Mobile"
 msgstr "मोबाइल"
 
 # .
-#: root/src/layout.tt:638
 msgid "Mobile applications"
 msgstr "मोबाइल अनुप्रयोगहरू"
 
-#: root/src/admin/list.tt:15
 msgid "Mode"
 msgstr "मोड"
 
-#: root/src/admin/edit.tt:245
 msgid "Moderated wiki"
 msgstr "मध्यस्थता गरिने विकि"
 
-#: root/src/admin/edit.tt:1035
 msgid "Mono font"
 msgstr "मोनो फन्ट"
 
-#: root/src/aggregation/edit.tt:102 root/src/aggregation/manage.tt:69
 msgid "Month"
 msgstr "महिना"
 
-#: root/src/layout.tt:348
 msgid "More"
 msgstr "थप"
 
 # .
-#: root/src/bookbuilder/index.tt:41
 msgid "Move down"
 msgstr "तल सार्नुहोस्"
 
 # .
-#: root/src/bookbuilder/index.tt:38
 msgid "Move up"
 msgstr "माथि सार्नुहोस्"
 
-#: root/src/admin/edit.tt:427
 msgid "Multilanguage: list of whitespace separated language codes"
 msgstr "बहुभाषिक: रिक्तस्थानले छुट्याइएका भाषा कोडहरूको सूची"
 
-#: root/src/bookcovers/listing.tt:12
 msgid "My book covers"
 msgstr ""
 
-#: root/src/edit/edit.tt:666
 msgid "My description"
 msgstr "मेरो विवरण"
 
-#: lib/AmuseWikiFarm/Controller/Tasks.pm:190 root/src/include/bulk_job.tt:20
 msgid "N/A"
 msgstr "N/A"
 
-#: root/src/admin/list.tt:17 root/src/aggregation/edit_series.tt:42
-#: root/src/aggregation/manage.tt:63 root/src/attachments/list.tt:15
-#: root/src/attachments/orphans.tt:18 root/src/bookbuilder/index.tt:281
-#: root/src/console/git_display.tt:10 root/src/console/list_categories.tt:12
-#: root/src/settings/edit_format.tt:12 root/src/settings/formats.tt:9
 msgid "Name"
 msgstr "नाम"
 
-#: root/src/settings/categories.tt:18
 msgid "Name plural"
 msgstr "बहुवचन नाम"
 
-#: root/src/settings/categories.tt:17
 msgid "Name singular"
 msgstr "एकवचन नाम"
 
 # .
-#: root/src/help/opds.tt:78
 msgid "Network library listing screen."
 msgstr ""
 
 # .
-#: root/src/include/bbform.tt:558
 msgid "Never display the cover"
 msgstr "आवरण पृष्ठ कहिल्यै नदेखाउनुहोस्।"
 
 # .
-#: root/src/include/bbform.tt:468
 msgid "Never generate a table of content"
 msgstr "विषयसूची कहिल्यै नबनाउनुहोस्।"
 
 # .
-#: root/src/include/bbform.tt:475
-msgid "Never generate the standard final page with title/author/notes/logo/site name"
+msgid ""
+"Never generate the standard final page with title/author/notes/logo/site name"
 msgstr "शीर्षक/लेखक/टिप्पणी/लोगो/साइटको नाम भएको मानक अन्तिम पृष्ठ कहिल्यै नबनाउनुहोस्।"
 
-#: root/src/admin/edit.tt:308
 msgid "Never show teaser and/or cover in text lists"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:5019 root/src/publish/pending.tt:34
 msgid "New"
 msgstr "नयाँ"
 
-#: root/src/edit/revs.tt:73
 msgid "New revision"
 msgstr "नयाँ संशोधन"
 
-#: root/src/admin/list.tt:82
 msgid "New site id"
 msgstr "नयाँ साइट ID"
 
-#: root/src/console/translations.tt:36
 msgid "New translation"
 msgstr "नयाँ अनुवाद"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/Title.pm:451 root/src/search/index.tt:70
 msgid "Newer first"
 msgstr "नयाँ पहिले"
 
-#: root/src/text.tt:224
 msgid "Newer texts"
 msgstr "नयाँ पाठहरू"
 
-#: root/src/static-indexes.tt:98 root/src/text.tt:222
 msgid "Next"
 msgstr "अर्को"
 
 # .
-#: root/src/edit/edit.tt:705
 msgid "Nice title"
 msgstr "राम्रो शीर्षक"
 
-#: root/src/admin/show_users.tt:42 root/src/federation/show.tt:57
-#: root/src/settings/categories.tt:102 root/src/settings/categories.tt:34
-#: root/src/settings/categories.tt:40 root/src/settings/categories.tt:46
-#: root/src/settings/categories.tt:93 root/src/settings/categories.tt:97
-#: root/src/siteadmin/show_users.tt:41
 msgid "No"
 msgstr "होइन"
 
-#: root/src/static-indexes.tt:84
 msgid "No data available in table"
 msgstr "तालिकामा देखाउन डेटा उपलब्ध छैन।"
 
-#: root/src/edit/diff.tt:51 root/src/edit/revs.tt:53
-#: root/src/publish/pending.tt:100
 msgid "No editing yet!"
 msgstr "अहिलेसम्म सम्पादन गरिएको छैन!"
 
-#: root/src/edit/footnotes.tt:53
 msgid "No footnotes found in the text"
 msgstr "पाठमा कुनै पादटिप्पणी भेटिएन।"
 
-#: root/src/static-indexes.tt:94
 msgid "No matching records found"
 msgstr "मिल्दो अभिलेख भेटिएन।"
 
-#: root/src/search/index.tt:128
 msgid "No result found!"
 msgstr "कुनै नतिजा भेटिएन!"
 
-#: root/src/publish/pending.tt:140
 msgid "No revisions to show"
 msgstr "देखाउन संशोधनहरू छैनन्।"
 
-#: root/src/include/posts.tt:95 root/src/library.tt:76
 msgid "No text found!"
 msgstr "कुनै पाठ भेटिएन!"
 
-#: root/src/bookbuilder/index.tt:359
 msgid "No text was added yet"
 msgstr "अहिलेसम्म कुनै पाठ थपिएको छैन।"
 
 # .
-#: root/src/admin/edit.tt:395 root/src/bookbuilder/index.tt:203
-#: root/src/include/bbform.tt:612 root/src/include/mirror-infos.tt:2
-#: root/src/include/mirror-infos.tt:9
 msgid "None"
 msgstr "कुनै पनि चयन नगर्नुहोस्"
 
-#: root/src/aggregation/edit.tt:234
 msgid "Not a periodical"
 msgstr ""
 
-#. ($c->loc('Save')
-#: lib/AmuseWikiFarm/Controller/Edit.pm:114
-msgid "Not finished yet! Please have a look at the text and then click on \"%1\" to finalize your submission!"
+msgid "Not exposed"
 msgstr ""
 
-#: root/src/bookcovers/listing.tt:40
+#. ($c->loc('Save')
+msgid ""
+"Not finished yet! Please have a look at the text and then click on \"%1\" to "
+"finalize your submission!"
+msgstr ""
+
 msgid "Not logged in"
 msgstr "लगइन गरिएको छैन।"
 
-#: root/src/bookbuilder/index.tt:152 root/src/edit/newtext.tt:244
-#: root/src/edit/preview.tt:57 root/src/edit/revs.tt:17
-#: root/src/include/preamble.tt:91
 msgid "Notes"
 msgstr "टिप्पणीहरू"
 
-#: root/src/console/unpublished.tt:61 root/src/stats/popular.tt:18
 msgid "Nothing to see here, so far"
 msgstr "अहिलेलाई यहाँ देखाउन केही छैन।"
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:430
 msgid "Nothing uploaded"
 msgstr "केही पनि अपलोड गरिएको छैन।"
 
-#: root/src/admin/edit.tt:506
 msgid "Notify mail: blank field will disable them"
 msgstr "सूचना इमेल: क्षेत्र खाली राखेमा सूचना बन्द हुन्छ।"
 
-#: root/src/admin/list.tt:19
 msgid "Notify to"
 msgstr ""
 
-#: mkits/git_conflict/body.txt:3
-msgid "Now it has been aligned to the site's archive, but this means that there are some missing commits."
+msgid ""
+"Now it has been aligned to the site's archive, but this means that there are "
+"some missing commits."
 msgstr ""
 
-#: root/src/console/git_display.tt:147
 msgid "Now we are going to populate it and get it ready"
 msgstr ""
 
-#: root/src/include/bulk_job.tt:9
 msgid "Number of jobs"
 msgstr "कार्यहरूको सङ्ख्या"
 
-#: root/src/admin/edit.tt:809
 msgid "Number of latest entries to display on the RSS (an integer)"
 msgstr "RSS मा देखाउने पछिल्ला प्रविष्टिहरूको सङ्ख्या (पूर्णाङ्क)"
 
-#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:143
 msgid "Number of pages"
 msgstr "पृष्ठहरूको सङ्ख्या"
 
-#: root/src/admin/edit.tt:754 root/src/admin/edit.tt:764
-#: root/src/admin/edit.tt:775 root/src/admin/edit.tt:786
-#: root/src/admin/edit.tt:797
 msgid "Number of results to show on paginated pages (an integer)"
 msgstr ""
 
-#: root/src/layout.tt:32
+msgid "OAI-PMH Field"
+msgstr ""
+
 msgid "OPDS"
 msgstr "OPDS"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/Title.pm:458 root/src/search/index.tt:67
 msgid "Older first"
 msgstr "पुराना पहिले"
 
-#: root/src/text.tt:210
 msgid "Older texts"
 msgstr "पुराना पाठहरू"
 
-#: root/src/admin/edit.tt:639
 msgid "On text creation, enforce user to choose the URI"
 msgstr ""
 
-#: root/src/include/bbform.tt:906
-msgid "One page per sheet. This is useful only if you want to add the cropmarks"
+msgid ""
+"One page per sheet. This is useful only if you want to add the cropmarks"
 msgstr ""
 
-#: root/src/admin/edit.tt:253
 msgid "Open wiki"
 msgstr ""
 
-#: root/src/bookbuilder/index.tt:261
 msgid "Option templates"
 msgstr "विकल्पका टेम्प्लेटहरू"
 
 # .
-#: root/src/edit/edit.tt:702
 msgid "Optional, defaults to the author directive"
 msgstr "ऐच्छिक, पूर्वनिर्धारित रूपमा लेखक निर्देशनमा सेट हुन्छ।"
 
-#: root/src/edit/revs.tt:63
 msgid ""
 "Or create a new revision, at your own peril. Having multiple\n"
 "          concurrent revisions means that, unless someone takes care\n"
@@ -2793,73 +2184,54 @@ msgid ""
 msgstr ""
 
 # .
-#: root/src/user/human.tt:26
 msgid "Or log in, if you have an account."
 msgstr "वा तपाईंसँग खाता छ भने लग इन गर्नुहोस्।"
 
 # .
-#: root/src/edit/newtext.tt:235
 msgid "Or provide an HTML file to upload"
 msgstr "वा अपलोड गर्न HTML फाइल उपलब्ध गराउनुहोस्।"
 
-#: root/src/edit/edit.tt:430 root/src/edit/edit.tt:433
-#: root/src/edit/edit.tt:437
 msgid "Or wrap it in"
 msgstr ""
 
-#: root/src/aggregation/edit.tt:185 root/src/aggregation/edit_series.tt:77
-#: root/src/aggregation/manage.tt:65
 msgid "Order"
 msgstr "क्रम"
 
-#: root/src/include/markitup.tt:51
 msgid "Ordered List"
 msgstr "क्रमबद्ध सूची"
 
-#: root/src/include/bbform.tt:335
 msgid "Outer margin"
 msgstr "बाहिरी हाशिया"
 
-#: root/src/bookcovers/edit.tt:10 root/src/bookcovers/edit.tt:13
-#: root/src/bookcovers/listing.tt:54 root/src/bookcovers/listing.tt:56
-#: root/src/include/bbform.tt:8
 msgid "PDF"
 msgstr "PDF"
 
-#: root/src/admin/edit.tt:188
 msgid "PDF logo"
 msgstr "PDF लोगो"
 
 # .
-#: root/src/edit/edit.tt:777
 msgid "PDFs cannot be used in the body."
 msgstr "PDF हरू मुख्य भागमा प्रयोग गर्न सकिँदैन।"
 
 # .
-#. ('#ATTACH')
 #. ("#ATTACH")
-#: root/src/edit/edit.tt:776
+#. ('#ATTACH')
 msgid "PDFs not listed in the %1 directive will be stored but ignored."
 msgstr "%1 निर्देशनमा सूचीबद्ध नगरिएका PDF हरू भण्डारण गरिनेछन् तर बेवास्ता गरिनेछन्।"
 
-#: lib/AmuseWikiFarm/Controller/Root.pm:295
-#: lib/AmuseWikiFarm/Controller/Root.pm:310
 msgid "Page not found!"
 msgstr "पृष्ठ भेटिएन!"
 
 # .
-#: root/src/admin/edit.tt:986 root/src/include/bbform.tt:588
 msgid "Page where to start a chapter"
 msgstr "अध्याय सुरु हुने पृष्ठ:"
 
-#: root/src/include/bbform.tt:781
 msgid ""
 "Pages are not reordered. The first sheet contains\n"
 "        pages 1 and 2, the second 3 and 4, and so on, side by side.\n"
 "        This is not meant to be folded."
 msgstr ""
 
-#: root/src/include/bbform.tt:670
 msgid ""
 "Pages are reordered, in one or more groups\n"
 "        (signatures), then folded in half. If you have more\n"
@@ -2871,169 +2243,140 @@ msgid ""
 msgstr ""
 
 # .
-#: root/src/include/bbform.tt:989
 msgid "Paper thickness (0.10 should be appropriate for common 80g/m2 paper)"
 msgstr "कागजको मोटाई: (सामान्य ८०g/m2 कागजको लागि ०.१० उपयुक्त हुन्छ)"
 
 # .
-#: root/src/include/bbform.tt:411
 msgid "Paragraph indentation in points (pt)"
 msgstr "अनुच्छेद अन्तर (प्वाइन्टमा):"
 
-#: root/src/edit/edit.tt:378 root/src/edit/edit.tt:424
 msgid "Paragraphs"
 msgstr "अनुच्छेदहरू"
 
-#: root/src/include/edit_node.tt:22 root/src/nodes/node_root.tt:47
 msgid "Parent collection"
 msgstr "मूल सङ्ग्रह"
 
-#: root/src/edit/edit.tt:405
 msgid "Part"
 msgstr "भाग"
 
 # .
-#: root/src/include/bbform.tt:613
 msgid "Part and chapter. If one side document: part."
 msgstr "भाग र अध्याय। यदि एकतर्फी दस्तावेज हो भने: भाग।"
 
-#: root/src/include/preamble.tt:47
 msgid "Part of"
 msgstr "को भाग"
 
-#: root/src/include/preamble.tt:119
 msgid "Part of:"
 msgstr ""
 
-#: root/src/include/markitup.tt:17
 msgid "Part, for larger books only"
 msgstr ""
 
-#: root/src/bookbuilder/index.tt:18
 msgid "Partial selection"
 msgstr "आंशिक छनोट"
 
-#: root/src/user/login.tt:16 root/src/user/login.tt:18
 msgid "Password"
 msgstr "पासवर्ड"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/User.pm:103
 msgid "Password too short"
 msgstr "पासवर्ड धेरै छोटो छ।"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:338
 msgid "Password updated"
 msgstr "पासवर्ड अद्यावधिक गरियो।"
 
 # .
-#: root/src/admin/show_user_details.tt:12 root/src/user/create.tt:20
-#: root/src/user/edit.tt:29 root/src/user/reset_password_confirm.tt:12
 msgid "Password, minimum 8 characters."
 msgstr "पासवर्ड, न्यूनतम ८ अक्षर।"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/User.pm:108
 msgid "Passwords do not match"
 msgstr "पासवर्डहरू मेल खाँदैनन्।"
 
-#: root/src/federation/show.tt:30
 msgid "Path"
 msgstr ""
 
-#: root/src/admin/jobs.tt:52
 msgid "Payload"
 msgstr "पे-लोड"
 
-#: lib/AmuseWikiFarm/Controller/Publish.pm:71 root/src/layout.tt:451
 msgid "Pending revisions"
 msgstr "प्रतीक्षारत संशोधनहरू"
 
-#: root/src/aggregation/list_aggregations.tt:7
 msgid "Periodicals"
 msgstr ""
 
-#: root/src/include/markitup.tt:54
 msgid "Picture"
 msgstr "चित्र"
 
 # .
-#: root/src/edit/edit.tt:665
 msgid "Place it in the body with a description:"
 msgstr "विवरणसहित मुख्य भागमा राख्नुहोस्:"
 
 # .
-#: root/src/edit/edit.tt:662
 msgid "Place it in the body without description:"
 msgstr "विवरणबिना मुख्य भागमा राख्नुहोस्:"
 
 # .
-#: root/src/include/bbform.tt:506
 msgid "Place the notes on the back of the first page, impressum-style"
 msgstr "पहिलो पृष्ठको पछाडि इम्प्रेशम शैलीमा नोटहरू राख्नुहोस्।"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1386
 msgid "Plain PDF"
 msgstr "साधारण PDF"
 
-# .
-#: root/src/user/reset_password.tt:5
-msgid "Please check your inbox, we tried to deliver a mail to the address you specified with a password reset link"
-msgstr "कृपया आफ्नो इनबक्स जाँच गर्नुहोस्, हामीले तपाईंले निर्दिष्ट गर्नुभएको इमेल ठेगानामा पासवर्ड रिसेट लिङ्क पठाएका छौं।"
+#. (pending_url)
+msgid "Please approve, discard or edit it at %1"
+msgstr ""
 
-#: root/src/console/git_fine_diff.tt:14
+# .
+msgid ""
+"Please check your inbox, we tried to deliver a mail to the address you "
+"specified with a password reset link"
+msgstr ""
+"कृपया आफ्नो इनबक्स जाँच गर्नुहोस्, हामीले तपाईंले निर्दिष्ट गर्नुभएको इमेल ठेगानामा पासवर्ड "
+"रिसेट लिङ्क पठाएका छौं।"
+
 msgid "Please choose a text"
 msgstr "कृपया एउटा पाठ छान्नुहोस्।"
 
-#: root/src/include/bbform.tt:151
 msgid "Please choose the Beamer color theme"
 msgstr ""
 
-#: root/src/include/bbform.tt:134
 msgid "Please choose the Beamer theme"
 msgstr ""
 
 # .
-#: root/src/include/bbform.tt:98
 msgid "Please choose the font size"
 msgstr "कृपया मुख्य फन्ट छान्नुहोस्:"
 
 # .
-#: root/src/include/bbform.tt:46
 msgid "Please choose the main font"
 msgstr "कृपया मुख्य फन्ट छान्नुहोस्।"
 
 # .
-#: root/src/include/bbform.tt:81
 msgid "Please choose the mono font"
 msgstr "कृपया मोनो फन्ट छान्नुहोस्।"
 
 # .
-#: root/src/include/bbform.tt:63
 msgid "Please choose the sans font"
 msgstr "कृपया स्यान्स फन्ट छान्नुहोस्।"
 
 # .
-#: root/src/edit/edit.tt:316
 msgid "Please describe shortly what you did"
 msgstr "कृपया आफूले गरेको काम छोटकरीमा वर्णन गर्नुहोस्।"
 
 # .
-#: root/src/admin/show_user_details.tt:13 root/src/user/create.tt:21
-#: root/src/user/edit.tt:32 root/src/user/reset_password_confirm.tt:13
 msgid "Please do not use a valuable password."
 msgstr "कृपया बहुमूल्य पासवर्ड प्रयोग नगर्नुहोस्।"
 
 # .
-#: root/src/edit/edit.tt:421
-msgid "Please do not use higher levels (part or chapter) for short articles with sections."
+msgid ""
+"Please do not use higher levels (part or chapter) for short articles with "
+"sections."
 msgstr "कृपया खण्डहरू भएका छोटो लेखहरूका लागि उच्च स्तर (अंश वा अध्याय) प्रयोग नगर्नुहोस्।"
 
 #. (amw_group_name)
-#: root/src/console/git_display.tt:131
 msgid "Please ensure that your system user is member of the \"%1\" group"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:341
 msgid ""
 "Please give us a username. It should *not* be a mail address.\n"
 "        Just a fancy name, so we can know that multiple uploads come\n"
@@ -3043,12 +2386,12 @@ msgstr ""
 " केवल एउटा आकर्षक नाम, जसले हामीलाई थाहा दिन्छ कि धेरै अपलोडहरू\n"
 " एउटै व्यक्तिबाट आएका हुन्।"
 
-#: root/src/console/git_display.tt:141
-msgid "Please initialized it empty, without any README,license, .gitignore or similar."
+msgid ""
+"Please initialized it empty, without any README,license, .gitignore or "
+"similar."
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:234
 msgid ""
 "Please keep in mind that filters are language-specific\n"
 "              and may or may not be available for the language of the\n"
@@ -3060,7 +2403,6 @@ msgstr ""
 " सक्छन्। यदि उपलब्ध भएन भने, तिनीहरूले पाठलाई\n"
 " जस्ताको तस्तै छोड्नेछन्।"
 
-#: root/src/publish/pending.tt:121
 msgid ""
 "Please keep in mind that if you see “Force publishing”\n"
 "    as action, it means that the revision has been superseded by\n"
@@ -3070,26 +2412,15 @@ msgid ""
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:325
 msgid "Please leave a mail if you want to be contacted about this change"
-msgstr "महत्त्वपूर्ण!!!! कृपया आफ्नो इमेल ठेगाना दिनुहोस् ताकि हामी तपाईंलाई यस परिवर्तनको बारेमा सम्पर्क गर्न सकौँ।"
+msgstr ""
+"महत्त्वपूर्ण!!!! कृपया आफ्नो इमेल ठेगाना दिनुहोस् ताकि हामी तपाईंलाई यस परिवर्तनको बारेमा "
+"सम्पर्क गर्न सकौँ।"
 
 # .
-#: root/src/edit/edit.tt:442 root/src/edit/edit.tt:580
 msgid "Please note that wrapping tags must be placed on a line by themselves."
 msgstr "कृपया ध्यान दिनुहोस् कि र्‍यापिङ ट्यागहरू एक्लै एउटा लाइनमा राखिनुपर्छ।"
 
-# .
-#: root/src/edit/newtext.tt:209
-msgid ""
-"Please note that you may want to paste from a\n"
-"        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
-"        from word” button. This is supposed to preserve the markup."
-msgstr ""
-"हामी तपाईंलाई \"पेस्ट फ्रम वर्ड\" बटन प्रयोग गरेर\n"
-" Word/OpenOffice/LibreOffice/HTML कागजातबाट पेस्ट गर्न सिफारिस गर्छौं। यसले मार्कअप सुरक्षित राख्छ।"
-
-#: root/src/help/faq.tt:97
 msgid ""
 "Please note: without any prefix, protocol or hostname, just\n"
 "  the bare page name as shown above. External redirecting is not\n"
@@ -3097,55 +2428,42 @@ msgid ""
 msgstr ""
 
 # .
-#: lib/AmuseWikiFarm/Role/Controller/HumanLoginScreen.pm:273
-#: root/src/user/human.tt:5
 msgid "Please prove you are a human"
 msgstr "कृपया तपाईं मानव हुनुहुन्छ भन्ने प्रमाणित गर्नुहोस्।"
 
-#: lib/AmuseWikiFarm/Controller/Settings.pm:241
 msgid "Please reindex the site."
 msgstr ""
 
-#: root/src/tasks/display.tt:51
 msgid "Please reload your page"
 msgstr "कृपया पृष्ठ फेरि लोड गर्नुहोस्।"
 
-#: root/static/js/amw-batch-upload.js:123
 msgid "Please remove this file from the body first"
 msgstr "कृपया पहिले यो फाइल मुख्य भागबाट हटाउनुहोस्।"
 
-#: root/src/console/git_display.tt:158
-msgid "Please replace the example URL in the next line with the real one with SSH protocol"
+msgid ""
+"Please replace the example URL in the next line with the real one with SSH "
+"protocol"
 msgstr ""
 
 # .
-#: root/src/console/alias_display.tt:120 root/src/console/alias_display.tt:129
-#: root/src/console/alias_display.tt:37 root/src/console/alias_display.tt:88
-#: root/src/console/alias_display.tt:97
 msgid "Please select"
 msgstr "कृपया दिइएका विकल्पहरूबाट छान्नुहोस्:"
 
-#: root/src/include/bbform.tt:30
 msgid "Please select the desired fonts"
 msgstr "कृपया चाहिएका फन्टहरू छान्नुहोस्।"
 
-#: root/src/include/bbform.tt:705 root/src/include/bbform.tt:752
 msgid "Please select the signature size:"
 msgstr ""
 
 # .
-#: root/src/include/bbform.tt:921
-msgid "Please select the size of each page including the crop marks, before the imposing"
+msgid ""
+"Please select the size of each page including the crop marks, before the "
+"imposing"
 msgstr "इम्पोज गर्नु अघि, कृपया क्रप मार्कहरू सहित प्रत्येक पृष्ठको साइज चयन गर्नुहोस्।"
 
-#: root/src/include/bbform.tt:190 root/src/include/bbform.tt:213
-#: root/src/include/bbform.tt:285 root/src/include/bbform.tt:310
-#: root/src/include/bbform.tt:336 root/src/include/bbform.tt:360
-#: root/src/include/bbform.tt:942 root/src/include/bbform.tt:964
 msgid "Please set"
 msgstr "कृपया सेट गर्नुहोस्।"
 
-#: root/src/edit/newtext.tt:14
 msgid ""
 "Please set the URI you desire. Author (if present),\n"
 "        title and eventually a number if the URI already exists is\n"
@@ -3155,129 +2473,93 @@ msgstr ""
 " शीर्षक र यदि URI पहिले नै अवस्थित छ\n"
 " भने अन्ततः नम्बर थप्न सक्नुहुन्छ।"
 
-#: root/src/include/bbform.tt:122
 msgid "Please setup the Beamer layout"
 msgstr "कृपया Beamer लेआउट सेट गर्नुहोस्।"
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:147
 msgid "Please upload your file again!"
 msgstr "कृपया आफ्नो फाइल फेरि अपलोड गर्नुहोस्!"
 
-#: root/src/settings/annotations.tt:97
 msgid "Please use only lowercase ASCII letters."
 msgstr "कृपया साना ASCII अक्षरहरू मात्र प्रयोग गर्नुहोस्।"
 
-#: root/src/edit/edit.tt:388
 msgid "Poetry, bibliographies, plays, code blocks"
 msgstr "कविता, ग्रन्थसूची, नाटक र कोड ब्लकहरू"
 
-#: root/src/console/alias_display.tt:127 root/src/console/alias_display.tt:95
 msgid "Pointing to"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Stats.pm:65
 msgid "Popular texts"
 msgstr "लोकप्रिय पाठहरू"
 
-#: root/src/user/edit.tt:60
 msgid "Preferred language"
 msgstr "प्राथमिकताको भाषा"
 
 # .
-#: root/src/edit/edit.tt:639
 msgid ""
 "Prefix for ordered lists may be “1.”, “a.”, “A.”,\n"
 "        “i.”, “I.”, depending on the list type you need."
-msgstr "क्रमबद्ध सूचीहरूको लागि उपसर्ग तपाईंलाई आवश्यक सूचीको प्रकारअनुसार \"१.\", \"२.\", \"३.\", \"क.\", \"ख.\", \"ग\" आदि हुन सक्छन्।"
+msgstr ""
+"क्रमबद्ध सूचीहरूको लागि उपसर्ग तपाईंलाई आवश्यक सूचीको प्रकारअनुसार \"१.\", \"२.\", "
+"\"३.\", \"क.\", \"ख.\", \"ग\" आदि हुन सक्छन्।"
 
-#: mkits/commit/body.txt:20 root/src/admin/edit.tt:889
-#: root/src/edit/edit.tt:147 root/src/edit/edit.tt:41
-#: root/src/edit/preview.tt:3
 msgid "Preview"
 msgstr "पूर्वावलोकन"
 
 # .
-#: root/src/include/editing-options.tt:5
 msgid "Preview box height in pixel"
 msgstr "प्रीभ्यू बक्सको उचाइ पिक्सेलमा"
 
-#: root/src/static-indexes.tt:99 root/src/text.tt:208
 msgid "Previous"
 msgstr "अघिल्लो"
 
-#: root/src/admin/jobs.tt:67 root/src/settings/annotations.tt:43
-#: root/src/settings/categories.tt:16 root/src/settings/formats.tt:13
 msgid "Priority"
 msgstr "प्राथमिकता"
 
-#: root/src/admin/edit.tt:241 root/src/include/annotation-display.tt:6
-#: root/src/settings/annotations.tt:46
 msgid "Private"
 msgstr "निजी"
 
-#: root/src/help/opds.tt:56
 msgid "Procedure"
 msgstr "प्रक्रिया"
 
-#: root/src/static-indexes.tt:92
 msgid "Processing"
 msgstr "प्रक्रियामा"
 
-#: root/src/edit/newtext.tt:199
 msgid "Produce slides."
 msgstr "स्लाइडहरू तयार गर्नुहोस्।"
 
-#: root/src/admin/jobs.tt:70
 msgid "Produced"
 msgstr "बनाइयो"
 
-#: root/src/aggregation/aggregation.tt:45 root/src/aggregation/edit.tt:86
-#: root/src/aggregation/manage.tt:16 root/src/aggregation/manage.tt:67
 msgid "Publication Date"
 msgstr "प्रकाशन मिति"
 
-#: root/src/aggregation/aggregation.tt:40 root/src/aggregation/edit.tt:77
-#: root/src/aggregation/edit_series.tt:50 root/src/aggregation/manage.tt:66
-#: root/src/aggregation/series.tt:27
 msgid "Publication Place"
 msgstr "प्रकाशन स्थान"
 
-#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:145 mkits/publish/body.txt:3
-#: root/src/console/unpublished.tt:13 root/src/include/preamble.tt:69
-#: root/src/include/preamble.tt:7
 msgid "Publication date"
 msgstr "प्रकाशन मिति"
 
-#: root/src/edit/newtext.tt:306
 msgid "Publication date on this site"
 msgstr "यस साइटमा प्रकाशन मिति"
 
-#: root/src/publish/pending.tt:52
 msgid "Publish"
 msgstr "प्रकाशित गर्नुहोस्"
 
 # .
-#: root/src/edit/edit.tt:723
 msgid "Published in *A nice book*, published by My House, 2014"
 msgstr "२०१४ मा माई हाउसद्वारा *ए नाइस बुक* मा प्रकाशित"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4649
-#: root/src/aggregation/aggregation.tt:50 root/src/aggregation/edit.tt:118
-#: root/src/aggregation/edit_series.tt:59 root/src/aggregation/manage.tt:15
-#: root/src/aggregation/manage.tt:71 root/src/aggregation/series.tt:32
 msgid "Publisher"
 msgstr "प्रकाशक"
 
-#: root/src/console/unpublished.tt:14 root/src/console/unpublished.tt:47
 msgid "Purge"
 msgstr "हटाउनुहोस्"
 
-#: root/src/help/faq.tt:69
-msgid "Purging means removing it completely from the archive, not just hiding it."
+msgid ""
+"Purging means removing it completely from the archive, not just hiding it."
 msgstr "पर्जिङको अर्थ यसलाई अभिलेखबाट पूर्ण रूपमा हटाउनु हो, केवल लुकाउनु मात्र होइन।"
 
 # .
-#: root/src/edit/newtext.tt:246
 msgid ""
 "Put additional information here (original\n"
 "\t  title, translators, credits, etc). Footnotes go in the\n"
@@ -3288,49 +2570,38 @@ msgstr ""
 "पादटिप्पणीहरू मुख्य \tपाठमा राखिन्छन्।"
 
 # .
-#: root/src/admin/edit.tt:7
 msgid "Quarter Letter paper"
 msgstr "चौथाई लेटर कागज"
 
-#: lib/AmuseWikiFarm/Controller/Tasks.pm:102
 msgid "Queue"
 msgstr "पंक्ति"
 
-#: lib/AmuseWikiFarm/Archive/BookBuilder.pm:1104
 msgid "Quota exceeded, too many pages"
 msgstr "कोटा नाघ्यो; पृष्ठहरू धेरै भए"
 
-#: root/src/include/markitup.tt:96
 msgid "Quotes"
 msgstr "उद्धरणहरू"
 
-#: root/src/admin/edit.tt:1289
 msgid "RSS aggregator"
 msgstr "RSS एग्रिगेटर"
 
-#: root/src/layout.tt:643 root/src/layout.tt:646 root/src/layout.tt:791
 msgid "RSS feed"
 msgstr "RSS फिड"
 
 # .
-#: root/src/layout.tt:651 root/src/layout.tt:654 root/src/layout.tt:787
 msgid "Random"
 msgstr "यादृच्छिक (रयान्डम)"
 
-#: root/src/console/git_display.tt:185
 msgid "Read about the file naming scheme if you need to add files to the tree."
 msgstr ""
 
-#: root/src/include/posts.tt:65
 msgid "Read the whole text..."
 msgstr "पूरै पाठ पढ्नुहोस्..."
 
-#: lib/AmuseWikiFarm/Controller/Help.pm:46 root/src/layout.tt:333
 msgid "Real time help"
 msgstr "तत्काल सहायता"
 
 # .
-#: root/src/edit/edit.tt:299
 msgid ""
 "Rearrange the footnotes, fixing the numbering,\n"
 "              considering only the order in which they were inserted.\n"
@@ -3350,654 +2621,479 @@ msgstr ""
 " र यदि फुटनोटहरू हराइरहेका छन् वा धेरै छन् भने परिवर्तनलाई बेवास्ता गर्नेछ।"
 
 # .
-#: root/src/console/unpublished.tt:12 root/src/edit/edit.tt:753
 msgid "Reason"
 msgstr "कारण"
 
-#: root/src/help/faq.tt:52
 msgid "Reason for deletion"
 msgstr "मेटाउनुको कारण"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4883
 msgid "Rebuild"
 msgstr "पुनर्निर्माण गर्नुहोस्।"
 
-#: root/src/layout.tt:550
 msgid "Rebuild all generated files"
 msgstr "सबै सिर्जित फाइलहरू पुनर्निर्माण गर्नुहोस्।"
 
-#: root/src/tasks/rebuild.tt:26
 msgid "Rebuild formats"
 msgstr "ढाँचाहरू पुनर्निर्माण गर्नुहोस्।"
 
-#: root/src/include/preamble.tt:336 root/src/include/preamble.tt:337
 msgid "Rebuild the generated formats"
 msgstr "सिर्जित ढाँचाहरू पुनर्निर्माण गर्नुहोस्।"
 
-#: root/src/tasks/show_bulk_job.tt:5
 msgid "Rebuilding"
 msgstr "पुनर्निर्माण हुँदैछ।"
 
-#: root/src/edit/diff.tt:42
 msgid "Recheck"
 msgstr "पुनः जाँच गर्नुहोस्।"
 
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:152
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:267
 msgid "Record deleted!"
 msgstr "अभिलेख मेटाइयो!"
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:217
-#: root/src/console/alias_display.tt:3 root/src/layout.tt:512
+msgid "Records trying to overwrite entries with a text body will be ignored."
+msgstr ""
+
 msgid "Redirections"
 msgstr "रिडाइरेक्टहरू"
 
-#: root/src/edit/edit.tt:147
 msgid "Refresh and apply filters"
 msgstr "फिल्टरहरू पुनः लोड गरी लागू गर्नुहोस्।"
 
-#: root/src/console/git_display.tt:95
 msgid "Refresh the token"
 msgstr "टोकन नवीकरण गर्नुहोस्।"
 
-#: root/src/settings/categories.tt:124 root/src/tasks/rebuild.tt:29
 msgid "Reindex site"
 msgstr ""
 
-#: root/src/layout.tt:365 root/src/layout.tt:369
 msgid "Related projects"
 msgstr "सम्बन्धित परियोजनाहरू"
 
 #. ("$name $url")
-#: lib/AmuseWikiFarm/Controller/Console.pm:90
 msgid "Remote repository %1 added"
 msgstr ""
 
 #. ($name)
-#: lib/AmuseWikiFarm/Controller/Console.pm:104
 msgid "Remote repository %1 removed"
 msgstr ""
 
-#: root/src/aggregation/edit.tt:163 root/src/aggregation/manage.tt:17
-#: root/src/aggregation/manage.tt:73 root/src/bookcovers/edit.tt:249
-#: root/src/bookcovers/listing.tt:26 root/src/bookcovers/listing.tt:72
-#: root/src/console/git_display.tt:19 root/src/federation/show.tt:87
-#: root/src/include/annotation-editor.tt:30 root/src/include/preamble.tt:149
-#: root/src/include/preamble.tt:202 root/static/js/amw-batch-upload.js:123
 msgid "Remove"
 msgstr "हटाउनुहोस्"
 
-#: root/src/bookbuilder/index.tt:175
 msgid "Remove cover image"
 msgstr "आवरणको छवि हटाउनुहोस्"
 
-#: root/src/category-details.tt:20
 msgid "Remove this category"
 msgstr "यो श्रेणी हटाउनुहोस्"
 
-#: root/src/include/mirror-infos.tt:12
 msgid "Removed Upstream"
 msgstr ""
 
-#: root/src/console/alias_display.tt:57
 msgid "Rename"
 msgstr "नाम परिवर्तन गर्नुहोस्"
 
-#: root/src/console/alias_display.tt:27
 msgid "Rename text URI"
 msgstr "पाठको URI परिवर्तन गर्नुहोस्"
 
-#: root/src/bookbuilder/index.tt:283
 msgid "Rename to"
 msgstr ""
 
 # .
-#: root/src/user/create.tt:45 root/src/user/edit.tt:54
 msgid "Repeat email"
 msgstr "इमेल फेरि प्रविष्ट गर्नुहोस्।"
 
 # .
-#: root/src/admin/show_user_details.tt:20 root/src/user/create.tt:29
-#: root/src/user/edit.tt:39 root/src/user/reset_password_confirm.tt:23
 msgid "Repeat password"
 msgstr "पासवर्ड फेरि प्रविष्ट गर्नुहोस्।"
 
-#: lib/AmuseWikiFarm/Controller/API.pm:135
 msgid "Request failed! Please report the the problem"
 msgstr "अनुरोध असफल भयो! कृपया समस्या रिपोर्ट गर्नुहोस्"
 
-#: root/src/admin/jobs.tt:79
 msgid "Reschedule"
 msgstr "समयतालिका परिवर्तन गर्नुहोस्"
 
 # .
-#: root/src/bookbuilder/index.tt:66
 msgid "Reset all"
 msgstr "सबै रिसेट गर्नुहोस्"
 
-#: root/src/search/index.tt:110 root/src/search/index.tt:84
 msgid "Reset filters"
 msgstr "फिल्टरहरू रिसेट गर्नुहोस्"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:154 root/src/user/reset_password.tt:15
 msgid "Reset password"
 msgstr "पासवर्ड रिसेट गर्नुहोस्"
 
 #. (username)
-#: root/src/user/reset_password_confirm.tt:3
 msgid "Reset password for user %1"
 msgstr "प्रयोगकर्ता %1 को पासवर्ड रिसेट गर्नुहोस्"
 
-#: root/src/settings/edit_format.tt:41
 msgid "Reset to site defaults"
 msgstr "साइटका पूर्वनिर्धारित सेटिङमा फर्काउनुहोस्"
 
-#: mkits/resetpassword/manifest.json:7
 msgid "Reset your password"
 msgstr "आफ्नो पासवर्ड रिसेट गर्नुहोस्"
 
-#: root/src/admin/edit.tt:36
 msgid "Restricted configuration variables"
 msgstr ""
 
-#: root/src/admin/edit.tt:146
 msgid "Restricted format options"
 msgstr "प्रतिबन्धित ढाँचा विकल्पहरू"
 
-#: root/src/include/pagination-widget.tt:18
 msgid "Results per page:"
 msgstr "प्रति पृष्ठ नतिजा:"
 
-#: root/src/bookbuilder/index.tt:439
 msgid "Resume session"
 msgstr "सत्र पुनः सुरु गर्नुहोस्"
 
 # .
-#: root/src/edit/newtext.tt:165
-msgid "Retrieved on DATE from URL"
-msgstr "URL बाट <मिति> मा प्राप्त गरिएको"
-
-# .
-#: root/src/edit/edit.tt:728
 msgid "Retrieved on March 8, 2012 from"
 msgstr "यो लिङ्कबाट ८ मार्च, २०१२ मा प्राप्त गरिएको:"
 
-#: root/src/publish/pending.tt:14
 msgid "Revision"
 msgstr "संशोधन"
 
 #. ($uri)
-#: lib/AmuseWikiFarm/Controller/Publish.pm:156
 msgid "Revision for %1 has been deleted"
 msgstr "%1 का संशोधन हटाइएको छ"
 
-#: root/src/admin/show_user_details.tt:42 root/src/admin/show_users.tt:12
-#: root/src/siteadmin/show_users.tt:12
 msgid "Roles"
 msgstr "भूमिकाहरू"
 
-#: root/src/include/edit_node.tt:25 root/src/nodes/node_root.tt:54
 msgid "Root Collection"
 msgstr "मूल सङ्ग्रह"
 
-#: root/src/console/git_fine_diff.tt:28
 msgid "Run diff"
 msgstr ""
 
 # .
-#: root/src/include/bbform.tt:607
 msgid "Running headings"
 msgstr "प्रवाही शीर्षकहरु"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4649
 msgid "SKU"
 msgstr "SKU"
 
-#: root/src/admin/edit.tt:1416
 msgid "SSL CA certificate path (Apache)"
 msgstr ""
 
-#: root/src/admin/edit.tt:1402
 msgid "SSL certificate path (Apache)"
 msgstr ""
 
-#: root/src/admin/edit.tt:1388
 msgid "SSL chained certificate path (Nginx)"
 msgstr ""
 
-#: root/src/admin/edit.tt:1330
 msgid "SSL configuration"
 msgstr "SSL कन्फिगरेसन"
 
-#: root/src/admin/edit.tt:1374
 msgid "SSL key path"
 msgstr ""
 
-#: root/src/include/bbform.tt:685
 msgid "Same as above, but for duplex printers"
 msgstr ""
 
-#: root/src/admin/edit.tt:722
 msgid "Same as above, for the Archive menu"
 msgstr "माथिकै जस्तै, अभिलेख मेनुका लागि"
 
-#: root/src/admin/edit.tt:710
 msgid "Same as above, for the Related Projects menu"
 msgstr "माथिकै जस्तै, सम्बन्धित परियोजना मेनुका लागि"
 
-#: root/src/admin/edit.tt:1019 root/src/edit/edit.tt:526
-#: root/src/edit/edit.tt:528
 msgid "Sans font"
 msgstr "स्यान्स फन्ट"
 
-#: root/src/edit/edit.tt:351
 msgid "Save"
 msgstr "सेभ"
 
-#: root/src/bookbuilder/index.tt:337
 msgid "Save the current settings with a name"
 msgstr "हालका सेटिङलाई नामसहित सेभ गर्नुहोस्"
 
 #. ($pname)
-#: lib/AmuseWikiFarm/Controller/BookBuilder.pm:345
 msgid "Saved \"%1\" configuration"
 msgstr "\"%1\" कन्फिगरेसन सेभ गरियो"
 
-#: lib/AmuseWikiFarm/Controller/Search.pm:103
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:5026 root/src/admin/edit.tt:765
-#: root/src/layout.tt:210 root/src/layout.tt:211 root/src/layout.tt:215
-#: root/src/search/index.tt:24 root/src/search/index.tt:9
-#: root/src/static-indexes.tt:93
 msgid "Search"
 msgstr "खोज्नुहोस्"
 
-#: root/src/settings/categories.tt:19
 msgid "Search Engine Facets"
 msgstr ""
 
-#: root/src/search/index.tt:51
 msgid "Search filters"
 msgstr "खोज फिल्टरहरू"
 
-#: lib/AmuseWikiFarm/Controller/OPDS.pm:159
-#: lib/AmuseWikiFarm/Controller/OPDS.pm:171 root/src/search/index.tt:120
 msgid "Search results"
 msgstr "खोज नतिजाहरू"
 
-#: root/src/admin/jobs.tt:85 root/src/admin/jobs.tt:86
-#: root/src/admin/jobs.tt:87 root/src/admin/jobs.tt:88
-#: root/src/admin/jobs.tt:93 root/src/admin/jobs.tt:94
 msgid "Search this column"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:385 root/src/edit/edit.tt:551
 msgid "Secondary footnotes"
 msgstr "द्वितीयक पादटिप्पणीहरू"
 
-#: root/src/edit/edit.tt:411 root/src/edit/edit.tt:805
-#: root/src/edit/edit.tt:809 root/src/library/bbselect.tt:48
 msgid "Section"
 msgstr "खण्ड"
 
 # .
-#: root/src/include/bbform.tt:617
 msgid "Section and subsection. If one side document: section."
 msgstr "खण्ड र उपखण्ड। यदि एकतर्फी दस्तावेज हो भने: खण्ड।"
 
-#: root/src/aggregation/aggregation.tt:61
 msgid "See all"
 msgstr "सबै हेर्नुहोस्"
 
-#: root/src/include/bbform.tt:864 root/src/include/bbform.tt:883
 msgid "See here for more details."
 msgstr ""
 
-#: root/src/console/git_display.tt:184
 msgid "See here for the full documentation."
 msgstr ""
 
-#: root/src/bookcovers/edit.tt:135
 msgid "See the bookcover class for all the details"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:819
 msgid "See the full manual for more details (english)"
 msgstr "थप विवरणहरूको लागि पूरा म्यानुअल हेर्नुहोस्। (अंग्रेजी)"
 
-#: root/src/library/bbselect.tt:49
 msgid "Select"
 msgstr "छान्नुहोस्"
 
-#: root/src/library/bbselect.tt:29
 msgid "Select all"
 msgstr "सबै छान्नुहोस्"
 
-#: root/src/admin/jobs.tt:108
 msgid "Select all for deletion"
 msgstr "हटाउनका लागि सबै छान्नुहोस्"
 
-#: root/src/admin/jobs.tt:109
 msgid "Select all for rescheduling"
 msgstr "पुनः तालिकाका लागि सबै छान्नुहोस्"
 
-#: root/src/include/preamble.tt:327 root/src/include/preamble.tt:328
 msgid "Select individual parts for the bookbuilder"
 msgstr "बुकबिल्डरका लागि छुट्टाछुट्टै भाग छान्नुहोस्"
 
-#: root/src/siteadmin/send_email.tt:3
 msgid "Send Email"
 msgstr "इमेल पठाउनुहोस्"
 
-#: root/src/admin/list.tt:114
 msgid "Send mail"
 msgstr "इमेल पठाउनुहोस्"
 
 #. ($from, $to)
-#: lib/AmuseWikiFarm/Controller/Admin.pm:338
 msgid "Sending test mails from %1 to %2"
 msgstr "%1 बाट %2 मा परीक्षण इमेल पठाइँदै"
 
 # .
-#: root/src/edit/edit.tt:683
 msgid "Separate body fields"
 msgstr "पृथक बडी फिल्डहरू"
 
 # .
-#: root/src/edit/edit.tt:681
 msgid "Separate footer fields"
 msgstr "पृथक फुटर फिल्डहरू"
 
 # .
-#: root/src/edit/edit.tt:682
 msgid "Separate header fields"
 msgstr "पृथक हेडर फिल्डहरू"
 
-#: root/src/aggregation/aggregation.tt:31 root/src/aggregation/manage.tt:14
-#: root/src/aggregation/manage.tt:6 root/src/aggregation/manage.tt:62
-#: root/src/aggregation/series.tt:5
 msgid "Series"
 msgstr "शृङ्खला"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4649
 msgid "Series Name"
 msgstr "शृङ्खलाको नाम"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4648
-#: root/src/aggregation/manage.tt:64
 msgid "Series Number"
 msgstr "शृङ्खला नम्बर"
 
-#: root/src/aggregation/edit.tt:20
 msgid "Series or Periodical"
 msgstr ""
 
-#: root/src/bookbuilder/index.tt:401
 msgid "Session sharing"
 msgstr "सत्र साझेदारी"
 
 # .
-#: root/src/edit/newtext.tt:313
 msgid "Set a date in the future if you want it deferred."
-msgstr " यदि तपाईं यसलाई स्थगित गर्न चाहनुहुन्छ भने भविष्यको मिति तोक्नुहोस्। पाठ निर्दिष्ट मितिमा प्रकाशित गरिनेछ।"
+msgstr ""
+" यदि तपाईं यसलाई स्थगित गर्न चाहनुहुन्छ भने भविष्यको मिति तोक्नुहोस्। पाठ निर्दिष्ट "
+"मितिमा प्रकाशित गरिनेछ।"
 
-#: lib/AmuseWikiFarm/Controller/BookBuilder.pm:425
 msgid "Settings loaded"
 msgstr "सेटिङहरू लोड गरियो"
 
-#: root/src/console/git_display.tt:116 root/src/console/git_display.tt:150
 msgid "Setup"
 msgstr "सेटअप"
 
-#: root/src/static-indexes.tt:90
 msgid "Show _MENU_ entries"
 msgstr ""
 
 # .
-#: root/src/include/editing-options.tt:63
 msgid "Show cheatsheet"
 msgstr "चिटशीट देखाउनुहोस्"
 
-#: root/src/edit/edit.tt:53 root/src/edit/revs.tt:50
-#: root/src/publish/pending.tt:95
 msgid "Show differences in other tab"
 msgstr "फरकहरू अर्को ट्याबमा देखाउनुहोस्"
 
-#: root/src/include/editing-options.tt:54
 msgid "Show filters"
 msgstr "फिल्टरहरू देखाउनुहोस्"
 
-#: root/src/edit/edit.tt:43
 msgid "Show preview in other tab"
 msgstr "पूर्वावलोकन अर्को ट्याबमा देखाउनुहोस्"
 
-#: root/src/admin/edit.tt:332
 msgid "Show text type and number of pages in the listing"
 msgstr ""
 
-#: root/src/admin/edit.tt:272
 msgid "Show the text infobox at the bottom of the texts"
 msgstr ""
 
-#: root/src/static-indexes.tt:86
 msgid "Showing 0 to 0 of 0 entries"
 msgstr ""
 
-#: root/src/static-indexes.tt:85
 msgid "Showing _START_ to _END_ of _TOTAL_ entries"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:683
 msgid "Single bars"
 msgstr "एउटा ठाडो धर्को"
 
-#: root/src/bookcovers/listing.tt:19
 msgid "Site"
 msgstr "साइट"
 
-#: lib/AmuseWikiFarm/Controller/Admin.pm:107
 msgid "Site already exists"
 msgstr "साइट पहिले नै अवस्थित छ"
 
-#: root/src/admin/edit.tt:78 root/src/admin/list.tt:14
 msgid "Site group"
 msgstr "साइट समूह"
 
-#: root/src/admin/jobs.tt:46
 msgid "Site id"
 msgstr "साइट ID"
 
-#: root/src/admin/edit.tt:518
 msgid "Site mail (From field)"
 msgstr ""
 
-#: root/src/admin/edit.tt:235
 msgid "Site mode"
 msgstr "साइट मोड"
 
-#: root/src/admin/edit.tt:225
 msgid "Site name"
 msgstr "साइटको नाम"
 
-#: root/src/admin/edit.tt:496
 msgid "Site slogan"
 msgstr "साइटको नारा"
 
-#: lib/AmuseWikiFarm/Controller/SiteAdmin.pm:58 root/src/layout.tt:580
-#: root/src/siteadmin/show_users.tt:1
 msgid "Site users"
 msgstr "साइटका प्रयोगकर्ताहरू"
 
-#: root/src/admin/show_user_details.tt:54 root/src/admin/show_users.tt:13
-#: root/src/layout.tt:595
 msgid "Sites"
 msgstr "साइटहरू"
 
 #. ($invalid)
-#: lib/AmuseWikiFarm/Controller/Federation.pm:105
 msgid "Skipped %1 invalid sources!"
 msgstr "%1 वटा अमान्य स्रोतहरू छोडियो!"
 
-#: root/src/include/bbform.tt:16
 msgid "Slides"
 msgstr "स्लाइडहरू"
 
 # .
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1431
 msgid "Slides (PDF)"
 msgstr "स्लाइडहरू (PDF)"
 
 # .
-#: root/src/edit/edit.tt:522 root/src/edit/edit.tt:523
 msgid "Small Caps"
 msgstr "स्मल क्याप्स"
 
 # .
-#: root/src/user/create.tt:47
 msgid "So we can be sure we are not mailing passwords to random people"
-msgstr "यसरी हामी सुनिश्चित गर्न सक्छौं कि हामी अनजान मानिसहरूलाई पासवर्ड पठाइरहेका छैनौं।"
-
-#: root/src/settings/annotations.tt:11
-msgid "Some annotation codes are special and have side effects if you create them with these codes."
 msgstr ""
+"यसरी हामी सुनिश्चित गर्न सक्छौं कि हामी अनजान मानिसहरूलाई पासवर्ड पठाइरहेका छैनौं।"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:254
 msgid "Some fields are missing, all are required"
 msgstr "केही फिल्डहरू भरिएका छैनन्, सबै फिल्डहरू अनिवार्य छन्"
 
-#: lib/AmuseWikiFarm/Schema/ResultSet/User.pm:59
 msgid "Some fields are too long"
 msgstr "केही फिल्डहरू धेरै लामा छन्"
 
-#: root/src/edit/revs.tt:9
 msgid "Some ongoing revisions were found"
 msgstr "संशोधन भइरहेका केही पाठहरू फेला परे"
 
-#: lib/AmuseWikiFarm/Controller/BookBuilder.pm:125
-#: lib/AmuseWikiFarm/Controller/Publish.pm:125
 msgid "Sorry, too many jobs pending, please try again later!"
 msgstr "माफ गर्नुहोस्, धेरै अनुरोधहरू लोड भइरहेका छन्, कृपया पछि फेरि प्रयास गर्नुहोस्!"
 
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:155
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:270
 msgid "Sorry, you can't remove this, please ask an admin"
 msgstr "माफ गर्नुहोस्, तपाईं यसलाई हटाउन सक्नुहुन्न, कृपया प्रशासकलाई सम्पर्क गर्नुहोस्"
 
-#: root/src/include/pagination-widget.tt:7 root/src/search/index.tt:54
 msgid "Sorting:"
 msgstr "क्रमबद्धता:"
 
-#: root/src/bookbuilder/index.tt:143 root/src/edit/newtext.tt:158
-#: root/src/edit/preview.tt:48 root/src/include/mirror-infos.tt:24
-#: root/src/include/preamble.tt:82
 msgid "Source"
 msgstr "स्रोत"
 
-#: root/src/tasks/display.tt:111 root/src/tasks/display.tt:31
-#: root/src/tasks/display.tt:64 root/src/tasks/display.tt:94
 msgid "Source files"
 msgstr "स्रोत फाइलहरू"
 
-#: root/src/tasks/display.tt:112 root/src/tasks/display.tt:27
-#: root/src/tasks/display.tt:60 root/src/tasks/display.tt:95
 msgid "Source files with HTML"
 msgstr "HTML सहितका स्रोत फाइलहरू"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1269
 msgid "Source files with attachments"
 msgstr "संलग्नकसहितका स्रोत फाइलहरू"
 
-#: lib/AmuseWikiFarm/Controller/Federation.pm:179
 msgid "Source removed"
 msgstr "स्रोत हटाइयो"
 
-#: root/src/library/bbselect.tt:60
 msgid "Source, notes..."
 msgstr "स्रोत, टिप्पणीहरू..."
 
 # .
-#: root/src/edit/edit.tt:564
 msgid "Special blocks"
 msgstr "विशेष ब्लकहरू"
 
-#: lib/AmuseWikiFarm/Controller/Special.pm:26
 msgid "Special pages"
 msgstr "विशेष पृष्ठहरू"
 
-#: root/src/admin/edit.tt:688
 msgid "Specify a whitespace-separated list of languages to activate it."
 msgstr "यसलाई सक्रिय गर्न भाषाहरूको रिक्तस्थानले छुट्याइएको सूची निर्दिष्ट गर्नुहोस्।"
 
-#: root/src/bookcovers/edit.tt:56
 msgid "Spine Width (mm)"
 msgstr ""
 
-#: root/src/publish/pending.tt:71
+msgid "Spreadsheet"
+msgstr ""
+
+msgid "Spreadsheet Import"
+msgstr ""
+
+msgid "Spreadsheet field"
+msgstr ""
+
 msgid "Stale editing"
 msgstr "पुरानो/अधुरो सम्पादन"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1245
 msgid "Standalone HTML (printer-friendly)"
 msgstr ""
 
 # .
-#: root/src/include/bbform.tt:202 root/src/include/bbform.tt:225
-#: root/src/include/bbform.tt:955 root/src/include/bbform.tt:977
 msgid "Standard"
 msgstr "मानक"
 
 # .
-#: root/src/include/bbform.tt:541
 msgid "Start the document with an empty page"
 msgstr "कागजात खाली पृष्ठबाट सुरु गर्नुहोस्।"
 
-#: root/src/admin/jobs.tt:61 root/src/include/bulk_job.tt:13
 msgid "Started"
 msgstr "सुरु भयो"
 
-#: lib/AmuseWikiFarm/Controller/BookBuilder.pm:36
 msgid "Started new bookbuilder session"
 msgstr "नयाँ बुकबिल्डर सत्र सुरु गरियो"
 
 # .
-#: root/src/tasks/display.tt:125
 msgid "Static page without javascript"
 msgstr ""
 
-#: root/src/admin/jobs.tt:55 root/src/console/unpublished.tt:11
-#: root/src/tasks/display.tt:10 root/src/tasks/display.tt:51
-#: root/src/tasks/display.tt:80
 msgid "Status"
 msgstr "स्थिति"
 
-#: mkits/publish/body.txt:4
 msgid "Status changed"
 msgstr ""
 
-#: root/src/edit/edit.tt:414
 msgid "Subsection"
 msgstr "उपखण्ड"
 
 # .
-#: root/src/edit/edit.tt:417
 msgid "Subsubsection or description item"
 msgstr "उप-उपधारा वा विवरण वस्तु"
 
-#: root/src/bookbuilder/index.tt:111 root/src/edit/newtext.tt:57
-#: root/src/edit/preview.tt:18 root/src/include/preamble.tt:24
 msgid "Subtitle"
 msgstr "उपशीर्षक"
 
-#: lib/AmuseWikiFarm/Controller/API.pm:81
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:104
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:177
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1785
 msgid "Such URI already exists"
 msgstr "यस्तो URI पहिले नै अवस्थित छ"
 
-#: root/src/console/alias_display.tt:18
 msgid ""
 "Such an header will unpublish the text and put a\n"
 "  redirection in place, and will be listed here"
@@ -4005,144 +3101,107 @@ msgstr ""
 "यस्तो हेडरले पाठलाई अप्रकाशित गर्नेछ र \n"
 "पुनर्निर्देशन लागू गर्नेछ, र यहाँ सूचीबद्ध गरिनेछ"
 
-#: lib/AmuseWikiFarm/Controller/Admin.pm:192
 msgid "Such an user already exists!"
 msgstr "यस्तो प्रयोगकर्ता पहिले नै अवस्थित छ!"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:274
 msgid "Such username already exists"
 msgstr "यस्तो प्रयोगकर्ता नाम पहिले नै अवस्थित छ"
 
-#: root/src/admin/edit.tt:452
 msgid "Suggested values:"
 msgstr "सुझाइएका मानहरू:"
 
-#: root/src/edit/edit.tt:375
 msgid "Summary"
 msgstr "सारांश"
 
 # .
-#: root/src/edit/edit.tt:397 root/src/edit/edit.tt:686
 msgid "Supported directive in the header"
 msgstr "हेडरमा समर्थित निर्देशनहरू"
 
-#: root/src/layout.tt:670
 msgid "Switch theme"
 msgstr ""
 
-#: root/src/include/show_text_type.tt:4
-#: root/src/include/show_type_and_number_of_pages.tt:27 root/src/layout.tt:226
-#: root/src/layout.tt:229 root/src/text.tt:9
 msgid "Table of Contents"
 msgstr "विषयसूची"
 
 # .
-#: root/src/edit/edit.tt:394 root/src/edit/edit.tt:679
 msgid "Tables"
 msgstr "तालिकाहरू"
 
-#: root/src/admin/edit.tt:1252
 msgid "Tag cloud with authors"
 msgstr ""
 
-#: root/src/admin/edit.tt:1264
 msgid "Tag cloud with topics"
 msgstr ""
 
-#: root/src/admin/jobs.tt:49
 msgid "Task"
 msgstr "कार्य"
 
 # .
-#: root/src/include/bbform.tt:428
 msgid "TeX options (advanced)"
 msgstr "TeX विकल्पहरू (उन्नत):"
 
-#: root/src/edit/newtext.tt:261 root/src/edit/preview.tt:77
-#: root/src/edit/preview.tt:82
 msgid "Teaser"
 msgstr "पूर्वावलोकन अंश"
 
-#: root/src/edit/preview.tt:88
 msgid "Teaser image"
 msgstr "पूर्वावलोकन छवि"
 
-#: root/src/bookcovers/edit.tt:193
 msgid "Template token"
 msgstr "टेम्प्लेट टोकन"
 
 # .
-#: root/src/edit/edit.tt:631 root/src/edit/edit.tt:632
 msgid "Term"
 msgstr "शब्द"
 
-#: lib/AmuseWikiFarm/Archive/Lexicon.pm:37
 msgid "Test"
 msgstr "परीक्षण"
 
 # .
-#: root/src/help/opds.tt:27
 msgid "Tested applications, in this order of preference"
 msgstr "प्राथमिकताको क्रमअनुसार परीक्षण गरिएका अनुप्रयोगहरू:"
 
-#: root/src/settings/annotations.tt:80
 msgid "Text"
 msgstr "पाठ"
 
+msgid "Text body"
+msgstr ""
+
 # .
-#: root/src/include/bbform.tt:497
 msgid "Text body only (no title, no final pages)"
 msgstr "मुख्य पाठ मात्र (शीर्षक वा अन्तिम पृष्ठहरू बिना)"
 
 # .
-#: root/src/edit/edit.tt:449 root/src/edit/edit.tt:454
-#: root/src/edit/edit.tt:457 root/src/edit/edit.tt:462
-#: root/src/edit/edit.tt:465 root/src/edit/edit.tt:470
-#: root/src/utils/import.tt:27
 msgid "Text formatted with markup"
 msgstr "मार्कअपसहित ढाँचा मिलाइएको पाठ"
 
 # .
-#: root/src/include/bbform.tt:309
 msgid "Text height"
 msgstr "पाठको उचाइ"
 
-#: root/src/console/alias_display.tt:6
 msgid ""
 "Text redirections are set in the text itself, using the\n"
 "  DELETED header with this syntax"
 msgstr ""
 
 # .
-#: root/src/include/bbform.tt:284
 msgid "Text width"
 msgstr "पाठको चौडाइ"
 
-#: root/src/console/translations.tt:23
 msgid "Texts"
 msgstr "पाठहरू"
 
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:101
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:110
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:213
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:286
-#: lib/AmuseWikiFarm/Controller/Annotate.pm:58
-#: lib/AmuseWikiFarm/Controller/Nodes.pm:190
 msgid "Thanks!"
 msgstr "धन्यवाद!"
 
-#: root/src/admin/edit.tt:886
 msgid ""
 "The Beamer selections are relevant only if you activate the\n"
 "  slides output."
 msgstr ""
 
 # .
-#: root/src/help/opds.tt:16
 msgid "The OPDS address for this site is:"
 msgstr "यस साइटको OPDS ठेगाना हो:"
 
-#: root/src/admin/edit.tt:196
 msgid ""
 "The PDF logo value can be either an absolute path\n"
 "            or just a filename if you choose to install it in the\n"
@@ -4150,72 +3209,70 @@ msgid ""
 "            The last one checks if the file can be found."
 msgstr ""
 
-#: root/src/console/git_display.tt:130
 msgid "The changes will propagate automatically once you push."
 msgstr ""
 
+msgid ""
+"The default settings reflect the CSV we provide above, so you can do local "
+"changes on the CSV leaving the headers intact and upload it again to have "
+"the changes applied."
+msgstr ""
+
 #. ($uri)
-#: lib/AmuseWikiFarm/Controller/Attachments.pm:136
 msgid "The description for %1 has been updated"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:459
-msgid "The differences between the list of footnotes and references is shown below."
+msgid ""
+"The differences between the list of footnotes and references is shown below."
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1841
+msgid ""
+"The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX"
+msgstr ""
+
 msgid "The file uploaded is not an HTML file!"
 msgstr ""
 
-#: root/src/admin/edit.tt:880
 msgid "The following settings provide the defaults for each format."
 msgstr ""
 
-#: root/src/admin/edit.tt:1366
 msgid "The following values are used to generate the webserver configuration."
 msgstr ""
 
-#: root/src/admin/edit.tt:1350
 msgid ""
 "The generate webserver configuration will redirect\n"
 "          all the HTTP requests to HTTPS"
 msgstr ""
 
-#: root/src/admin/edit.tt:181
 msgid "The logo has the site name on itself"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:712
 msgid "The optional subtitle"
 msgstr "ऐच्छिक उपशीर्षक"
 
-#: root/src/help/faq.tt:29
 msgid ""
 "The page /special/index is twice special. It is assumed to be the\n"
 "default page to visit when loading the site’s root."
 msgstr ""
 
 # .
-#: root/src/user/create.tt:39
 msgid "The password will be mailed at this address"
 msgstr "पासवर्ड यस ठेगानामा पठाइनेछ।"
 
-#: mkits/resetpassword/body.txt:9
 msgid "The reset link will expire in a hour."
 msgstr ""
 
 # .
-#: mkits/commit/body.txt:6
 msgid "The revision has the following messages"
 msgstr "संशोधनमा निम्न सन्देशहरू छन्:"
 
-#: root/src/admin/edit.tt:101
-msgid "The site is a pure mirror (see the Federation page) and will not allow local files"
+msgid ""
+"The site is a pure mirror (see the Federation page) and will not allow local "
+"files"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:778
 msgid ""
 "The site will display the PDFs with a thumbnail at the\n"
 "        end of the document."
@@ -4223,24 +3280,19 @@ msgstr ""
 "साइटले पाठको अन्त्यमा\n"
 " थम्बनेलसहित PDF हरू प्रदर्शन गर्नेछ।"
 
-#: root/src/library/bbselect.tt:20
 msgid "The text structure is shown below."
 msgstr ""
 
-#: root/src/edit/newtext.tt:263
 msgid "The text to show on the homepage preview"
 msgstr ""
 
-#: root/src/layout.tt:725
 msgid "The text was added to the bookbuilder"
 msgstr ""
 
-#: root/src/layout.tt:729
 msgid "The texts were added to the bookbuilder"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:706
 msgid ""
 "The title of the document, for sorting purposes. Useful\n"
 "          if you want to strip the article, if any. A text titled “A\n"
@@ -4253,77 +3305,75 @@ msgstr ""
 ", यो \"ए\" अन्तर्गत नभई \"र\" अन्तर्गत सूचीबद्ध हुनेछ।"
 
 # .
-#: root/src/edit/edit.tt:690
 msgid "The title of the document. The only mandatory directive."
 msgstr "पाठको शीर्षक। एक मात्र अनिवार्य निर्देशन।"
 
-#: root/src/admin/edit.tt:12
-msgid "The webserver needs to be reconfigured. Please execute in a root shell the following commands:"
+msgid ""
+"The webserver needs to be reconfigured. Please execute in a root shell the "
+"following commands:"
 msgstr ""
 
-#: root/src/include/bbform.tt:716 root/src/include/bbform.tt:763
 msgid "The whole book in as single signature"
 msgstr ""
 
-#: root/src/help/faq.tt:62
 msgid "Then approve the change as it would be a normal publishing."
 msgstr ""
 
-#: root/src/console/git_display.tt:178
 msgid "Then fetch the updates from this page."
 msgstr ""
 
-#: root/src/layout.tt:558
 msgid "There are failed jobs"
 msgstr ""
 
-#: root/src/layout.tt:453
 msgid "There are pending revisions"
 msgstr ""
 
-#: root/src/console/translations.tt:39
 msgid "These texts are missing the unique id."
 msgstr ""
 
-#: root/src/include/edit_node.tt:86
-msgid "They can be texts, special pages, authors, topics, custom categories, aggregations and series."
+msgid ""
+"They can be texts, special pages, authors, topics, custom categories, "
+"aggregations and series."
 msgstr ""
 
-#: root/src/admin/edit.tt:1367
-msgid "They should be paths relative to the webserver configuration root or absolute paths (recommended)."
+msgid ""
+"They should be paths relative to the webserver configuration root or "
+"absolute paths (recommended)."
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:775
 msgid "This directive wants a whitespace separated list of filenames."
 msgstr "यो निर्देशनले रिक्तास्थानले छुट्याइएको फाइलनामहरूको सूची चाहन्छ।"
 
-#: root/src/admin/edit.tt:160
-msgid "This has security implications and must be used only on trusted repositories"
+msgid ""
+"This has security implications and must be used only on trusted repositories"
 msgstr ""
 
 # .
-#: root/src/edit/newtext.tt:214
 msgid ""
 "This is a WYSIWYG editor. If you prefer to use\n"
 "        the wiki-like syntax leave it as is, fill the required fields\n"
 "        above and postpone the editing to the next step."
 msgstr ""
 "यो WYSIWYG सम्पादक हो। यदि तपाईं\n"
-" विकी जस्तो सिन्ट्याक्स प्रयोग गर्न चाहनुहुन्छ भने यसलाई जस्ताको तस्तै छोड्नुहोस्, माथि आवश्यक फिल्डहरू\n"
+" विकी जस्तो सिन्ट्याक्स प्रयोग गर्न चाहनुहुन्छ भने यसलाई जस्ताको तस्तै छोड्नुहोस्, माथि "
+"आवश्यक फिल्डहरू\n"
 " भर्नुहोस् र सम्पादन अर्को चरणमा सारिदिनुहोस्।"
 
 # .
-#: root/src/edit/edit.tt:530
-msgid "This is relevant only for the generated files, where you may need to have an alternate set of fonts. It has no effect in the web application if already using a sans font."
-msgstr "यो केवल वेबसाइटले उत्पन्न गरेका फाइलहरूका लागि मात्र सान्दर्भिक छ, जहाँ तपाईंलाई वैकल्पिक फन्टहरूको सेट आवश्यक पर्न सक्छ। यदि पहिले नै स्यान्स फन्ट प्रयोग भइरहेको छ भने वेब अनुप्रयोगमा यसको कुनै प्रभाव हुँदैन।"
+msgid ""
+"This is relevant only for the generated files, where you may need to have an "
+"alternate set of fonts. It has no effect in the web application if already "
+"using a sans font."
+msgstr ""
+"यो केवल वेबसाइटले उत्पन्न गरेका फाइलहरूका लागि मात्र सान्दर्भिक छ, जहाँ तपाईंलाई वैकल्पिक "
+"फन्टहरूको सेट आवश्यक पर्न सक्छ। यदि पहिले नै स्यान्स फन्ट प्रयोग भइरहेको छ भने वेब "
+"अनुप्रयोगमा यसको कुनै प्रभाव हुँदैन।"
 
 # .
-#: root/src/edit/edit.tt:684
 msgid "This is the caption"
 msgstr "यो क्याप्शन हो।"
 
-#: mkits/newtext/body.txt:3
 msgid ""
 "This mail has been sent to notify you about a new text\n"
 "creation, even if the uploading is not completed yet and the user\n"
@@ -4332,218 +3382,169 @@ msgid ""
 "and you may want to check it out."
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:350
 msgid "This revision is already published, ignoring changes"
 msgstr ""
 
-#: root/src/edit/revs.tt:37
 msgid "This revision is being actively edited"
 msgstr ""
 
-#: root/src/edit/revs.tt:35
 msgid "This revision is being actively edited by you"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:345
 msgid "This revision is being edited by someone else!"
 msgstr ""
 
-#: root/src/edit/edit.tt:813
 msgid "This section will not produce a slide"
 msgstr ""
 
-#: root/src/settings/categories.tt:130
-msgid "This setting affects only the text creation form."
-msgstr ""
-
-#: root/src/federation/show.tt:120
-msgid "This site is a pure mirror and untracked pages will be removed automatically"
-msgstr ""
-
-#: root/src/help/opds.tt:50
+#. (                            active_default => $self->multilanguage ? 1 : 0,                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string)
 msgid ""
-"This site is private and mobile applications should ask for your username and\n"
+"This should be set if you want to generate translation relationships between "
+"texts. If you set the same ID (an arbitrary string) on two different texts, "
+"they will appear as the same text in different languages."
+msgstr ""
+
+msgid ""
+"This site is a pure mirror and untracked pages will be removed automatically"
+msgstr ""
+
+msgid ""
+"This site is private and mobile applications should ask for your username "
+"and\n"
 "  password to access the OPDS."
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:230
 msgid "This text does not exist"
 msgstr ""
 
-#: root/src/include/show_text_type.tt:8
-#: root/src/include/show_type_and_number_of_pages.tt:31
 msgid "This text is a book"
 msgstr ""
 
-#: root/src/include/show_text_type.tt:10
-#: root/src/include/show_type_and_number_of_pages.tt:33
 msgid "This text is an article"
 msgstr ""
 
-#: mkits/commit/body.txt:4 root/src/edit/diff.tt:8
 msgid "This text is new"
 msgstr ""
 
-#: root/src/text.tt:62
 msgid "This text is not available"
 msgstr ""
 
-#: root/src/text.tt:75
 msgid "This text is not public yet"
 msgstr ""
 
-#: root/src/include/preamble.tt:9
 msgid "This text is not published yet"
 msgstr ""
 
 #. (rev.is_deferred)
-#: root/src/publish/pending.tt:61
 msgid "This text will be deferred to %1"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/SiteAdmin.pm:89
 msgid "This user cannot be removed"
 msgstr ""
 
-#: root/src/attachments/list.tt:27 root/src/attachments/orphans.tt:21
 msgid "Thumbnail"
 msgstr "थम्बनेल"
 
-#: root/src/attachments/edit.tt:17 root/src/attachments/list.tt:18
-#: root/src/bookbuilder/index.tt:101 root/src/bookcovers/edit.tt:141
-#: root/src/bookcovers/listing.tt:21 root/src/console/unpublished.tt:10
-#: root/src/edit/newtext.tt:39 root/src/edit/preview.tt:12
-#: root/src/include/edit_node.tt:127 root/src/include/edit_node.tt:13
-#: root/src/include/preamble.tt:17 root/src/nodes/node_root.tt:38
 msgid "Title"
 msgstr "शीर्षक"
 
 # .
-#: root/src/include/bbform.tt:618
 msgid "Title and chapter. If one side document: chapter."
 msgstr "शीर्षक र अध्याय। यदि एकतर्फी दस्तावेज हो भने: अध्याय।"
 
 # .
-#: root/src/include/bbform.tt:619
 msgid "Title and section.  If one side document: section."
 msgstr "शीर्षक र खण्ड। यदि एकतर्फी दस्तावेज हो भने: खण्ड।"
 
 # .
-#: root/src/include/bbform.tt:614
 msgid "Title and subtitle. If one side document: title."
 msgstr "शीर्षक र उपशीर्षक। यदि एकतर्फी दस्तावेज हो भने: शीर्षक।"
 
-#: root/src/edit/newtext.tt:67
 msgid "Title for sorting"
 msgstr "क्रमबद्धताका लागि शीर्षक"
 
-#: root/src/library/bbselect.tt:58
 msgid "Title, author, date..."
 msgstr "शीर्षक, लेखक, मिति..."
 
-#: lib/AmuseWikiFarm/Controller/OPDS.pm:44
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:5006 root/src/layout.tt:252
-#: root/src/layout.tt:796
 msgid "Titles"
 msgstr "शीर्षकहरू"
 
 # .
 #. (pending_url)
-#: mkits/commit/body.txt:24
 msgid "To apply the changes, you can visit %1"
 msgstr "परिवर्तन लागू गर्न %1 मा जान सक्नुहुन्छ।"
 
-#: root/src/edit/edit.tt:96
 msgid "To display the PDFs, set or append the following string in the header"
 msgstr "PDF देखाउन हेडरमा निम्न स्ट्रिङ राख्नुहोस् वा थप्नुहोस्"
 
 # .
-#: root/src/edit/edit.tt:566
-msgid "To preserve the whitespaces and line breakings, wrap the paragraphs with"
+msgid ""
+"To preserve the whitespaces and line breakings, wrap the paragraphs with"
 msgstr ""
 
-#: root/src/edit/edit.tt:572
 msgid "To quickly format bibliographies wrap them in"
 msgstr ""
 
-#: root/src/edit/edit.tt:574
 msgid "To quickly format plays, use"
 msgstr "नाटकहरूको ढाँचा छिटो मिलाउन यो प्रयोग गर्नुहोस्"
 
-#: mkits/commit/body.txt:12
 msgid "To resume the editing you can visit the following URL"
 msgstr "सम्पादन पुनः सुरु गर्न निम्न URL मा जान सक्नुहुन्छ"
 
-#. (loc('Update')
 #. (loc("Update"))
-#: root/src/bookbuilder/index.tt:264
+#. (loc('Update')
 msgid ""
 "To save or update the templates, you need first to save\n"
 "    the options with the \"%1\" button"
 msgstr "टेम्प्लेट सेभ वा अद्यावधिक गर्नुअघि \"%1\" बटन प्रयोग गरी विकल्पहरू सेभ गर्नुपर्छ"
 
-#: mkits/commit/body.txt:16
 msgid "To view the changes introduced, you can visit the following URL"
 msgstr "गरिएका परिवर्तनहरू हेर्न निम्न URL मा जान सक्नुहुन्छ"
 
-#: root/src/federation/show.tt:62
 msgid "Toggle"
 msgstr "टगल गर्नुहोस्"
 
 # .
-#: root/src/attachments/edit.tt:29 root/src/category-details-edit.tt:33
-#: root/src/edit/edit.tt:142
 msgid "Toggle fullscreen editor"
 msgstr "फुल्स्क्रीन सम्पादक टगल गर्नुहोस्"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:125
 msgid "Token refreshed"
 msgstr "टोकन नवीकरण गरियो"
 
-#: lib/AmuseWikiFarm/Controller/Federation.pm:71
 msgid "Too many URLs to process!"
 msgstr "प्रक्रिया गर्न धेरै URL भए!"
 
-#: root/src/include/bbform.tt:359
 msgid "Top margin"
 msgstr "माथिल्लो हाशिया"
 
-#: lib/AmuseWikiFarm/Schema/Result/Title.pm:1905
 msgid "Topic"
 msgstr "विषय"
 
-#: lib/AmuseWikiFarm/Schema/Result/Title.pm:1905 root/src/edit/edit.tt:716
-#: root/src/layout.tt:282
 msgid "Topics"
 msgstr "विषयहरू"
 
-#: root/src/bookbuilder/index.tt:54
 msgid "Total pages"
 msgstr "कुल पृष्ठहरू"
 
-#: root/src/bookcovers/edit.tt:111
 msgid "Total size (mm)"
 msgstr "कुल साइज (mm)"
 
-#: root/src/include/preamble.tt:292 root/src/include/preamble.tt:294
 msgid "Translate this text"
 msgstr "यो पाठ अनुवाद गर्नुहोस्"
 
 # .
-#: root/src/edit/edit.tt:681
 msgid "Triple bars"
 msgstr "तीनवटा ठाडा धर्काहरू"
 
 # .
-#: root/src/bookbuilder/index.tt:375
 msgid "Try a random text if unsure"
 msgstr "यदि निश्चित हुनुहुन्न भने कुनै यादृच्छिक पाठ प्रयोग गर्नुहोस्।"
 
-#: root/src/admin/edit.tt:280
-msgid "Turn links to images into images (affects site display only, static formats have the link)"
+msgid ""
+"Turn links to images into images (affects site display only, static formats "
+"have the link)"
 msgstr ""
 
-#: root/src/admin/edit.tt:288
 msgid ""
 "Turn links without description to YouTube, Vimeo,\n"
 "            Gmaps into widgets (affects site display only, static\n"
@@ -4551,62 +3552,49 @@ msgid ""
 msgstr ""
 
 # .
-#: root/src/admin/edit.tt:1090 root/src/include/bbform.tt:581
 msgid "Two side layout"
 msgstr "दुई-पक्षीय लेआउट"
 
-#: root/src/console/list_categories.tt:11 root/src/settings/annotations.tt:44
 msgid "Type"
 msgstr "प्रकार"
 
-#: root/src/aggregation/manage.tt:13 root/src/aggregation/manage.tt:61
-#: root/src/bookbuilder/index.tt:17 root/src/console/alias_display.tt:148
-#: root/src/console/alias_display.tt:35 root/src/console/unpublished.tt:8
-#: root/src/edit/revs.tt:15 root/src/nodes/node_root.tt:20
 msgid "URI"
 msgstr "URI"
 
-#: root/src/console/alias_display.tt:65 root/src/edit/newtext.tt:25
-#: root/src/include/uri-checker.tt:3
 msgid "URI is available and valid"
 msgstr "URI उपलब्ध र मान्य छ"
 
-#: root/src/console/alias_display.tt:72 root/src/edit/newtext.tt:32
-msgid "URI should be be an ASCII string, separated by hyphens, without spaces. E.g. my-author-title-1"
-msgstr "अद्वितीय पहिचायक। पछि यसलाई परिवर्तन गर्न मिल्दैन। कम्तीमा ४ वटा साना ASCII वर्ण र अङ्क हुनुपर्छ; चाहेमा हाइफनले छुट्याउन सकिन्छ। उदाहरण: %1"
+msgid ""
+"URI should be be an ASCII string, separated by hyphens, without spaces. E.g. "
+"my-author-title-1"
+msgstr ""
+"अद्वितीय पहिचायक। पछि यसलाई परिवर्तन गर्न मिल्दैन। कम्तीमा ४ वटा साना ASCII वर्ण र "
+"अङ्क हुनुपर्छ; चाहेमा हाइफनले छुट्याउन सकिन्छ। उदाहरण: %1"
 
-#: root/src/console/git_display.tt:13 root/src/console/git_display.tt:88
 msgid "URL"
 msgstr "URL"
 
-#: root/src/console/git_display.tt:65
 msgid "URL of the new remote repository (HTTPS, HTTP or GIT)"
 msgstr ""
 
-#: root/src/admin/edit.tt:733
 msgid "URL pointing to an embeddable webchat"
 msgstr ""
 
-#: root/src/edit/revs.tt:29 root/src/publish/pending.tt:109
 msgid "UTC"
 msgstr "UTC"
 
-#: lib/AmuseWikiFarm/Controller/BookBuilder.pm:61
 msgid "Unable to load the bookbuilder session"
 msgstr ""
 
 #. ($from || "NO MAIL FROM", $to)
-#: lib/AmuseWikiFarm/Controller/Admin.pm:341
 msgid "Unable to send mail from %1 to %2!"
 msgstr ""
 
 # .
-#: root/src/include/bbform.tt:482
 msgid "Unbranded PDF (hide site name, logo, etc.)"
 msgstr "ब्रान्डरहित PDF (साइटको नाम, लोगो, आदि लुकाउने)"
 
 # .
-#: root/src/edit/edit.tt:264
 msgid ""
 "Unconditionally remove all the invisible non-breaking\n"
 "                spaces in the text"
@@ -4615,201 +3603,154 @@ msgstr ""
 " चिन्हहरू हटाउनुहोस्।"
 
 #. (shared)
-#: mkits/git_conflict/body.txt:1
-msgid "Unfortunately, the shared repository located at %1 appeared out of sync."
+msgid ""
+"Unfortunately, the shared repository located at %1 appeared out of sync."
 msgstr ""
 
-#: root/src/edit/newtext.tt:172
-msgid "Unique ID for the text"
+msgid "Unique ID"
 msgstr ""
 
-#. ('my-uri-1')
 #. ("my-uri-1")
-#: root/src/aggregation/edit.tt:60 root/src/aggregation/edit_series.tt:33
-msgid "Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase characters and digits, optionally separated by a hyphen, e.g. %1"
+#. ('my-uri-1')
+msgid ""
+"Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase "
+"characters and digits, optionally separated by a hyphen, e.g. %1"
 msgstr ""
 
-#: root/src/include/editing-options.tt:18
 msgid "Unlimited"
 msgstr "असीमित"
 
-#: root/src/include/markitup.tt:48
 msgid "Unordered List"
 msgstr "अक्रमबद्ध सूची"
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:144
 msgid "Unpublished texts"
 msgstr "अप्रकाशित पाठहरू"
 
 #. ($mime)
 #. ($mime_type)
-#: lib/AmuseWikiFarm/Controller/Edit.pm:381
-#: lib/AmuseWikiFarm/Controller/Edit.pm:541
-#: lib/AmuseWikiFarm/Schema/Result/Revision.pm:559
 msgid "Unsupported file type %1"
 msgstr "असमर्थित फाइल प्रकार %1"
 
-#: root/static/js/amw-batch-upload.js:73 root/static/js/amw-batch-upload.js:75
 msgid "Unused attachment"
 msgstr "प्रयोग नगरिएको संलग्न फाइल"
 
 # .
-#: root/src/admin/edit.tt:1437 root/src/admin/jobs.tt:107
-#: root/src/admin/show_user_details.tt:71 root/src/aggregation/aggregation.tt:8
-#: root/src/aggregation/edit.tt:213 root/src/aggregation/edit_series.tt:96
-#: root/src/aggregation/series.tt:9 root/src/attachments/edit.tt:38
-#: root/src/bookbuilder/index.tt:239 root/src/bookbuilder/index.tt:264
-#: root/src/category-details-edit.tt:41
-#: root/src/include/annotation-editor.tt:50 root/src/include/edit_node.tt:161
-#: root/src/include/preamble.tt:175 root/src/include/preamble.tt:228
-#: root/src/settings/annotations.tt:105 root/src/settings/categories.tt:114
-#: root/src/settings/edit_format.tt:38 root/src/user/edit.tt:72
-#: root/src/user/edit_options.tt:33 root/src/user/reset_password_confirm.tt:32
 msgid "Update"
 msgstr "अद्यावधिक गर्नुहोस्"
 
-#: root/src/layout.tt:431
 msgid "Update account info"
 msgstr "खाता जानकारी अद्यावधिक गर्नुहोस्"
 
-#: root/src/aggregation/edit.tt:6
 msgid "Update aggregation"
 msgstr ""
 
-#: root/src/aggregation/edit_series.tt:101
 msgid "Update and create new aggregation"
 msgstr ""
 
-#: root/src/aggregation/edit.tt:218
 msgid "Update and create new text"
 msgstr ""
 
-#: root/src/category-details-edit.tt:7 root/src/category-details.tt:15
 msgid "Update category description"
 msgstr ""
 
-#: root/src/aggregation/edit_series.tt:6
 msgid "Update series"
 msgstr ""
 
-#: root/src/bookbuilder/index.tt:284
 msgid "Update to current settings"
 msgstr ""
 
-#: root/src/edit/edit.tt:199
 msgid "Upload"
 msgstr "अपलोड गर्नुहोस्"
 
 # .
-#: root/src/edit/edit.tt:658
 msgid "Upload the image and note its name. Files are always renamed."
 msgstr "छवि अपलोड गर्नुहोस् र यसको नाम नोट गर्नुहोस्। फाइलहरू सधैं पुनःनामकरण गरिन्छन्।"
 
 # .
-#: root/src/edit/edit.tt:659
-msgid "Uploaded and available images are shown and listed below the text preview."
-msgstr "अपलोड गरिएका र उपलब्ध छविहरू पाठ पूर्वावलोकनको तल देखाइएका र सूचीबद्ध गरिएका छन्।"
+msgid ""
+"Uploaded and available images are shown and listed below the text preview."
+msgstr ""
+"अपलोड गरिएका र उपलब्ध छविहरू पाठ पूर्वावलोकनको तल देखाइएका र सूचीबद्ध गरिएका छन्।"
 
-#: root/src/include/markitup.tt:81
 msgid "Url"
 msgstr "URL"
 
-#: root/src/admin/edit.tt:680
 msgid "Use JS syntax highlight for code blocks"
 msgstr ""
 
-#: root/src/admin/edit.tt:170
 msgid "Use LuaLaTeX instead of XeLaTeX (slower)"
 msgstr ""
 
-#: root/src/admin/edit.tt:1342
 msgid "Use SSL for authenticated users"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:668
 msgid "Use it as a teaser image adding to the header this line:"
 msgstr "यसलाई टिजर छवि को रूपमा प्रयोग गर्नुहोस् र हेडरमा यो लाइन थप्नुहोस्:"
 
-#: root/src/admin/edit.tt:591
 msgid "Use named table of contents anchors instead of numeric ones"
 msgstr "सङ्ख्यात्मक एङ्करको सट्टा नाम भएका विषयसूची एङ्कर प्रयोग गर्नुहोस्"
 
 # .
-#: root/src/bookbuilder/index.tt:78
 msgid "Use one of the site's formats"
 msgstr "साइटका ढाँचामध्ये एउटा प्रयोग गर्नुहोस्।"
 
 #. (sign)
-#: root/src/include/bbform.tt:714 root/src/include/bbform.tt:761
 msgid "Use optimized signatures with %1 pages each"
 msgstr ""
 
 # .
-#: root/src/include/bbform.tt:513
 msgid "Use sans fonts for section titles"
 msgstr "खण्ड शीर्षकहरूका लागि स्यान्स फन्ट प्रयोग गर्नुहोस्।"
 
-#: root/static/js/amw-batch-upload.js:113
 msgid "Use the image as cover"
 msgstr "छविलाई आवरणका रूपमा प्रयोग गर्नुहोस्"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:365
 msgid "Use the site locale"
 msgstr "साइटको भाषा/क्षेत्र प्रयोग गर्नुहोस्"
 
-#: root/src/admin/edit.tt:1236
 msgid "Useful HTML snippets"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:501
-msgid "Useful for footnotes or in the headers of the document, where you cannot put a blank line to mark a new paragraph."
-msgstr "यो पादटिप्पणी वा कागजातको शीर्षकमा उपयोगी हुन्छ, जहाँ तपाईं नयाँ अनुच्छेद चिन्हित गर्न खाली लाइन राख्न सक्नुहुन्न।"
+msgid ""
+"Useful for footnotes or in the headers of the document, where you cannot put "
+"a blank line to mark a new paragraph."
+msgstr ""
+"यो पादटिप्पणी वा कागजातको शीर्षकमा उपयोगी हुन्छ, जहाँ तपाईं नयाँ अनुच्छेद चिन्हित गर्न "
+"खाली लाइन राख्न सक्नुहुन्न।"
 
-#: root/src/bookcovers/listing.tt:22
 msgid "User"
 msgstr "प्रयोगकर्ता"
 
 #. ($user->username)
-#: lib/AmuseWikiFarm/Controller/User.pm:285
 msgid "User %1 created!"
 msgstr "प्रयोगकर्ता %1 सिर्जना गरियो!"
 
 #. ($user->username)
 #. ($c->stash->{user}->username)
-#: lib/AmuseWikiFarm/Controller/Admin.pm:310
-#: lib/AmuseWikiFarm/Controller/SiteAdmin.pm:85
 msgid "User %1 deleted"
 msgstr "प्रयोगकर्ता %1 हटाइयो"
 
 #. ($user->username)
-#: lib/AmuseWikiFarm/Controller/Admin.pm:294
-#: lib/AmuseWikiFarm/Controller/User.pm:384
 msgid "User %1 updated"
 msgstr "प्रयोगकर्ता %1 अद्यावधिक गरियो"
 
-#: mkits/newuser/manifest.json:8
 msgid "User created"
 msgstr "प्रयोगकर्ता सिर्जना गरियो"
 
-#: root/src/admin/show_users.tt:7 root/src/admin/show_users.tt:71
-#: root/src/siteadmin/show_users.tt:7 root/src/user/login.tt:11
-#: root/src/user/login.tt:13
 msgid "Username"
 msgstr "प्रयोगकर्ता नाम"
 
 # .
-#: root/src/user/create.tt:12
 msgid "Username, alphanumerical only, no special characters, no uppercase"
-msgstr "प्रयोगकर्ता नाममा अङ्क र अक्षर मात्र हुनुपर्छ; विशेष चिह्न वा ठूला वर्ण प्रयोग नगर्नुहोस्।"
+msgstr ""
+"प्रयोगकर्ता नाममा अङ्क र अक्षर मात्र हुनुपर्छ; विशेष चिह्न वा ठूला वर्ण प्रयोग नगर्नुहोस्।"
 
-#: lib/AmuseWikiFarm/Controller/Admin.pm:217 root/src/layout.tt:575
 msgid "Users"
 msgstr "प्रयोगकर्ताहरू"
 
 # .
-#: root/src/bookbuilder/index.tt:412
 msgid ""
 "Using this token, you can load the bookbuilder settings\n"
 "    and the text list from another computer, or share it with someone\n"
@@ -4821,36 +3762,39 @@ msgstr ""
 " गर्न सक्नुहुन्छ। यसलाई लेख्नुहोस् र त्यसपछि तलको फाराम प्रयोग गरेर अर्को कम्प्युटरबाट\n"
 " लोड गर्नुहोस्।"
 
-#: mkits/git_conflict/body.txt:5
-msgid "Usually this is due to high traffic and bad luck, and it can be fixed by pushing the changes again."
-msgstr "सामान्यतया यो उच्च ट्राफिक र दुर्भाग्यका कारण हुन्छ, र यसलाई फेरि परिवर्तनहरू दोहोर्याएर ठीक गर्न सकिन्छ।"
+msgid ""
+"Usually this is due to high traffic and bad luck, and it can be fixed by "
+"pushing the changes again."
+msgstr ""
+"सामान्यतया यो उच्च ट्राफिक र दुर्भाग्यका कारण हुन्छ, र यसलाई फेरि परिवर्तनहरू दोहोर्याएर "
+"ठीक गर्न सकिन्छ।"
 
-#: root/src/include/markitup.tt:101
 msgid "Verbatim block"
 msgstr "शाब्दिक खण्ड"
 
-#: root/src/admin/edit.tt:91 root/src/include/preamble.tt:272
-#: root/src/include/preamble.tt:273
+msgid "View all the details"
+msgstr ""
+
 msgid "View history"
 msgstr "इतिहास हेर्नुहोस्"
 
-#: root/src/admin/list.tt:21
 msgid "Virtual hosts"
 msgstr ""
 
-#: root/src/admin/edit.tt:52
 msgid "Virtual hosts, one per line"
 msgstr ""
 
-#: root/src/include/preamble.tt:345 root/src/text.tt:239
+msgid "We accept only CSV, XLS or XLSX files"
+msgstr ""
+
 msgid "What links here"
 msgstr "यहाँ लिङ्क भएका पृष्ठहरू"
 
-#: root/src/admin/edit.tt:579
-msgid "When creating a new text, do not populate the publication date if not provided by the user."
+msgid ""
+"When creating a new text, do not populate the publication date if not "
+"provided by the user."
 msgstr "नयाँ पाठ सिर्जना गर्दा, प्रयोगकर्ताले प्रदान नगरेमा प्रकाशन मिति नभर्नुहोस्।"
 
-#: root/src/bookbuilder/index.tt:419
 msgid ""
 "When you start a bookbuilder session, at the end of the\n"
 "    bookbuilder page you can see a token for sharing the session. You\n"
@@ -4863,29 +3807,24 @@ msgstr ""
 " बुकबिल्डर सत्र लोड गर्न सक्नुहुन्छ।"
 
 # .
-#: root/src/edit/edit.tt:215
 msgid "When you upload a PDF, split it into images to be inserted in the body"
-msgstr "जब तपाईं PDF अपलोड गर्नुहुन्छ, यसलाई शरीरमा थप्नका लागि छविहरूमा विभाजन गर्नुहोस्।"
+msgstr ""
+"जब तपाईं PDF अपलोड गर्नुहुन्छ, यसलाई शरीरमा थप्नका लागि छविहरूमा विभाजन गर्नुहोस्।"
 
 # .
-#: root/src/edit/edit.tt:729
 msgid "Where does this text come from?"
 msgstr "टेक्स्ट कहाँबाट लिइएको हो?"
 
-#: root/src/admin/edit.tt:849
 msgid "Whitelisted IP (for backup, one per line)"
 msgstr ""
 
-#: root/src/bookbuilder/index.tt:215
 msgid "Width of the cover image in percent of the text block width."
 msgstr "पाठ ब्लकको चौडाइको प्रतिशतमा आवरण छविको चौडाइ।"
 
 # .
-#: root/src/include/bbform.tt:189 root/src/include/bbform.tt:941
 msgid "Width:"
 msgstr "चौडाइ:"
 
-#: root/src/library/bbselect.tt:14
 msgid ""
 "With complex structures, e.g., a chapter with\n"
 "      subsections, selecting only the chapter is likely to select only\n"
@@ -4894,7 +3833,6 @@ msgid ""
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:517
 msgid ""
 "With the \"verbatim\" tag you can avoid the markup to\n"
 "          be interpreted, usually not needed"
@@ -4903,7 +3841,6 @@ msgstr ""
 " व्याख्या हुनबाट जोगाउन सक्नुहुन्छ, सामान्यतया यो आवश्यक पर्दैन।"
 
 # .
-#: root/src/bookbuilder/index.tt:364
 msgid ""
 "With the bookbuilder you can change the layout (fonts,\n"
 "    dimensions, paper, margins) of the texts on the library. You can\n"
@@ -4913,20 +3850,16 @@ msgstr ""
 " (फन्ट, आयाम, कागज, हाशिया) परिवर्तन गर्न सक्नुहुन्छ। आफ्नै\n"
 " पुस्तिका बनाउन धेरै पाठहरू जोड्न पनि सक्नुहुन्छ। प्रयोग गरेर हेर्नुहोस्!"
 
-#: root/src/console/git_display.tt:122 root/src/console/git_display.tt:164
 msgid "Workflow"
 msgstr ""
 
-#: root/src/bookbuilder/index.tt:461 root/src/settings/edit_format.tt:56
 msgid "Working locally?"
 msgstr "स्थानीय रूपमा काम गर्दै हुनुहुन्छ?"
 
-#: root/src/bookcovers/edit.tt:78
 msgid "Wrap Width (mm)"
 msgstr ""
 
 # .
-#: root/src/edit/edit.tt:444 root/src/edit/edit.tt:582
 msgid ""
 "Wrapping tags cannot be used inside environments\n"
 "          which require leading space (notably, you cannot use them in\n"
@@ -4936,30 +3869,21 @@ msgstr ""
 " प्रयोग गर्न सकिँदैन (विशेष गरी, तपाईंले\n"
 " तिनीहरूलाई सूचीहरूमा प्रयोग गर्न सक्नुहुन्न)।"
 
-#: lib/AmuseWikiFarm/Role/Controller/HumanLoginScreen.pm:260
 msgid "Wrong answer!"
 msgstr "गलत उत्तर!"
 
-#: lib/AmuseWikiFarm/Role/Controller/HumanLoginScreen.pm:182
 msgid "Wrong username or password"
 msgstr "गलत प्रयोगकर्ता नाम वा पासवर्ड"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1253
 msgid "XeLaTeX source"
 msgstr "XeLaTeX स्रोत"
 
-#: root/src/aggregation/edit.tt:95 root/src/aggregation/manage.tt:68
 msgid "Year"
 msgstr "वर्ष"
 
-#: root/src/admin/show_users.tt:40 root/src/bookbuilder/index.tt:29
-#: root/src/federation/show.tt:56 root/src/settings/categories.tt:35
-#: root/src/settings/categories.tt:41 root/src/settings/categories.tt:47
-#: root/src/settings/categories.tt:90 root/src/siteadmin/show_users.tt:39
 msgid "Yes"
 msgstr "हो"
 
-#: root/src/help/faq.tt:56
 msgid ""
 "You MUST specify a reason, otherwise the line will have no effect.\n"
 "The ordering of the header’s lines (where there is \"#title\", \"#lang\",\n"
@@ -4969,25 +3893,28 @@ msgstr ""
 "हेडरका लाइनहरूको क्रम (जहाँ \"#title\", \"#lang\",\n"
 " आदि छन्) अप्रासंगिक छ।"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:133
 msgid "You are already logged in"
 msgstr "तपाईं पहिले नै लगइन हुनुहुन्छ"
 
-#: root/src/bookbuilder/index.tt:95
-msgid "You are building a collection. Please provide a title and, optionally, any other information needed for the front cover (author, subtitle, date) and the back cover (source and notes)."
-msgstr "तपाईं सङ्ग्रह निर्माण गर्दै हुनुहुन्छ। कृपया शीर्षक प्रदान गर्नुहोस् र वैकल्पिक रूपमा अग्रमुख आवरणका लागि आवश्यक अन्य जानकारी (लेखक, उपशीर्षक, मिति) र अन्तिम आवरणका लागि स्रोत र टिप्पणीहरू पनि दिनुहोस्।"
+msgid ""
+"You are building a collection. Please provide a title and, optionally, any "
+"other information needed for the front cover (author, subtitle, date) and "
+"the back cover (source and notes)."
+msgstr ""
+"तपाईं सङ्ग्रह निर्माण गर्दै हुनुहुन्छ। कृपया शीर्षक प्रदान गर्नुहोस् र वैकल्पिक रूपमा अग्रमुख "
+"आवरणका लागि आवश्यक अन्य जानकारी (लेखक, उपशीर्षक, मिति) र अन्तिम आवरणका लागि स्रोत "
+"र टिप्पणीहरू पनि दिनुहोस्।"
 
-#: lib/AmuseWikiFarm/Role/Controller/HumanLoginScreen.pm:165
 msgid "You are logged in now!"
 msgstr "तपाईं अहिले लगइन हुनुभएको छ!"
 
 #. (backup)
-#: mkits/git_conflict/body.txt:9
-msgid "You can access the backup located at %1 or ask your host for help, forwarding this email"
+msgid ""
+"You can access the backup located at %1 or ask your host for help, "
+"forwarding this email"
 msgstr ""
 
 # .
-#: root/src/bookbuilder/index.tt:369
 msgid ""
 "You can add texts to the bookbuilder clicking on the\n"
 "    “plus” icon near the downloads of each text. You can add and\n"
@@ -4998,412 +3925,451 @@ msgstr ""
 " थप्न र हटाउन सक्नुहुन्छ।"
 
 # .
-#: root/src/edit/edit.tt:652
-msgid "You can also link to a part of the text. Please refer to the manual for this feature"
-msgstr "तपाईंले पाठको कुनै भागमा पनि लिङ्क गर्न सक्नुहुन्छ। कृपया यस सुविधाको लागि म्यानुअल हेर्नुहोस्।"
+msgid ""
+"You can also link to a part of the text. Please refer to the manual for this "
+"feature"
+msgstr ""
+"तपाईंले पाठको कुनै भागमा पनि लिङ्क गर्न सक्नुहुन्छ। कृपया यस सुविधाको लागि म्यानुअल हेर्नुहोस्।"
 
-#: root/src/console/git_display.tt:83
-msgid "You can authorize your IP for Git access and site access (for private sites) for 4 hours visiting the following link."
-msgstr "तपाईंले तलको लिङ्कमा गएर आफ्नो आईपीलाई ४ घण्टाको लागि Git पहुँच र साइट पहुँच (निजी साइटहरूको लागि) अथोराइज गर्न सक्नुहुन्छ।"
+msgid ""
+"You can authorize your IP for Git access and site access (for private sites) "
+"for 4 hours visiting the following link."
+msgstr ""
+"तपाईंले तलको लिङ्कमा गएर आफ्नो आईपीलाई ४ घण्टाको लागि Git पहुँच र साइट पहुँच (निजी "
+"साइटहरूको लागि) अथोराइज गर्न सक्नुहुन्छ।"
 
 #. (create_url)
-#: mkits/newuser/body.txt:10
 msgid "You can create a peer at %1"
 msgstr ""
 
 # .
-#: root/src/user/human.tt:7
 msgid "You can do so answering a simple question."
 msgstr "तपाईं एउटा सरल प्रश्नको उत्तर दिएर त्यसो गर्न सक्नुहुन्छ।"
 
-#: root/src/admin/edit.tt:882
+msgid ""
+"You can paste from a Word/OpenOffice/LibreOffice/HTML document and the most "
+"relevant formatting will be preserved (bold, italics, headers)"
+msgstr ""
+
 msgid "You can tune them editing them here."
 msgstr "तपाईंले यहाँ तिनीहरूलाई सम्पादन गरेर मिलाउन सक्नुहुन्छ।"
 
-#: root/src/search/index.tt:28
-msgid "You can use the following prefixes to search a word in a specific field, e.g. \"title:example\""
-msgstr "तपाईंले निम्न उपसर्गहरू प्रयोग गरेर निर्दिष्ट क्षेत्रमा शब्द खोज्न सक्नुहुन्छ, जस्तै \"title:example\""
+msgid ""
+"You can upload only an HTML file. Any other format (.doc, .odt, .docx, etc.) "
+"needs to be converted to HTML first. You can do that easily with e.g. "
+"LibreOffice and upload the resulting .html file."
+msgstr ""
 
-#: root/src/edit/revs.tt:80
-msgid "You can't create a new revision because the text has not been published yet"
+msgid ""
+"You can use the following prefixes to search a word in a specific field, "
+"e.g. \"title:example\""
+msgstr ""
+"तपाईंले निम्न उपसर्गहरू प्रयोग गरेर निर्दिष्ट क्षेत्रमा शब्द खोज्न सक्नुहुन्छ, जस्तै "
+"\"title:example\""
+
+msgid ""
+"You can't create a new revision because the text has not been published yet"
 msgstr "पाठ अझै प्रकाशित नभएकाले नयाँ संशोधन सिर्जना गर्न सक्नुहुन्न।"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:216
 msgid "You have logged out"
 msgstr "तपाईले लगआउट गर्नुभएको छ।"
 
-#: root/src/edit/revs.tt:10
 msgid "You may want to resume the editing of one of them"
 msgstr "तीमध्ये कुनै एकको सम्पादन पुनः सुरु गर्न सक्नुहुन्छ।"
 
 # .
-#: root/src/edit/newtext.tt:72
-msgid "You may want to strip the leading “A”, “An”, “The”, and so on from the title"
+msgid ""
+"You may want to strip the leading “A”, “An”, “The”, and so on from the title"
 msgstr "शीर्षकको सुरुवातमा रहेको “A”, “An”, “The” आदि हटाउन सक्नुहुन्छ।"
 
-#: root/src/bookbuilder/index.tt:190
 msgid "You may want to use one of these images"
 msgstr "यीमध्ये कुनै एउटा छवि प्रयोग गर्न सक्नुहुन्छ।"
 
-#: lib/AmuseWikiFarm/Role/Controller/HumanLoginScreen.pm:151
-msgid "You sent credentials over an unencrypted connection. Please switch to HTTPS, login, and change your password right away. This shouldn't happen."
-msgstr "तपाईंले असुरक्षित इन्टरनेट जडानमार्फत प्रमाण-पत्रहरू पठाउनुभयो। कृपया HTTPS मा स्विच गरी लगइन गर्नुहोस् र तुरुन्तै आफ्नो पासवर्ड परिवर्तन गर्नुहोस्। यस्तो हुनु हुँदैन।"
+msgid ""
+"You sent credentials over an unencrypted connection. Please switch to HTTPS, "
+"login, and change your password right away. This shouldn't happen."
+msgstr ""
+"तपाईंले असुरक्षित इन्टरनेट जडानमार्फत प्रमाण-पत्रहरू पठाउनुभयो। कृपया HTTPS मा स्विच गरी "
+"लगइन गर्नुहोस् र तुरुन्तै आफ्नो पासवर्ड परिवर्तन गर्नुहोस्। यस्तो हुनु हुँदैन।"
 
 #. (edit_url)
-#: mkits/newuser/body.txt:8
 msgid "You should change your password right away at %1"
 msgstr "कृपया %1 मा तुरुन्त आफ्नो पासवर्ड परिवर्तन गर्नुहोस्।"
 
-#: root/src/include/attachment.tt:25
 msgid "Your browser does not support the audio tag."
 msgstr "तपाईंको ब्राउजरले अडियो ट्यागलाई समर्थन गर्दैन।"
 
-#: root/src/include/attachment.tt:32
 msgid "Your browser does not support the video tag."
 msgstr "तपाईंको ब्राउजरले भिडियो ट्यागलाई समर्थन गर्दैन।"
 
 # .
-#: root/src/edit/diff.tt:23
-msgid "Your changes are saved and can be checked every time you hit Preview or Save"
-msgstr "तपाईँका परिवर्तनहरू दर्ता गरिएका छन् र तपाईँले 'प्रिभ्यू' वा 'सेभ' थिच्दा प्रत्येक पटक जाँच गर्न सकिन्छ।"
+msgid ""
+"Your changes are saved and can be checked every time you hit Preview or Save"
+msgstr ""
+"तपाईँका परिवर्तनहरू दर्ता गरिएका छन् र तपाईँले 'प्रिभ्यू' वा 'सेभ' थिच्दा प्रत्येक पटक जाँच "
+"गर्न सकिन्छ।"
 
-#: root/src/include/markitup.tt:24
 msgid "Your chapter here..."
 msgstr "तपाईंको अध्याय यहाँ..."
 
 # .
-#: root/src/bookbuilder/index.tt:406
 msgid "Your current bookbuilder token is:"
 msgstr "तपाईंको हालको बुकबिल्डर टोकन:"
 
-#: root/src/user/reset_password.tt:10
 msgid "Your email"
 msgstr "तपाईँको इमेल"
 
-#: lib/AmuseWikiFarm/Controller/Tasks.pm:85
 msgid "Your file is ready"
 msgstr "तपाईँको फाइल तयार छ"
 
-#: root/src/include/markitup.tt:19
 msgid "Your part here..."
 msgstr "तपाईंको भाग यहाँ..."
 
 #. (password)
-#: mkits/newuser/body.txt:6
 msgid "Your password is %1."
 msgstr "तपाईँको पासवर्ड %1 हो ।"
 
-#: lib/AmuseWikiFarm/Controller/User.pm:199
 msgid "Your password was reset, now you can login with it"
 msgstr "तपाईंको पासवर्ड रिसेट गरिएको छ; अब यसबाट लगइन गर्न सक्नुहुन्छ"
 
-#: root/src/include/markitup.tt:30
 msgid "Your section here..."
 msgstr "तपाईंको खण्ड यहाँ..."
 
-#: root/src/include/markitup.tt:40
 msgid "Your sub-sub-section (or description heading) here..."
 msgstr "तपाईंको उप-उप-खण्ड (वा विवरण शीर्षक) यहाँ..."
 
-#: root/src/include/markitup.tt:35
 msgid "Your subsection here..."
 msgstr "तपाईंको उपखण्ड यहाँ..."
 
 #. (home)
-#: mkits/newuser/body.txt:2
 msgid "Your user at %1 has been created."
 msgstr "तपाईँको प्रयोगकर्ता %1 मा सिर्जना गरिएको छ ।"
 
 #. (username)
-#: mkits/newuser/body.txt:4
 msgid "Your username is %1."
 msgstr "तपाईँको प्रयोगकर्ता नाम %1 हो ।"
 
-#: root/src/bookcovers/edit.tt:16 root/src/bookcovers/edit.tt:18
-#: root/src/bookcovers/listing.tt:50 root/src/bookcovers/listing.tt:52
 msgid "Zip"
 msgstr "Zip"
 
-#: root/src/include/bulk_job.tt:2
 msgid "aborted"
 msgstr "परित्याग गरियो"
 
-#: root/src/layout.tt:344
 msgid "about, links..."
 msgstr "बारेमा, लिङ्कहरू..."
 
-#: root/src/static-indexes.tt:102
 msgid "activate to sort column ascending"
 msgstr ""
 
-#: root/src/static-indexes.tt:103
 msgid "activate to sort column descending"
 msgstr ""
 
-#: root/src/include/bulk_job.tt:2
 msgid "active"
 msgstr "सक्रिय"
 
-#: root/src/admin/edit.tt:112
 msgid "affects only the frontend webserver configuration"
 msgstr ""
 
 # .
-#: root/src/admin/edit.tt:987
 msgid "any"
 msgstr "कुनै पनि"
 
-#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:147
 msgid "article"
 msgstr "लेख"
 
-#: root/src/edit/newtext.tt:284
-msgid "automatically generated if not present, using author and title"
-msgstr "लेखक र शीर्षक प्रयोग गरेर, प्रस्तुत नभएमा, स्वचालित रूपमा उत्पन्न गरिने"
-
-#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:146
 msgid "book"
 msgstr "पुस्तक"
 
+msgid "catalog_upload"
+msgstr ""
+
 # .
-#: root/src/edit/edit.tt:494 root/src/edit/edit.tt:495
-#: root/src/edit/edit.tt:497
 msgid "code and monospace"
 msgstr "कोड र मोनोस्पेस"
 
-#: root/src/admin/edit.tt:507
 msgid "comma separated list"
 msgstr "अल्पविरामले विभाजन गरेको सूची"
 
-#: root/src/admin/jobs.tt:12 root/src/include/bulk_job.tt:2
-#: root/src/tasks/display.tt:4
 msgid "completed"
 msgstr "पूरा भयो"
 
-#: root/src/publish/pending.tt:4
 msgid "conflict"
 msgstr "विरोध"
 
-#: root/src/bookcovers/listing.tt:87
 msgid "default"
 msgstr "पूर्वनिर्धारित"
 
-#: root/src/include/markitup.tt:64
 msgid "description"
 msgstr "विवरण"
 
-#: root/src/edit/edit.tt:645
 msgid "displayed text"
 msgstr "प्रदर्शन गरिएको पाठ"
 
-#: root/src/console/git_display.tt:125 root/src/console/git_display.tt:173
 msgid "edit, commit..."
 msgstr "सम्पादन गर्नुहोस्, प्रतिबद्ध गर्नुहोस्..."
 
-#: root/src/publish/pending.tt:1
 msgid "editing"
 msgstr "सम्पादन"
 
 # .
-#: root/src/edit/edit.tt:476 root/src/edit/edit.tt:478
 msgid "emphasis"
 msgstr "महत्त्वपूर्ण"
 
-#: root/src/admin/jobs.tt:13 root/src/tasks/display.tt:5
 msgid "failed"
 msgstr "असफल"
 
-#: root/src/static-indexes.tt:87
 msgid "filtered from _MAX_ total entries"
 msgstr "कुल _MAX_ प्रविष्टिमध्ये फिल्टर गरिएका"
 
-#: root/src/edit/edit.tt:569
 msgid "for code, monospaced"
 msgstr "कोडका लागि, मोनोस्पेस गरिएको"
 
-#: root/src/edit/newtext.tt:79
-msgid "for display"
-msgstr "प्रदर्शनका लागि"
-
-#: root/src/edit/edit.tt:567
 msgid "for poetry"
 msgstr "कविताका लागि"
 
-#: root/src/include/markitup.tt:27
 msgid "generic sectioning, good for articles"
 msgstr "सामान्य खण्ड विभाजन; लेखका लागि उपयुक्त"
 
 # .
-#: root/src/include/bbform.tt:171 root/src/include/bbform.tt:922
 msgid "if you want to use a custom size, you need to set both width and height"
-msgstr "यदि तपाईंले अनुकूलित साइज प्रयोग गर्न चाहनुहुन्छ भने, तपाईंले चौडाइ र उचाइ दुवै सेट गर्नुपर्छ।"
+msgstr ""
+"यदि तपाईंले अनुकूलित साइज प्रयोग गर्न चाहनुहुन्छ भने, तपाईंले चौडाइ र उचाइ दुवै सेट गर्नुपर्छ।"
 
-#: root/src/edit/edit.tt:663 root/src/edit/edit.tt:666
-#: root/src/edit/edit.tt:669
 msgid "image"
 msgstr "छवि"
 
-#: root/src/admin/edit.tt:987
 msgid "left"
 msgstr "बायाँ"
 
-#: root/src/bookbuilder/index.tt:101 root/src/edit/newtext.tt:40
 msgid "mandatory"
 msgstr "अनिवार्य"
 
 # .
-#: root/src/edit/edit.tt:511 root/src/edit/edit.tt:514
 msgid "markup *not* interpreted"
 msgstr "मार्कअप व्याख्या गर्न *सकिएन*"
 
 #. (site.binary_upload_max_size_in_mega)
-#: root/src/edit/edit.tt:186
 msgid "max %1 Mb"
 msgstr "अधिकतम %1 MB"
 
-#: root/src/admin/jobs.tt:28
+msgid "metadata_only"
+msgstr ""
+
 msgid "minutes"
 msgstr "मिनेटहरू"
 
-#: root/src/help/faq.tt:93
+msgid "mirror"
+msgstr ""
+
 msgid "new-example-uri"
 msgstr "new-example-uri"
 
-#: root/src/nodes/node_root.tt:29
 msgid "only lowercase ASCII and hyphens"
 msgstr "सानो ASCII अक्षर र हाइफनहरु मात्र"
 
 # .
-#: root/src/edit/edit.tt:451 root/src/edit/edit.tt:459
-#: root/src/edit/edit.tt:467 root/src/edit/edit.tt:476
-#: root/src/edit/edit.tt:482 root/src/edit/edit.tt:488
-#: root/src/edit/edit.tt:494 root/src/edit/edit.tt:568
-#: root/src/edit/edit.tt:569 root/src/edit/edit.tt:647
 msgid "or"
 msgstr "वा"
 
 # .
-#: root/src/edit/edit.tt:628 root/src/edit/edit.tt:629
 msgid "ordered item"
 msgstr "वर्गीकृत वस्तु"
 
 # .
-#: root/src/edit/edit.tt:505 root/src/edit/edit.tt:508
 msgid "overstriked"
 msgstr "ओभरस्ट्राइक गरिएको"
 
-#: root/src/admin/jobs.tt:11 root/src/publish/pending.tt:2
-#: root/src/tasks/display.tt:2
 msgid "pending"
 msgstr "प्रतीक्षामा"
 
 # .
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1385
 msgid "plain PDF"
 msgstr "साधारण PDF"
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1261
 msgid "plain text source"
 msgstr "साधारण पाठ स्रोत"
 
-#: root/src/publish/pending.tt:3
 msgid "processing"
 msgstr "प्रक्रियामा"
 
-#: root/src/publish/pending.tt:5
 msgid "published"
 msgstr "प्रकाशित"
 
-#: root/src/edit/diff.tt:5
+msgid "rebuild"
+msgstr ""
+
+msgid "reindex"
+msgstr ""
+
 msgid "revision"
 msgstr "संशोधन"
 
 # .
-#: root/src/admin/edit.tt:987
 msgid "right"
 msgstr "दायाँ"
 
 #. (args)
-#: lib/CatalystX/AmuseWiki/I18N.pm:49 lib/CatalystX/AmuseWiki/I18N.pm:55
 msgid "string"
 msgstr "स्ट्रिङ"
 
 # .
-#: root/src/edit/edit.tt:482 root/src/edit/edit.tt:484
 msgid "strong emphasis"
 msgstr "धेरै महत्त्वपूर्ण"
 
-#: root/src/include/markitup.tt:37
 msgid "sub-sub-section"
 msgstr "उपउपखण्ड"
 
 # .
-#: root/src/edit/edit.tt:503 root/src/edit/edit.tt:506
 msgid "subscript"
 msgstr "सबस्क्रिप्ट"
 
-#: root/src/include/markitup.tt:32
 msgid "subsection"
 msgstr "उपखण्ड"
 
 # .
-#: root/src/edit/edit.tt:504 root/src/edit/edit.tt:507
 msgid "superscript"
 msgstr "सुपरस्क्रिप्ट"
 
-#: root/src/admin/jobs.tt:14 root/src/tasks/display.tt:3
 msgid "taken"
 msgstr "पहिले नै लिइएको"
 
-#: root/src/layout.tt:239
 msgid "texts by authors, title, topic..."
 msgstr "लेखक, शीर्षक, विषयअनुसार पाठहरू..."
 
-#: lib/AmuseWikiFarm/Controller/OPDS.pm:160
 msgid "texts sorted by author"
 msgstr "लेखकअनुसार क्रमबद्ध पाठहरू"
 
-#: root/src/layout.tt:251 root/src/layout.tt:796
 msgid "texts sorted by title"
 msgstr "शीर्षकअनुसार क्रमबद्ध पाठहरू"
 
 # .
-#: root/src/edit/edit.tt:694
 msgid "the author of the text (as displayed)"
 msgstr "पाठका लेखकहरू (प्रदर्शन गरिए जस्तै)"
 
-#: root/src/publish/pending.tt:59
 msgid "this text will be unpublished"
 msgstr "यो पाठ प्रकाशनबाट हटाइनेछ"
 
-#: root/src/edit/edit.tt:715
 msgid "topic"
 msgstr "विषय"
 
 # .
-#: root/src/edit/edit.tt:625 root/src/edit/edit.tt:626
 msgid "unordered item"
 msgstr "अवर्गीकृत वस्तु"
 
 # .
-#: root/src/edit/edit.tt:488 root/src/edit/edit.tt:489
-#: root/src/edit/edit.tt:491
 msgid "very strong emphasis"
 msgstr "अत्यन्तै महत्त्वपूर्ण"
 
 # .
-#: root/src/edit/edit.tt:646
 msgid "with description"
 msgstr "विवरणसहित"
 
 # .
-#: root/src/edit/edit.tt:648
 msgid "without description"
 msgstr "विवरणबिना"
 
-#: root/src/publish/pending.tt:128
 msgid ""
 "“Stale editing” means that the revision was abandoned\n"
 "    while editing, but it's still there, in case someone wants to pick\n"
 "    it up when editing a text."
 msgstr ""
+
+#~ msgid ""
+#~ "An URI is a string which uniquely identifies the text\n"
+#~ "      in the archive. In theory, it could be anything, but if you want\n"
+#~ "      to set it yourself, please stick with the convention: author\n"
+#~ "      name, title, language, eventual number for disambiguation, e.g.\n"
+#~ "      errico-malatesta-anarchy-2. Please note that this is normally\n"
+#~ "      not needed"
+#~ msgstr ""
+#~ "URI भनेको अभिलेखमा कुनै पाठलाई\n"
+#~ " अद्वितीय रूपमा चिनाउने स्ट्रिङ हो। सैद्धान्तिक रूपमा जुनसुकै कुरा हुन सक्छ, तर आफैँ सेट "
+#~ "गर्न\n"
+#~ " चाहनुहुन्छ भने लेखकको नाम\n"
+#~ ", शीर्षक, भाषा र आवश्यक परे छुट्याउने सङ्ख्या प्रयोग गर्ने प्रचलन अपनाउनुहोस्; उदाहरण:\n"
+#~ " errico-malatesta-anarchy-2। सामान्यतया यो आफैँ सेट गर्न \n"
+#~ "आवश्यक पर्दैन।"
+
+#~ msgid "Annotations for %1"
+#~ msgstr "%1 का लागि टिप्पणीहरु"
+
+#~ msgid "Category types for %1"
+#~ msgstr "%1 का लागि श्रेणी प्रकारहरू"
+
+#~ msgid "Desired URI"
+#~ msgstr "चाहिएको URI"
+
+#~ msgid "Effect"
+#~ msgstr "प्रभाव"
+
+# .
+#~ msgid "Get generated URI"
+#~ msgstr "URI सिर्जना गर्नुहोस्।"
+
+# .
+#~ msgid ""
+#~ "If you have a file in .doc or .odt, you can easily convert it saving it "
+#~ "as HTML"
+#~ msgstr ""
+#~ " यदि तपाईंसँग .doc वा .odt फाइल छ भने, तपाईं सजिलैसँग \"Save as HTML\" सुविधा "
+#~ "प्रयोग गरेर यसलाई HTML मा रूपान्तरण गर्न सक्नुहुन्छ।"
+
+# .
+#~ msgid ""
+#~ "Image uploading may be done on the next step, when you can\n"
+#~ "        review and preview the upload."
+#~ msgstr ""
+#~ "छवि अपलोड अर्को चरणमा गर्न सकिन्छ, जहाँ तपाईंले\n"
+#~ " अपलोडको पूर्वावलोकन र समीक्षा गर्न सक्नुहुन्छ।"
+
+# .
+#~ msgid ""
+#~ "Keep in mind that I’m cleaning the text and give it\n"
+#~ "        back to you in the markup used on this site. It’s up to you to\n"
+#~ "        check it and finally upload it. Some rarely used markup will\n"
+#~ "        be lost in the process. Please check the preview on the next\n"
+#~ "        step, where you can also insert images."
+#~ msgstr ""
+#~ "टेक्स्टलाई यस साइटमा प्रयोग हुने मार्कअपमा ढाँचाबद्ध गरी\n"
+#~ " तपाईंलाई फिर्ता दिइनेछ। यसलाई जाँच गरी अन्ततः\n"
+#~ " अपलोड गर्नु तपाईंमाथि निर्भर छ। केही दुर्लभ रूपमा प्रयोग हुने मार्कअपहरू\n"
+#~ " यस प्रक्रियामा हराउन सक्छन्। कृपया अर्को चरणमा पूर्वावलोकन गरी \n"
+#~ " जाँच गर्नुहोस्, जहाँ तपाईं छविहरू पनि समावेश गर्न सक्नुहुन्छ।"
+
+# .
+#~ msgid ""
+#~ "Keep in mind that unusually\n"
+#~ "        complex formatting will be stripped. Is it possible to add\n"
+#~ "        tables and images only on the next step."
+#~ msgstr ""
+#~ " ध्यान दिनुहोस् कि जटिल\n"
+#~ " ढाँचाहरू हटाइनेछन्। अर्को चरणमा मात्र\n"
+#~ " तालिका र छविहरू थप्न सकिन्छ।"
+
+# .
+#~ msgid "Label"
+#~ msgstr "लेबल"
+
+# .
+#~ msgid "Main text"
+#~ msgstr "मुख्य पाठ"
+
+# .
+#~ msgid ""
+#~ "Please note that you may want to paste from a\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
+#~ "        from word” button. This is supposed to preserve the markup."
+#~ msgstr ""
+#~ "हामी तपाईंलाई \"पेस्ट फ्रम वर्ड\" बटन प्रयोग गरेर\n"
+#~ " Word/OpenOffice/LibreOffice/HTML कागजातबाट पेस्ट गर्न सिफारिस गर्छौं। यसले "
+#~ "मार्कअप सुरक्षित राख्छ।"
+
+# .
+#~ msgid "Retrieved on DATE from URL"
+#~ msgstr "URL बाट <मिति> मा प्राप्त गरिएको"
+
+#~ msgid "automatically generated if not present, using author and title"
+#~ msgstr "लेखक र शीर्षक प्रयोग गरेर, प्रस्तुत नभएमा, स्वचालित रूपमा उत्पन्न गरिने"
+
+#~ msgid "for display"
+#~ msgstr "प्रदर्शनका लागि"

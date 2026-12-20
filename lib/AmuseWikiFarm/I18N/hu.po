@@ -90,6 +90,10 @@ msgstr ""
 "            szóközzel elválasztva pl. http://example.com Példa oldal"
 
 #. (location)
+msgid "A new bibliographical entry has been created at %1"
+msgstr ""
+
+#. (location)
 msgid "A new text has been created at %1"
 msgstr "Új szöveg létrejött itt: %1"
 
@@ -186,6 +190,9 @@ msgstr ""
 msgid "Added %1 sources."
 msgstr "%1 forrás hozzáadva"
 
+msgid "Additional Notes"
+msgstr ""
+
 msgid ""
 "Additional information (full date, original title, translators, credits, "
 "etc)."
@@ -196,8 +203,8 @@ msgstr ""
 msgid "Additional nginx configuration"
 msgstr "További nginx beállítások"
 
-#. (c.uri_for_action('/console/unpublished')
 #. (c.uri_for_action("/console/unpublished").path)
+#. (c.uri_for_action('/console/unpublished')
 msgid ""
 "After the approval of the\n"
 "  change, it will appear under %1. There is a big red\n"
@@ -276,19 +283,8 @@ msgstr ""
 msgid "Alternate Text"
 msgstr "Alternatív szöveg"
 
-msgid ""
-"An URI is a string which uniquely identifies the text\n"
-"      in the archive. In theory, it could be anything, but if you want\n"
-"      to set it yourself, please stick with the convention: author\n"
-"      name, title, language, eventual number for disambiguation, e.g.\n"
-"      errico-malatesta-anarchy-2. Please note that this is normally\n"
-"      not needed"
+msgid "Annotation"
 msgstr ""
-"Egy URI az egy karakterfüzér ami egyértelműen azonosít egy szöveget\n"
-" az archívumban. Elméletileg bármi lehet, de ha te szeretnéd beállítani\n"
-" akkor a szerző, név, cím, nyelv, szám a kiadás megkülönböztetéshez\n"
-" pl: errico-malatesta-anarchia-2. Az egyedileg megadás általában nem "
-"szükséges\n"
 
 msgid "Annotations"
 msgstr "Annotációk"
@@ -302,10 +298,6 @@ msgstr ""
 "fájlba. Példák lehetnek: árak, katalógus azonosítók, polcon elfoglalt "
 "fizikai hely, mjunkapéldányok  nagy bináris állományok (pl. ISO-k), belső "
 "csoportmunka-megjegyzések"
-
-#. ($site->canonical)
-msgid "Annotations for %1"
-msgstr "Annotációk – %1"
 
 msgid "Annotations, collections, aggregations"
 msgstr ""
@@ -352,11 +344,17 @@ msgstr "Csatol"
 msgid "Attached images"
 msgstr "Csatolt képek"
 
+msgid "Attachment"
+msgstr ""
+
 msgid "Attachments"
 msgstr "Csatolmányok"
 
 msgid "Author"
 msgstr "Szerző"
+
+msgid "Author (as displayed)"
+msgstr ""
 
 msgid "Author and title. If one side document: title."
 msgstr "Szerző és cím. Egy oldalas dokumentumnál: cím."
@@ -415,6 +413,9 @@ msgstr "Beamer téma"
 
 msgid "Beside topics and authors you can add more categories here"
 msgstr "Témákon és szerzőkön kívül kategóriákat is itt adhatod meg"
+
+msgid "Bibliographical entry only, no text"
+msgstr ""
 
 msgid "Binding correction in millimeters (additional inner margin)"
 msgstr "Kötési korrekió miliméterben (hozzáadódik a belső margóhoz)"
@@ -501,16 +502,20 @@ msgstr "Mégse"
 msgid "Canonical name"
 msgstr "Kanonikus név"
 
+msgid "Catalog Spreadsheets"
+msgstr ""
+
 msgid "Categories"
 msgstr "Kategóriák"
 
-msgid "Category editing is disabled (autoimport file present)"
+msgid "Categories compose the headers of the muse file."
 msgstr ""
 
-#. ($site->canonical)
-#. (site.canonical)
-msgid "Category types for %1"
-msgstr "Kategóriák a következő típushoz: %1"
+msgid "Category"
+msgstr ""
+
+msgid "Category editing is disabled (autoimport file present)"
+msgstr ""
 
 msgid "Center all the sectioning titles."
 msgstr "Center all section titles."
@@ -651,6 +656,9 @@ msgstr "Nem sikerült automatikusan generálni az URI-t!"
 msgid "Couldn't build that"
 msgstr "Nem sikerült legenerálni ezt"
 
+msgid "Cover"
+msgstr ""
+
 msgid "Cover Height (mm)"
 msgstr ""
 
@@ -675,9 +683,8 @@ msgstr ""
 msgid "Create a new annotation."
 msgstr "Annotáció létrehozása."
 
-msgid "Create a new category type. Please use only lowercase ASCII letters"
+msgid "Create a new category"
 msgstr ""
-"Új kategória típus létrehozása. Csak kis betűs ASCII karaktereket használj"
 
 msgid "Create a new child collection"
 msgstr ""
@@ -734,10 +741,8 @@ msgstr "Új szöveg létrehozva"
 msgid "Current time"
 msgstr "Jelenlegi idő"
 
-#. ($c->stash->{site}->canonical)
-#. (site.canonical)
-msgid "Custom formats for %1"
-msgstr "Egyedi formátumok ehhez – %1"
+msgid "Custom formats"
+msgstr ""
 
 msgid "Custom home page"
 msgstr "Egyedi kezdő oldal"
@@ -797,9 +802,6 @@ msgstr ""
 "Leírás listák dupla vesszőt használnak az kifejezések\n"
 " és a leírások elválasztásához."
 
-msgid "Desired URI"
-msgstr "Kívánt URI"
-
 msgid "Destination"
 msgstr "Cél"
 
@@ -825,6 +827,9 @@ msgstr ""
 
 msgid "Disable /mirror/ URL for anonymous users"
 msgstr "Tiltsd a /mirror/ URLt nem bejelentkezett felhasználóknak"
+
+msgid "Display only, this goes into the title page"
+msgstr ""
 
 msgid "Display the latest entries on special pages"
 msgstr "Tiltsd a legutóbbi módosítások speciális oldalt"
@@ -864,6 +869,12 @@ msgstr "Dupla vonal"
 
 msgid "Download"
 msgstr "Letöltések"
+
+msgid "Download Backup"
+msgstr ""
+
+msgid "Download Current Catalog CSV"
+msgstr ""
 
 msgid "Downloads"
 msgstr "Letöltések"
@@ -929,9 +940,6 @@ msgstr "Szerkeszd ezt a felhasználót %1"
 
 msgid "Editing"
 msgstr "Szerkesztés"
-
-msgid "Effect"
-msgstr ""
 
 msgid "Email"
 msgstr "E-mail"
@@ -1022,12 +1030,6 @@ msgstr "Mglévő átirányítások"
 msgid "Expected pages"
 msgstr "Elvárt oldalak"
 
-msgid "Exposed to OAI-PMH as shelf location code"
-msgstr ""
-
-msgid "Exposed to OAI-PMH as trade price"
-msgstr ""
-
 msgid "Failed"
 msgstr "Nem sikerült"
 
@@ -1039,6 +1041,9 @@ msgstr "Nem sikerült hozzáadni a távoli repót: %1"
 msgid "Failed to remove Remote repository %1"
 msgstr "Nem sikerült eltávolítani a távoli repót: %1"
 
+msgid "Failure parsing your file"
+msgstr ""
+
 msgid "Federation"
 msgstr "Federáció"
 
@@ -1047,6 +1052,9 @@ msgstr "Feed formátum (OPDS vagy RSS)"
 
 msgid "Fetch"
 msgstr "Letölt"
+
+msgid "Field separator for multiple values"
+msgstr ""
 
 msgid "File"
 msgstr "Állomány"
@@ -1098,6 +1106,9 @@ msgstr "Elsődleges és másodlagos szerző"
 
 msgid "First Author, Second Author"
 msgstr "Elsődleges szerő, másodlagos szerző"
+
+msgid "First Edition Date"
+msgstr ""
 
 msgid "First slide"
 msgstr "Első dia"
@@ -1166,8 +1177,8 @@ msgstr ""
 "Lábjegyzet egyezési hiba: %1 lábjegyetet találtam (%2) és %3 lábjegyzet "
 "hivatkozás van a szövegtörzsben (%4), változtatások figyelmen kívül hagyva."
 
-msgid "For texts from the internet use"
-msgstr "Internetes szövegekhez használd"
+msgid "For texts from the internet use: Retrieved on DATE from URL"
+msgstr ""
 
 msgid "For texts without a table of content, start text on the very first page"
 msgstr "Tartalomjegyzék nélküli szöveghez ami az első oldalon kezdődik"
@@ -1210,14 +1221,11 @@ msgstr "Teljes szélesség, változó elrendezés"
 msgid "General configuration"
 msgstr "Általános beállítások"
 
-msgid "Generate Index"
-msgstr "Index generálása"
+msgid "Generate Index Page"
+msgstr ""
 
 msgid "Generic (fits in A4 and Letter)"
 msgstr "Általános (levél és A4 papírra is nyomtatható)"
-
-msgid "Get generated URI"
-msgstr "Használd a generált URI-t"
 
 msgid ""
 "Get the repository HTTPS URL, e.g. https://example.com/git/test and add it "
@@ -1294,6 +1302,12 @@ msgstr "Súgó szöveg"
 
 msgid "Here you can find a preview of the Beamer themes and color themes"
 msgstr "Itt találod az előnézetekeet a Beamer témákhoz és szín témákhoz"
+
+msgid ""
+"Here you can provide a spreadsheet with your bibliographical entries. We are "
+"going to create an entry for each record. First you need to set the field "
+"names. Empty fields will be ignored."
+msgstr ""
 
 msgid ""
 "Here you can save or load your templates. The text list\n"
@@ -1392,16 +1406,19 @@ msgstr ""
 "Ha nem ez az eset áll fenn, akkor nyiss egy hibajegyet itt: https://"
 "github.com/melmothx/amusewiki/issues"
 
-#. ('ssl/' _ esite.canonical _ '/key.pem')
-#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
-#. ('ssl/' _ esite.canonical _ '/cert.pem')
-#. ('ssl/' _ esite.canonical _ '/chain.pem')
 #. ("ssl/' _ esite.canonical _ '/key.pem")
 #. ("ssl/' _ esite.canonical _ '/fullchain.pem")
 #. ("ssl/' _ esite.canonical _ '/cert.pem")
 #. ("ssl/' _ esite.canonical _ '/chain.pem")
+#. ('ssl/' _ esite.canonical _ '/key.pem')
+#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
+#. ('ssl/' _ esite.canonical _ '/cert.pem')
+#. ('ssl/' _ esite.canonical _ '/chain.pem')
 msgid "If not set %1 will be looked up from the application directory."
 msgstr "Ha a(z) %1 nincs beállítva akkor az alkalmazás-könyvtárból keresi."
+
+msgid "If not set, the author display is used instead."
+msgstr ""
 
 msgid ""
 "If present, hide the\n"
@@ -1485,10 +1502,11 @@ msgstr ""
 "Ha elfelejtetted a jelszót, akkor hozz létre egy újat a linkre kattintva\n"
 "(vagy beillesztve a böngésződbe):"
 
-msgid ""
-"If you have a file in .doc or .odt, you can easily convert it saving it as "
-"HTML"
-msgstr "Ha egy .doc vagy .odt fájlod van akkor könnyen konvertálhatod HTML-é"
+msgid "If you leave it blank, it will be automatically populated"
+msgstr ""
+
+msgid "If you need more fields, please see this page."
+msgstr ""
 
 msgid ""
 "If you request a rebuild when one is ongoing, you will\n"
@@ -1534,11 +1552,9 @@ msgid "Image dimensions %1 x %2 exceed limit of %3 x %4 pixels"
 msgstr "Kép felbontása %1 x %2 meghaladja a %3 x %4 picel felbontást"
 
 msgid ""
-"Image uploading may be done on the next step, when you can\n"
-"        review and preview the upload."
+"Image uploading and table formatting may be done on the next step, when you "
+"can review and preview the upload."
 msgstr ""
-"A képfeltöltés befejezéséhez a következő lépés\n"
-" ahol átnézheted az előnézetét a feltöltésednek."
 
 msgid "Image url"
 msgstr "Kép url"
@@ -1549,8 +1565,14 @@ msgstr "Képek"
 msgid "Import session"
 msgstr ""
 
+msgid "Import this sheet"
+msgstr ""
+
 msgid "Imposition schemas"
 msgstr "Impozíciós sémák"
+
+msgid "In Creation Form"
+msgstr ""
 
 msgid "In both case you will get a reverse indentation."
 msgstr "Mindkét esetben fordított indentálást kapsz"
@@ -1562,8 +1584,8 @@ msgstr ""
 "A szövegben a számok kapcsos zárójelben úgy vannak értelmezve mint\n"
 "          lábjegyzetek ha létezik ilyen slábjegyzetek."
 
-#. (c.uri_for_action('/opds/start')
 #. (c.uri_for_action("/opds/start"))
+#. (c.uri_for_action('/opds/start')
 msgid ""
 "In this example, we use FBreader, but the procedure is\n"
 "  pretty much the same for all applications. All you have to do is to\n"
@@ -1581,6 +1603,9 @@ msgstr "Inline elemek"
 
 msgid "Insert the file into the body at the cursor position"
 msgstr "Szúrd be a fájlt a szövegtörzsbe a kurzor pozíciónál"
+
+msgid "Internal"
+msgstr ""
 
 msgid "Internal list of translations"
 msgstr "Belső lista a fordításokról"
@@ -1675,38 +1700,15 @@ msgid "Just packs 2 consecutives logical pages on a physical one."
 msgstr ""
 "Csak összecsomagol 2 egymást követő logikai oldalt egy fizikai oldalba."
 
-msgid ""
-"Keep in mind that I’m cleaning the text and give it\n"
-"        back to you in the markup used on this site. It’s up to you to\n"
-"        check it and finally upload it. Some rarely used markup will\n"
-"        be lost in the process. Please check the preview on the next\n"
-"        step, where you can also insert images."
-msgstr ""
-"Vedd figyelembe hogy az Átnézem a szöveget és \n"
-"        markupban töltöm fel újra az oldalra. Rajtad múlik hogy\n"
-"        a formázást megcsináld feltöltés előtt. Néhány ritkán hasnzált\n"
-"        markup elveszhet a feldolgozás során. Használd az előnézetet a "
-"következő\n"
-"        lépésben ahol a képbeillesztést is megcsinálhatod."
-
 msgid "Keep in mind that some character may be missing in the required font."
 msgstr ""
 "Vedd figyelembe hogy néhány karakter hiányozhat a kiválasztott fontban."
 
-msgid ""
-"Keep in mind that unusually\n"
-"        complex formatting will be stripped. Is it possible to add\n"
-"        tables and images only on the next step."
-msgstr ""
-"Vedd figyelembe hogy általában \n"
-"        komplex formázás csonkítva lesz. Lehetőség van táblázatok\n"
-"        és képek hozzáadására a következő lépésben."
-
-msgid "Label"
-msgstr "Címke"
-
 msgid "Language"
 msgstr "Nyelv"
+
+msgid "Language ISO code (two letters)"
+msgstr ""
 
 msgid "Language code of the document (2 or 3 letters). "
 msgstr "Nyelvi kód a dokumentumhoz (2 vagy 3 karakter)"
@@ -1817,9 +1819,6 @@ msgstr "Az elsődleges kanonikus hosztnév, protokoll nélkül"
 msgid "Main font"
 msgstr "Fő font"
 
-msgid "Main text"
-msgstr "Fő szöveg"
-
 msgid "Maintainer's FAQ"
 msgstr "Karbantartó GYIK"
 
@@ -1838,9 +1837,6 @@ msgstr ""
 msgid "Manage categories"
 msgstr "Kategóriák módosítása"
 
-msgid "Manage category types"
-msgstr "Kategória típusok módosítása"
-
 msgid "Margins: please choose a division factor or set width and height"
 msgstr ""
 "Margók: válassz egy arányszámot vagy add meg a cél-szélességet vagy cél-"
@@ -1858,6 +1854,12 @@ msgstr "Maximum méret a feltöltésnek (Mb)"
 
 msgid "Message"
 msgstr "Üzenet"
+
+msgid "Metadata definitions"
+msgstr ""
+
+msgid "Metadata only"
+msgstr ""
 
 #. (8)
 msgid "Minimum %1 characters"
@@ -2007,6 +2009,9 @@ msgstr "Semmi"
 msgid "Not a periodical"
 msgstr ""
 
+msgid "Not exposed"
+msgstr ""
+
 #. ($c->loc('Save')
 msgid ""
 "Not finished yet! Please have a look at the text and then click on \"%1\" to "
@@ -2054,6 +2059,9 @@ msgstr ""
 
 msgid "Number of results to show on paginated pages (an integer)"
 msgstr "Az oldalon mutatott eredmények száma (természetes szám)"
+
+msgid "OAI-PMH Field"
+msgstr ""
 
 msgid "OPDS"
 msgstr "GPDS"
@@ -2121,8 +2129,8 @@ msgstr "PDF logo"
 msgid "PDFs cannot be used in the body."
 msgstr "PDFek nem használhatók a törzsben"
 
-#. ('#ATTACH')
 #. ("#ATTACH")
+#. ('#ATTACH')
 msgid "PDFs not listed in the %1 directive will be stored but ignored."
 msgstr ""
 "PDFek amik nincsenek listázva a %1 direktívában figyelmen kívül lesznek "
@@ -2232,6 +2240,10 @@ msgstr "Helyezd a jegyzeteket az első oldal hátoldalára, nyomdai stílusban"
 msgid "Plain PDF"
 msgstr "Sima PDF"
 
+#. (pending_url)
+msgid "Please approve, discard or edit it at %1"
+msgstr ""
+
 msgid ""
 "Please check your inbox, we tried to deliver a mail to the address you "
 "specified with a password reset link"
@@ -2312,15 +2324,6 @@ msgstr ""
 msgid "Please note that wrapping tags must be placed on a line by themselves."
 msgstr ""
 "Vedd figyelembe hogy a túlcsorduló címkék önmagukban jelennek meg a sorban."
-
-msgid ""
-"Please note that you may want to paste from a\n"
-"        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
-"        from word” button. This is supposed to preserve the markup."
-msgstr ""
-"Ha szövegszerkesztőből illesztenél be egy\n"
-"        Word/OpenOffice/LibreOffice/HTML dokumentumot akkor a “beillesztés\n"
-"        wordből“ gombot használd. Így megőrzödik a formázás."
 
 msgid ""
 "Please note: without any prefix, protocol or hostname, just\n"
@@ -2547,6 +2550,9 @@ msgstr "Újraellenőriz"
 msgid "Record deleted!"
 msgstr ""
 
+msgid "Records trying to overwrite entries with a text body will be ignored."
+msgstr ""
+
 msgid "Redirections"
 msgstr "Átirányítások"
 
@@ -2633,9 +2639,6 @@ msgstr "Eredmények oldalanként"
 
 msgid "Resume session"
 msgstr ""
-
-msgid "Retrieved on DATE from URL"
-msgstr "Letöltve ezen dátumon az URLről"
 
 msgid "Retrieved on March 8, 2012 from"
 msgstr "Letöltve 2012 március 8.-án innen:"
@@ -2874,11 +2877,6 @@ msgstr ""
 "Így tehát meggyőződhetünk hogy nem véletlenszerű embereknek küldjük ki az "
 "jelszavakat"
 
-msgid ""
-"Some annotation codes are special and have side effects if you create them "
-"with these codes."
-msgstr ""
-
 msgid "Some fields are missing, all are required"
 msgstr "Néhány mező hiányzik, mindegyik kötelező"
 
@@ -2926,6 +2924,15 @@ msgstr ""
 "Adj meg egy szóközzel elválasztott listátt nyelv listát hogy bekapcsold."
 
 msgid "Spine Width (mm)"
+msgstr ""
+
+msgid "Spreadsheet"
+msgstr ""
+
+msgid "Spreadsheet Import"
+msgstr ""
+
+msgid "Spreadsheet field"
 msgstr ""
 
 msgid "Stale editing"
@@ -3031,6 +3038,9 @@ msgstr "Tesztelt appok preferencia-sorrendben"
 msgid "Text"
 msgstr "Szöveg"
 
+msgid "Text body"
+msgstr ""
+
 msgid "Text body only (no title, no final pages)"
 msgstr "Szöveg törzs (cím és végszó nélkül)"
 
@@ -3078,6 +3088,12 @@ msgstr ""
 msgid "The changes will propagate automatically once you push."
 msgstr "A változások átkerülnek automatikusan push esetén."
 
+msgid ""
+"The default settings reflect the CSV we provide above, so you can do local "
+"changes on the CSV leaving the headers intact and upload it again to have "
+"the changes applied."
+msgstr ""
+
 #. ($uri)
 msgid "The description for %1 has been updated"
 msgstr "A %1 leírása frissítésre került"
@@ -3086,6 +3102,10 @@ msgid ""
 "The differences between the list of footnotes and references is shown below."
 msgstr ""
 "A különbségek a lábjegyzetek listái és a hivatkozások között alább látható."
+
+msgid ""
+"The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX"
+msgstr ""
 
 msgid "The file uploaded is not an HTML file!"
 msgstr "A feltöltött fájl nem HTML!"
@@ -3258,8 +3278,12 @@ msgstr "Ez a verzió más által is szerkesztés alatt van!"
 msgid "This section will not produce a slide"
 msgstr "Ez a szekció nem jelenik meg diaként"
 
-msgid "This setting affects only the text creation form."
-msgstr "Ez a beállítás csak a szöveg létrehozó formot érinti."
+#. (                            active_default => $self->multilanguage ? 1 : 0,                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string)
+msgid ""
+"This should be set if you want to generate translation relationships between "
+"texts. If you set the same ID (an arbitrary string) on two different texts, "
+"they will appear as the same text in different languages."
+msgstr ""
 
 msgid ""
 "This site is a pure mirror and untracked pages will be removed automatically"
@@ -3345,8 +3369,8 @@ msgstr "Színdarabok gyors formázásához használd"
 msgid "To resume the editing you can visit the following URL"
 msgstr "Ha folytatni akarod a szerkesztést akkor használd ez az URL-t"
 
-#. (loc('Update')
 #. (loc("Update"))
+#. (loc('Update')
 msgid ""
 "To save or update the templates, you need first to save\n"
 "    the options with the \"%1\" button"
@@ -3462,11 +3486,11 @@ msgid ""
 "Unfortunately, the shared repository located at %1 appeared out of sync."
 msgstr "Úgy tűnik az osztott repó %1 helyen nincs szinkronizálva."
 
-msgid "Unique ID for the text"
-msgstr "Egyedi ID a szöveghez"
+msgid "Unique ID"
+msgstr ""
 
-#. ('my-uri-1')
 #. ("my-uri-1")
+#. ('my-uri-1')
 msgid ""
 "Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase "
 "characters and digits, optionally separated by a hyphen, e.g. %1"
@@ -3621,6 +3645,9 @@ msgstr ""
 msgid "Verbatim block"
 msgstr "Karakterhű blokk"
 
+msgid "View all the details"
+msgstr ""
+
 msgid "View history"
 msgstr "Történet megnézése"
 
@@ -3629,6 +3656,9 @@ msgstr "Vitual hostok"
 
 msgid "Virtual hosts, one per line"
 msgstr "Virtual hostok, soronként egy"
+
+msgid "We accept only CSV, XLS or XLSX files"
+msgstr ""
 
 msgid "What links here"
 msgstr "Mi hivatkozik ide"
@@ -3786,8 +3816,19 @@ msgstr "Létrehozhatod itt %1"
 msgid "You can do so answering a simple question."
 msgstr "Egy egyszerű kérdés, amivel kezdheted."
 
+msgid ""
+"You can paste from a Word/OpenOffice/LibreOffice/HTML document and the most "
+"relevant formatting will be preserved (bold, italics, headers)"
+msgstr ""
+
 msgid "You can tune them editing them here."
 msgstr "Itt tudod finomhangolni ezeket."
+
+msgid ""
+"You can upload only an HTML file. Any other format (.doc, .odt, .docx, etc.) "
+"needs to be converted to HTML first. You can do that easily with e.g. "
+"LibreOffice and upload the resulting .html file."
+msgstr ""
 
 msgid ""
 "You can use the following prefixes to search a word in a specific field, "
@@ -3903,10 +3944,10 @@ msgstr "bármely"
 msgid "article"
 msgstr ""
 
-msgid "automatically generated if not present, using author and title"
-msgstr "automatikusan generálva ha nincs kitöltve, szerző és cím használata"
-
 msgid "book"
+msgstr ""
+
+msgid "catalog_upload"
 msgstr ""
 
 msgid "code and monospace"
@@ -3948,9 +3989,6 @@ msgstr "_MAX_ összes bejegyzésből szűrve"
 msgid "for code, monospaced"
 msgstr "programkódhoz, fix szélességű"
 
-msgid "for display"
-msgstr "kijelzőhöz"
-
 msgid "for poetry"
 msgstr "versnek"
 
@@ -3978,8 +4016,14 @@ msgstr "markup *nincs* értelmezve"
 msgid "max %1 Mb"
 msgstr "max %1 Mb"
 
+msgid "metadata_only"
+msgstr ""
+
 msgid "minutes"
 msgstr "perc"
+
+msgid "mirror"
+msgstr ""
 
 msgid "new-example-uri"
 msgstr "uj-pelda-uri"
@@ -4010,6 +4054,12 @@ msgstr "feldolgozás alatt"
 
 msgid "published"
 msgstr "közzétéve"
+
+msgid "rebuild"
+msgstr ""
+
+msgid "reindex"
+msgstr ""
 
 msgid "revision"
 msgstr "állapot"
@@ -4076,6 +4126,115 @@ msgid ""
 msgstr ""
 "„Elakadt szerkesztés” azt jelenti hogy a verzió el lett hagyva\n"
 " szerkesztés közben. Az adatbázisban benne van, folytatni bármikor lehet."
+
+#~ msgid ""
+#~ "An URI is a string which uniquely identifies the text\n"
+#~ "      in the archive. In theory, it could be anything, but if you want\n"
+#~ "      to set it yourself, please stick with the convention: author\n"
+#~ "      name, title, language, eventual number for disambiguation, e.g.\n"
+#~ "      errico-malatesta-anarchy-2. Please note that this is normally\n"
+#~ "      not needed"
+#~ msgstr ""
+#~ "Egy URI az egy karakterfüzér ami egyértelműen azonosít egy szöveget\n"
+#~ " az archívumban. Elméletileg bármi lehet, de ha te szeretnéd beállítani\n"
+#~ " akkor a szerző, név, cím, nyelv, szám a kiadás megkülönböztetéshez\n"
+#~ " pl: errico-malatesta-anarchia-2. Az egyedileg megadás általában nem "
+#~ "szükséges\n"
+
+#~ msgid "Annotations for %1"
+#~ msgstr "Annotációk – %1"
+
+#~ msgid "Category types for %1"
+#~ msgstr "Kategóriák a következő típushoz: %1"
+
+#~ msgid "Create a new category type. Please use only lowercase ASCII letters"
+#~ msgstr ""
+#~ "Új kategória típus létrehozása. Csak kis betűs ASCII karaktereket használj"
+
+#~ msgid "Custom formats for %1"
+#~ msgstr "Egyedi formátumok ehhez – %1"
+
+#~ msgid "Desired URI"
+#~ msgstr "Kívánt URI"
+
+#~ msgid "For texts from the internet use"
+#~ msgstr "Internetes szövegekhez használd"
+
+#~ msgid "Generate Index"
+#~ msgstr "Index generálása"
+
+#~ msgid "Get generated URI"
+#~ msgstr "Használd a generált URI-t"
+
+#~ msgid ""
+#~ "If you have a file in .doc or .odt, you can easily convert it saving it "
+#~ "as HTML"
+#~ msgstr ""
+#~ "Ha egy .doc vagy .odt fájlod van akkor könnyen konvertálhatod HTML-é"
+
+#~ msgid ""
+#~ "Image uploading may be done on the next step, when you can\n"
+#~ "        review and preview the upload."
+#~ msgstr ""
+#~ "A képfeltöltés befejezéséhez a következő lépés\n"
+#~ " ahol átnézheted az előnézetét a feltöltésednek."
+
+#~ msgid ""
+#~ "Keep in mind that I’m cleaning the text and give it\n"
+#~ "        back to you in the markup used on this site. It’s up to you to\n"
+#~ "        check it and finally upload it. Some rarely used markup will\n"
+#~ "        be lost in the process. Please check the preview on the next\n"
+#~ "        step, where you can also insert images."
+#~ msgstr ""
+#~ "Vedd figyelembe hogy az Átnézem a szöveget és \n"
+#~ "        markupban töltöm fel újra az oldalra. Rajtad múlik hogy\n"
+#~ "        a formázást megcsináld feltöltés előtt. Néhány ritkán hasnzált\n"
+#~ "        markup elveszhet a feldolgozás során. Használd az előnézetet a "
+#~ "következő\n"
+#~ "        lépésben ahol a képbeillesztést is megcsinálhatod."
+
+#~ msgid ""
+#~ "Keep in mind that unusually\n"
+#~ "        complex formatting will be stripped. Is it possible to add\n"
+#~ "        tables and images only on the next step."
+#~ msgstr ""
+#~ "Vedd figyelembe hogy általában \n"
+#~ "        komplex formázás csonkítva lesz. Lehetőség van táblázatok\n"
+#~ "        és képek hozzáadására a következő lépésben."
+
+#~ msgid "Label"
+#~ msgstr "Címke"
+
+#~ msgid "Main text"
+#~ msgstr "Fő szöveg"
+
+#~ msgid "Manage category types"
+#~ msgstr "Kategória típusok módosítása"
+
+#~ msgid ""
+#~ "Please note that you may want to paste from a\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
+#~ "        from word” button. This is supposed to preserve the markup."
+#~ msgstr ""
+#~ "Ha szövegszerkesztőből illesztenél be egy\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML dokumentumot akkor a "
+#~ "“beillesztés\n"
+#~ "        wordből“ gombot használd. Így megőrzödik a formázás."
+
+#~ msgid "Retrieved on DATE from URL"
+#~ msgstr "Letöltve ezen dátumon az URLről"
+
+#~ msgid "This setting affects only the text creation form."
+#~ msgstr "Ez a beállítás csak a szöveg létrehozó formot érinti."
+
+#~ msgid "Unique ID for the text"
+#~ msgstr "Egyedi ID a szöveghez"
+
+#~ msgid "automatically generated if not present, using author and title"
+#~ msgstr "automatikusan generálva ha nincs kitöltve, szerző és cím használata"
+
+#~ msgid "for display"
+#~ msgstr "kijelzőhöz"
 
 #~ msgid "Sources"
 #~ msgstr "Források"

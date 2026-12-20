@@ -92,6 +92,10 @@ msgstr ""
 "            отделени с интервал, например \"http://test.me Test site\""
 
 #. (location)
+msgid "A new bibliographical entry has been created at %1"
+msgstr ""
+
+#. (location)
 msgid "A new text has been created at %1"
 msgstr "Нов текст: %1"
 
@@ -188,6 +192,9 @@ msgstr ""
 msgid "Added %1 sources."
 msgstr ""
 
+msgid "Additional Notes"
+msgstr ""
+
 msgid ""
 "Additional information (full date, original title, translators, credits, "
 "etc)."
@@ -198,8 +205,8 @@ msgstr ""
 msgid "Additional nginx configuration"
 msgstr ""
 
-#. (c.uri_for_action('/console/unpublished')
 #. (c.uri_for_action("/console/unpublished").path)
+#. (c.uri_for_action('/console/unpublished')
 msgid ""
 "After the approval of the\n"
 "  change, it will appear under %1. There is a big red\n"
@@ -276,21 +283,8 @@ msgstr ""
 msgid "Alternate Text"
 msgstr ""
 
-msgid ""
-"An URI is a string which uniquely identifies the text\n"
-"      in the archive. In theory, it could be anything, but if you want\n"
-"      to set it yourself, please stick with the convention: author\n"
-"      name, title, language, eventual number for disambiguation, e.g.\n"
-"      errico-malatesta-anarchy-2. Please note that this is normally\n"
-"      not needed"
+msgid "Annotation"
 msgstr ""
-"URI е низ, който е уникален идентификатор за текста\n"
-"      в архива. Теоретически, низът може да бъде съставен от каквито и да е "
-"символи, но\n"
-"      ако искаш да го зададеш сам, моля придържай се към установеното: "
-"автор\n"
-"      име, заглавие, език, евентуален номер за различаване, напр.\n"
-"      errico-malatesta-anarchy-2. По принцип това не е задължително"
 
 msgid "Annotations"
 msgstr ""
@@ -299,10 +293,6 @@ msgid ""
 "Annotations are text metadata which are not included in the muse file. "
 "Examples could be: prices, catalog numbers, shelf location, working copies "
 "of large binary files, internal comments."
-msgstr ""
-
-#. ($site->canonical)
-msgid "Annotations for %1"
 msgstr ""
 
 msgid "Annotations, collections, aggregations"
@@ -350,11 +340,17 @@ msgstr "Прикачи"
 msgid "Attached images"
 msgstr "Прикачени изображения"
 
+msgid "Attachment"
+msgstr ""
+
 msgid "Attachments"
 msgstr "Прикачени файлове"
 
 msgid "Author"
 msgstr "Автор"
+
+msgid "Author (as displayed)"
+msgstr ""
 
 msgid "Author and title. If one side document: title."
 msgstr "Автор и заглавие. Ако документът е едностранен: заглавие."
@@ -414,6 +410,9 @@ msgstr "Beamer тема"
 
 msgid "Beside topics and authors you can add more categories here"
 msgstr "Освен теми и автори можеш да добавиш и нови категории тук"
+
+msgid "Bibliographical entry only, no text"
+msgstr ""
 
 msgid "Binding correction in millimeters (additional inner margin)"
 msgstr "Корекция на границите в милиметри (допълнително вътрешно поле)"
@@ -505,16 +504,20 @@ msgstr "Отмени"
 msgid "Canonical name"
 msgstr "Основно име"
 
+msgid "Catalog Spreadsheets"
+msgstr ""
+
 msgid "Categories"
 msgstr "Категории"
 
-msgid "Category editing is disabled (autoimport file present)"
+msgid "Categories compose the headers of the muse file."
 msgstr ""
 
-#. ($site->canonical)
-#. (site.canonical)
-msgid "Category types for %1"
-msgstr "Видове категории за %1"
+msgid "Category"
+msgstr ""
+
+msgid "Category editing is disabled (autoimport file present)"
+msgstr ""
 
 msgid "Center all the sectioning titles."
 msgstr "Центрирай всички заглавия на разделите."
@@ -656,6 +659,9 @@ msgstr "Не беше възможно да се произведе автома
 msgid "Couldn't build that"
 msgstr "Не беше възможно да се построи това"
 
+msgid "Cover"
+msgstr ""
+
 msgid "Cover Height (mm)"
 msgstr ""
 
@@ -680,9 +686,8 @@ msgstr ""
 msgid "Create a new annotation."
 msgstr ""
 
-msgid "Create a new category type. Please use only lowercase ASCII letters"
+msgid "Create a new category"
 msgstr ""
-"Създай нова категория. Моля използвай само малки букви по ASCII стандарта"
 
 msgid "Create a new child collection"
 msgstr ""
@@ -739,10 +744,8 @@ msgstr "Създаден е нов текст"
 msgid "Current time"
 msgstr "Текущо време"
 
-#. ($c->stash->{site}->canonical)
-#. (site.canonical)
-msgid "Custom formats for %1"
-msgstr "Персонализиран формат за %1"
+msgid "Custom formats"
+msgstr ""
 
 msgid "Custom home page"
 msgstr "Използвайте тази страница като начална"
@@ -802,9 +805,6 @@ msgstr ""
 "Списъци с описания използват двойно двоеточие, за да отделят\n"
 "        термина от описанието."
 
-msgid "Desired URI"
-msgstr "Желан URI"
-
 msgid "Destination"
 msgstr "Дестинация"
 
@@ -831,6 +831,9 @@ msgstr ""
 
 msgid "Disable /mirror/ URL for anonymous users"
 msgstr "Деактивирай URL /mirror/ за анонимни потребители"
+
+msgid "Display only, this goes into the title page"
+msgstr ""
 
 msgid "Display the latest entries on special pages"
 msgstr ""
@@ -869,6 +872,12 @@ msgid "Double bars"
 msgstr "Двойна лента"
 
 msgid "Download"
+msgstr ""
+
+msgid "Download Backup"
+msgstr ""
+
+msgid "Download Current Catalog CSV"
 msgstr ""
 
 msgid "Downloads"
@@ -937,9 +946,6 @@ msgstr "Редактирай потребител %1"
 
 msgid "Editing"
 msgstr "Редактиране"
-
-msgid "Effect"
-msgstr ""
 
 msgid "Email"
 msgstr "Имейл"
@@ -1030,12 +1036,6 @@ msgstr "Вече съществуващи пренасочвания"
 msgid "Expected pages"
 msgstr "Очаквани страници"
 
-msgid "Exposed to OAI-PMH as shelf location code"
-msgstr ""
-
-msgid "Exposed to OAI-PMH as trade price"
-msgstr ""
-
 msgid "Failed"
 msgstr "Неуспешно"
 
@@ -1047,6 +1047,9 @@ msgstr "Грешка при добавянето на дистанционнот
 msgid "Failed to remove Remote repository %1"
 msgstr "Грешка при премахването на дистанционното хранилище %1"
 
+msgid "Failure parsing your file"
+msgstr ""
+
 msgid "Federation"
 msgstr ""
 
@@ -1054,6 +1057,9 @@ msgid "Feed enclosure method (OPDS and RSS)"
 msgstr ""
 
 msgid "Fetch"
+msgstr ""
+
+msgid "Field separator for multiple values"
 msgstr ""
 
 msgid "File"
@@ -1106,6 +1112,9 @@ msgstr "Първи автор и втори автор"
 
 msgid "First Author, Second Author"
 msgstr "Първи автор, втори автор"
+
+msgid "First Edition Date"
+msgstr ""
 
 msgid "First slide"
 msgstr "Първи слайд"
@@ -1175,8 +1184,8 @@ msgstr ""
 "Несъотвествие при бележките под линиите: намерени %1 бележки (%2) и намерени "
 "%3 референции за бележки под линиита в тялото (%4), игорирайки промените."
 
-msgid "For texts from the internet use"
-msgstr "За текстове от интернет употреба"
+msgid "For texts from the internet use: Retrieved on DATE from URL"
+msgstr ""
 
 msgid "For texts without a table of content, start text on the very first page"
 msgstr "При текстове без съдържание, започни текста от първата страница"
@@ -1219,14 +1228,11 @@ msgstr ""
 msgid "General configuration"
 msgstr "Обща конфигурация"
 
-msgid "Generate Index"
+msgid "Generate Index Page"
 msgstr ""
 
 msgid "Generic (fits in A4 and Letter)"
 msgstr "Неспецифично (събира и А4, и писмо(Letter))"
-
-msgid "Get generated URI"
-msgstr ""
 
 msgid ""
 "Get the repository HTTPS URL, e.g. https://example.com/git/test and add it "
@@ -1305,6 +1311,12 @@ msgstr ""
 
 msgid "Here you can find a preview of the Beamer themes and color themes"
 msgstr "Тук може да прегледаш Beamer и цветовите теми"
+
+msgid ""
+"Here you can provide a spreadsheet with your bibliographical entries. We are "
+"going to create an entry for each record. First you need to set the field "
+"names. Empty fields will be ignored."
+msgstr ""
 
 msgid ""
 "Here you can save or load your templates. The text list\n"
@@ -1404,18 +1416,21 @@ msgstr ""
 "Ако не е така, моля отворете доклад за грешка в https://github.com/melmothx/"
 "amusewiki/issues"
 
-#. ('ssl/' _ esite.canonical _ '/key.pem')
-#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
-#. ('ssl/' _ esite.canonical _ '/cert.pem')
-#. ('ssl/' _ esite.canonical _ '/chain.pem')
 #. ("ssl/' _ esite.canonical _ '/key.pem")
 #. ("ssl/' _ esite.canonical _ '/fullchain.pem")
 #. ("ssl/' _ esite.canonical _ '/cert.pem")
 #. ("ssl/' _ esite.canonical _ '/chain.pem")
+#. ('ssl/' _ esite.canonical _ '/key.pem')
+#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
+#. ('ssl/' _ esite.canonical _ '/cert.pem')
+#. ('ssl/' _ esite.canonical _ '/chain.pem')
 msgid "If not set %1 will be looked up from the application directory."
 msgstr ""
 "Ако %1 не е зададено, то ще бъде опитано да се попълни от директорията на "
 "приложението."
+
+msgid "If not set, the author display is used instead."
+msgstr ""
 
 msgid ""
 "If present, hide the\n"
@@ -1516,12 +1531,11 @@ msgstr ""
 "посетиш този линк(цъкни върху него или го копирай и го постави в браузъра "
 "си):"
 
-msgid ""
-"If you have a file in .doc or .odt, you can easily convert it saving it as "
-"HTML"
+msgid "If you leave it blank, it will be automatically populated"
 msgstr ""
-"Ако имаш .doc или .odt файл, можеш лесно да го конвертираш, запазвайки го "
-"като HTML файл"
+
+msgid "If you need more fields, please see this page."
+msgstr ""
 
 msgid ""
 "If you request a rebuild when one is ongoing, you will\n"
@@ -1571,11 +1585,9 @@ msgstr ""
 "Размерите на изображението %1 х %2 надвишават лимита от %3 х %4 пиксела"
 
 msgid ""
-"Image uploading may be done on the next step, when you can\n"
-"        review and preview the upload."
+"Image uploading and table formatting may be done on the next step, when you "
+"can review and preview the upload."
 msgstr ""
-"В следващата стъпка ще можеш да качиш снимки, където\n"
-"        ще можеш и да прегледаш промените."
 
 msgid "Image url"
 msgstr "URL на изображението"
@@ -1586,8 +1598,14 @@ msgstr "Изображения"
 msgid "Import session"
 msgstr ""
 
+msgid "Import this sheet"
+msgstr ""
+
 msgid "Imposition schemas"
 msgstr "Модели за прекъсване на текст"
+
+msgid "In Creation Form"
+msgstr ""
 
 msgid "In both case you will get a reverse indentation."
 msgstr "И в двата случая текстът ще бъде форматиран с обратен отстъп."
@@ -1599,8 +1617,8 @@ msgstr ""
 "Число между квадратни скоби в текста бива интерпретатирано\n"
 "          като бележка под линията, ако такава бележка съществува."
 
-#. (c.uri_for_action('/opds/start')
 #. (c.uri_for_action("/opds/start"))
+#. (c.uri_for_action('/opds/start')
 msgid ""
 "In this example, we use FBreader, but the procedure is\n"
 "  pretty much the same for all applications. All you have to do is to\n"
@@ -1618,6 +1636,9 @@ msgstr "Вградени елементи"
 
 msgid "Insert the file into the body at the cursor position"
 msgstr "Постави файла в текста, където се намира курсорът"
+
+msgid "Internal"
+msgstr ""
 
 msgid "Internal list of translations"
 msgstr "Вътрешен списък с преводи"
@@ -1711,38 +1732,15 @@ msgstr "Задачи, чакащи преди твоите:"
 msgid "Just packs 2 consecutives logical pages on a physical one."
 msgstr "Вмъкват се две последователни логически страници на една физическа."
 
-msgid ""
-"Keep in mind that I’m cleaning the text and give it\n"
-"        back to you in the markup used on this site. It’s up to you to\n"
-"        check it and finally upload it. Some rarely used markup will\n"
-"        be lost in the process. Please check the preview on the next\n"
-"        step, where you can also insert images."
-msgstr ""
-"Не забравяй, че ще почистя текста и ще ти го върна в markup-а,\n"
-"        използван от сайта. От теб зависи да го провериш отново и да го "
-"качиш\n"
-"        запоследно. Някои рядко използвани функции на markup-а ще бъдат\n"
-"        изгубени в процеса. Моля провери прегледа на следващата страница,\n"
-"        където можеш и да вмъкваш изображения."
-
 msgid "Keep in mind that some character may be missing in the required font."
 msgstr ""
 "Не забравяй, че някои символи може да не присъстват в използвания шрифт."
 
-msgid ""
-"Keep in mind that unusually\n"
-"        complex formatting will be stripped. Is it possible to add\n"
-"        tables and images only on the next step."
-msgstr ""
-"Не забравяй, че по принцип\n"
-"        сложно оформление ще бъде премахнато. Възможно е\n"
-"        да добавиш таблици и изображения само на следващата страница."
-
-msgid "Label"
-msgstr ""
-
 msgid "Language"
 msgstr "Език"
+
+msgid "Language ISO code (two letters)"
+msgstr ""
 
 msgid "Language code of the document (2 or 3 letters). "
 msgstr "Код за езика на документа (два или три символа). "
@@ -1853,9 +1851,6 @@ msgstr "Главно основно име на сайта без протоко
 msgid "Main font"
 msgstr "Главен шрифт"
 
-msgid "Main text"
-msgstr "Главен текст"
-
 msgid "Maintainer's FAQ"
 msgstr "Често задавани въпроси за поддръжниците"
 
@@ -1874,9 +1869,6 @@ msgstr ""
 msgid "Manage categories"
 msgstr "Управление на категории"
 
-msgid "Manage category types"
-msgstr ""
-
 msgid "Margins: please choose a division factor or set width and height"
 msgstr ""
 
@@ -1893,6 +1885,12 @@ msgstr "Максимална големина на файлове в Mb"
 
 msgid "Message"
 msgstr "Съобщение"
+
+msgid "Metadata definitions"
+msgstr ""
+
+msgid "Metadata only"
+msgstr ""
 
 #. (8)
 msgid "Minimum %1 characters"
@@ -2046,6 +2044,9 @@ msgstr "Нито едно"
 msgid "Not a periodical"
 msgstr ""
 
+msgid "Not exposed"
+msgstr ""
+
 #. ($c->loc('Save')
 msgid ""
 "Not finished yet! Please have a look at the text and then click on \"%1\" to "
@@ -2093,6 +2094,9 @@ msgstr ""
 
 msgid "Number of results to show on paginated pages (an integer)"
 msgstr "Брой резултати за показване на страници с пагинация (цяло число)"
+
+msgid "OAI-PMH Field"
+msgstr ""
 
 msgid "OPDS"
 msgstr "OPDS"
@@ -2163,8 +2167,8 @@ msgstr "Лого на PDF"
 msgid "PDFs cannot be used in the body."
 msgstr "Не може да се добавят PDF файлове в самия текст."
 
-#. ('#ATTACH')
 #. ("#ATTACH")
+#. ('#ATTACH')
 msgid "PDFs not listed in the %1 directive will be stored but ignored."
 msgstr ""
 "PDF-ове, които не са налични в директивата %1, ще бъдат съхранени, но "
@@ -2277,6 +2281,10 @@ msgstr "Постави бележките на гърба на страница�
 msgid "Plain PDF"
 msgstr "Обикновен PDF"
 
+#. (pending_url)
+msgid "Please approve, discard or edit it at %1"
+msgstr ""
+
 msgid ""
 "Please check your inbox, we tried to deliver a mail to the address you "
 "specified with a password reset link"
@@ -2369,16 +2377,6 @@ msgid "Please note that wrapping tags must be placed on a line by themselves."
 msgstr ""
 "Моля, отбележи, че обвиващи тагове трябва да бъдат поставени на отделни "
 "редове."
-
-msgid ""
-"Please note that you may want to paste from a\n"
-"        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
-"        from word” button. This is supposed to preserve the markup."
-msgstr ""
-"Моля, отблежи, че ако ще поставяш нещо, копирано от\n"
-"        Word/OpenOffice/LibreOffice/HTML документ, препоръчително\n"
-"        е да използваш \"paste from word\" бутона. Така би трябвало да се\n"
-"        запази markup-a."
 
 msgid ""
 "Please note: without any prefix, protocol or hostname, just\n"
@@ -2607,6 +2605,9 @@ msgstr "Провери отново"
 msgid "Record deleted!"
 msgstr ""
 
+msgid "Records trying to overwrite entries with a text body will be ignored."
+msgstr ""
+
 msgid "Redirections"
 msgstr "Пренасочвания"
 
@@ -2693,9 +2694,6 @@ msgstr "Резултати на страница:"
 
 msgid "Resume session"
 msgstr ""
-
-msgid "Retrieved on DATE from URL"
-msgstr "Извлечено на ДАТА от URL-а"
 
 msgid "Retrieved on March 8, 2012 from"
 msgstr "Извлечено на 8 март 2012 от"
@@ -2932,11 +2930,6 @@ msgstr ""
 msgid "So we can be sure we are not mailing passwords to random people"
 msgstr "За да сме сигурни, че не изпращаме пароли на случайни хора"
 
-msgid ""
-"Some annotation codes are special and have side effects if you create them "
-"with these codes."
-msgstr ""
-
 msgid "Some fields are missing, all are required"
 msgstr "Някои от полетата са празни, а всички са задължителни"
 
@@ -2985,6 +2978,15 @@ msgid "Specify a whitespace-separated list of languages to activate it."
 msgstr "Посочи списък с езици, разделени с интервали, за да го активираш."
 
 msgid "Spine Width (mm)"
+msgstr ""
+
+msgid "Spreadsheet"
+msgstr ""
+
+msgid "Spreadsheet Import"
+msgstr ""
+
+msgid "Spreadsheet field"
 msgstr ""
 
 msgid "Stale editing"
@@ -3090,6 +3092,9 @@ msgstr "Тествани приложения в тази последовате
 msgid "Text"
 msgstr ""
 
+msgid "Text body"
+msgstr ""
+
 msgid "Text body only (no title, no final pages)"
 msgstr ""
 
@@ -3140,6 +3145,12 @@ msgstr ""
 msgid "The changes will propagate automatically once you push."
 msgstr "Промените ще се разпространят веднага, щом ги пуснеш."
 
+msgid ""
+"The default settings reflect the CSV we provide above, so you can do local "
+"changes on the CSV leaving the headers intact and upload it again to have "
+"the changes applied."
+msgstr ""
+
 #. ($uri)
 msgid "The description for %1 has been updated"
 msgstr "Описанието за %1 е било обновено"
@@ -3149,6 +3160,10 @@ msgid ""
 msgstr ""
 "Разликата между списъка с бележките под линиите и референциите към тях е "
 "показана отдолу."
+
+msgid ""
+"The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX"
+msgstr ""
 
 msgid "The file uploaded is not an HTML file!"
 msgstr "Каченият файл не е HTML!"
@@ -3321,7 +3336,11 @@ msgstr "Тази ревизия бива редактирана от няког�
 msgid "This section will not produce a slide"
 msgstr "Този раздел няма да създаде слайд"
 
-msgid "This setting affects only the text creation form."
+#. (                            active_default => $self->multilanguage ? 1 : 0,                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string)
+msgid ""
+"This should be set if you want to generate translation relationships between "
+"texts. If you set the same ID (an arbitrary string) on two different texts, "
+"they will appear as the same text in different languages."
 msgstr ""
 
 msgid ""
@@ -3411,8 +3430,8 @@ msgstr ""
 "За да продължиш последната си сесия на редакция, трябва да посетиш следния "
 "URL"
 
-#. (loc('Update')
 #. (loc("Update"))
+#. (loc('Update')
 msgid ""
 "To save or update the templates, you need first to save\n"
 "    the options with the \"%1\" button"
@@ -3524,11 +3543,11 @@ msgid ""
 "Unfortunately, the shared repository located at %1 appeared out of sync."
 msgstr "За съжаление споделеното хранилище %1 е несинхронизирано."
 
-msgid "Unique ID for the text"
-msgstr "Уникално ID за текста"
+msgid "Unique ID"
+msgstr ""
 
-#. ('my-uri-1')
 #. ("my-uri-1")
+#. ('my-uri-1')
 msgid ""
 "Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase "
 "characters and digits, optionally separated by a hyphen, e.g. %1"
@@ -3684,6 +3703,9 @@ msgstr ""
 msgid "Verbatim block"
 msgstr "Предварително форматирана част"
 
+msgid "View all the details"
+msgstr ""
+
 msgid "View history"
 msgstr "История"
 
@@ -3692,6 +3714,9 @@ msgstr "Виртуални хостове"
 
 msgid "Virtual hosts, one per line"
 msgstr "Виртуално хостове; на ред по един"
+
+msgid "We accept only CSV, XLS or XLSX files"
+msgstr ""
 
 msgid "What links here"
 msgstr "Какво пренасочва към тук"
@@ -3854,8 +3879,19 @@ msgstr "Можеш да създадеш нови библиотекари в %1
 msgid "You can do so answering a simple question."
 msgstr "Отговаряйки на лесен въпрос."
 
+msgid ""
+"You can paste from a Word/OpenOffice/LibreOffice/HTML document and the most "
+"relevant formatting will be preserved (bold, italics, headers)"
+msgstr ""
+
 msgid "You can tune them editing them here."
 msgstr "Можеш да ги настроиш тук."
+
+msgid ""
+"You can upload only an HTML file. Any other format (.doc, .odt, .docx, etc.) "
+"needs to be converted to HTML first. You can do that easily with e.g. "
+"LibreOffice and upload the resulting .html file."
+msgstr ""
 
 msgid ""
 "You can use the following prefixes to search a word in a specific field, "
@@ -3974,10 +4010,10 @@ msgstr "всякакви"
 msgid "article"
 msgstr ""
 
-msgid "automatically generated if not present, using author and title"
-msgstr "автоматично се произвежда, ако не присъстват автор и заглавие"
-
 msgid "book"
+msgstr ""
+
+msgid "catalog_upload"
 msgstr ""
 
 msgid "code and monospace"
@@ -4019,9 +4055,6 @@ msgstr "филтрирани от _MAX_ общи записи"
 msgid "for code, monospaced"
 msgstr "за код, monospace шрифт"
 
-msgid "for display"
-msgstr "за показване"
-
 msgid "for poetry"
 msgstr "за поезия"
 
@@ -4049,8 +4082,14 @@ msgstr "markup-ът *не* може да бъде интерпретиран"
 msgid "max %1 Mb"
 msgstr "максимално %1 Mb"
 
+msgid "metadata_only"
+msgstr ""
+
 msgid "minutes"
 msgstr "минути"
+
+msgid "mirror"
+msgstr ""
 
 msgid "new-example-uri"
 msgstr "new-example-uri"
@@ -4081,6 +4120,12 @@ msgstr "обработва се"
 
 msgid "published"
 msgstr "публикувано"
+
+msgid "rebuild"
+msgstr ""
+
+msgid "reindex"
+msgstr ""
 
 msgid "revision"
 msgstr "ревизия"
@@ -4149,6 +4194,102 @@ msgstr ""
 "    докато текстът е бил редактиран, но тя все още присъства в случай, че "
 "някой\n"
 "    иска да започне от там нататък."
+
+#~ msgid ""
+#~ "An URI is a string which uniquely identifies the text\n"
+#~ "      in the archive. In theory, it could be anything, but if you want\n"
+#~ "      to set it yourself, please stick with the convention: author\n"
+#~ "      name, title, language, eventual number for disambiguation, e.g.\n"
+#~ "      errico-malatesta-anarchy-2. Please note that this is normally\n"
+#~ "      not needed"
+#~ msgstr ""
+#~ "URI е низ, който е уникален идентификатор за текста\n"
+#~ "      в архива. Теоретически, низът може да бъде съставен от каквито и да "
+#~ "е символи, но\n"
+#~ "      ако искаш да го зададеш сам, моля придържай се към установеното: "
+#~ "автор\n"
+#~ "      име, заглавие, език, евентуален номер за различаване, напр.\n"
+#~ "      errico-malatesta-anarchy-2. По принцип това не е задължително"
+
+#~ msgid "Category types for %1"
+#~ msgstr "Видове категории за %1"
+
+#~ msgid "Create a new category type. Please use only lowercase ASCII letters"
+#~ msgstr ""
+#~ "Създай нова категория. Моля използвай само малки букви по ASCII стандарта"
+
+#~ msgid "Custom formats for %1"
+#~ msgstr "Персонализиран формат за %1"
+
+#~ msgid "Desired URI"
+#~ msgstr "Желан URI"
+
+#~ msgid "For texts from the internet use"
+#~ msgstr "За текстове от интернет употреба"
+
+#~ msgid ""
+#~ "If you have a file in .doc or .odt, you can easily convert it saving it "
+#~ "as HTML"
+#~ msgstr ""
+#~ "Ако имаш .doc или .odt файл, можеш лесно да го конвертираш, запазвайки го "
+#~ "като HTML файл"
+
+#~ msgid ""
+#~ "Image uploading may be done on the next step, when you can\n"
+#~ "        review and preview the upload."
+#~ msgstr ""
+#~ "В следващата стъпка ще можеш да качиш снимки, където\n"
+#~ "        ще можеш и да прегледаш промените."
+
+#~ msgid ""
+#~ "Keep in mind that I’m cleaning the text and give it\n"
+#~ "        back to you in the markup used on this site. It’s up to you to\n"
+#~ "        check it and finally upload it. Some rarely used markup will\n"
+#~ "        be lost in the process. Please check the preview on the next\n"
+#~ "        step, where you can also insert images."
+#~ msgstr ""
+#~ "Не забравяй, че ще почистя текста и ще ти го върна в markup-а,\n"
+#~ "        използван от сайта. От теб зависи да го провериш отново и да го "
+#~ "качиш\n"
+#~ "        запоследно. Някои рядко използвани функции на markup-а ще бъдат\n"
+#~ "        изгубени в процеса. Моля провери прегледа на следващата "
+#~ "страница,\n"
+#~ "        където можеш и да вмъкваш изображения."
+
+#~ msgid ""
+#~ "Keep in mind that unusually\n"
+#~ "        complex formatting will be stripped. Is it possible to add\n"
+#~ "        tables and images only on the next step."
+#~ msgstr ""
+#~ "Не забравяй, че по принцип\n"
+#~ "        сложно оформление ще бъде премахнато. Възможно е\n"
+#~ "        да добавиш таблици и изображения само на следващата страница."
+
+#~ msgid "Main text"
+#~ msgstr "Главен текст"
+
+#~ msgid ""
+#~ "Please note that you may want to paste from a\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
+#~ "        from word” button. This is supposed to preserve the markup."
+#~ msgstr ""
+#~ "Моля, отблежи, че ако ще поставяш нещо, копирано от\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML документ, препоръчително\n"
+#~ "        е да използваш \"paste from word\" бутона. Така би трябвало да "
+#~ "се\n"
+#~ "        запази markup-a."
+
+#~ msgid "Retrieved on DATE from URL"
+#~ msgstr "Извлечено на ДАТА от URL-а"
+
+#~ msgid "Unique ID for the text"
+#~ msgstr "Уникално ID за текста"
+
+#~ msgid "automatically generated if not present, using author and title"
+#~ msgstr "автоматично се произвежда, ако не присъстват автор и заглавие"
+
+#~ msgid "for display"
+#~ msgstr "за показване"
 
 #~ msgid "Sources"
 #~ msgstr "Източници"

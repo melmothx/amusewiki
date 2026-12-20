@@ -95,6 +95,10 @@ msgstr ""
 "site\""
 
 #. (location)
+msgid "A new bibliographical entry has been created at %1"
+msgstr ""
+
+#. (location)
 msgid "A new text has been created at %1"
 msgstr "A fost creat un text nou la %1"
 
@@ -191,6 +195,9 @@ msgstr ""
 msgid "Added %1 sources."
 msgstr ""
 
+msgid "Additional Notes"
+msgstr ""
+
 msgid ""
 "Additional information (full date, original title, translators, credits, "
 "etc)."
@@ -201,8 +208,8 @@ msgstr ""
 msgid "Additional nginx configuration"
 msgstr "Configurație suplimentară nginx"
 
-#. (c.uri_for_action('/console/unpublished')
 #. (c.uri_for_action("/console/unpublished").path)
+#. (c.uri_for_action('/console/unpublished')
 msgid ""
 "After the approval of the\n"
 "  change, it will appear under %1. There is a big red\n"
@@ -282,21 +289,8 @@ msgstr ""
 msgid "Alternate Text"
 msgstr ""
 
-msgid ""
-"An URI is a string which uniquely identifies the text\n"
-"      in the archive. In theory, it could be anything, but if you want\n"
-"      to set it yourself, please stick with the convention: author\n"
-"      name, title, language, eventual number for disambiguation, e.g.\n"
-"      errico-malatesta-anarchy-2. Please note that this is normally\n"
-"      not needed"
+msgid "Annotation"
 msgstr ""
-"Un URI este un șir de caractere care identifică în mod unic textul\n"
-"      în arhivă. Teoretic, ar putea fi orice, dar dacă doriți ca\n"
-"      să îl stabiliți singur, vă rugăm să respectați convenția: autor\n"
-"      nume, titlu, limbă, eventual număr pentru dezambiguizare, de exemplu\n"
-"      errico-malatesta-anarhie-2. Vă rugăm să rețineți că, în mod normal, "
-"acest lucru este\n"
-"      nu este necesar"
 
 msgid "Annotations"
 msgstr ""
@@ -305,10 +299,6 @@ msgid ""
 "Annotations are text metadata which are not included in the muse file. "
 "Examples could be: prices, catalog numbers, shelf location, working copies "
 "of large binary files, internal comments."
-msgstr ""
-
-#. ($site->canonical)
-msgid "Annotations for %1"
 msgstr ""
 
 msgid "Annotations, collections, aggregations"
@@ -356,11 +346,17 @@ msgstr "Atașează"
 msgid "Attached images"
 msgstr "Imagini atașate"
 
+msgid "Attachment"
+msgstr ""
+
 msgid "Attachments"
 msgstr "Atașamente"
 
 msgid "Author"
 msgstr "Autor"
+
+msgid "Author (as displayed)"
+msgstr ""
 
 msgid "Author and title. If one side document: title."
 msgstr "Autor și titlu. Dacă este un document cu o singură parte: titlu."
@@ -419,6 +415,9 @@ msgstr "Tema Beamer"
 
 msgid "Beside topics and authors you can add more categories here"
 msgstr "Pe lângă subiecte și autori, puteți adăuga mai multe categorii aici"
+
+msgid "Bibliographical entry only, no text"
+msgstr ""
 
 msgid "Binding correction in millimeters (additional inner margin)"
 msgstr "Corecția legăturii în milimetri (marja interioară suplimentară)"
@@ -506,16 +505,20 @@ msgstr "Anulează"
 msgid "Canonical name"
 msgstr "Nume canonic"
 
+msgid "Catalog Spreadsheets"
+msgstr ""
+
 msgid "Categories"
 msgstr "Categorii"
 
-msgid "Category editing is disabled (autoimport file present)"
+msgid "Categories compose the headers of the muse file."
 msgstr ""
 
-#. ($site->canonical)
-#. (site.canonical)
-msgid "Category types for %1"
-msgstr "Tipuri de categorii pentru %1"
+msgid "Category"
+msgstr ""
+
+msgid "Category editing is disabled (autoimport file present)"
+msgstr ""
 
 msgid "Center all the sectioning titles."
 msgstr "Centrați toate titlurile de secționare."
@@ -659,6 +662,9 @@ msgstr "Nu s-a putut genera automat URI-ul!"
 msgid "Couldn't build that"
 msgstr "Nu s-a putut construi asta"
 
+msgid "Cover"
+msgstr ""
+
 msgid "Cover Height (mm)"
 msgstr ""
 
@@ -683,9 +689,8 @@ msgstr ""
 msgid "Create a new annotation."
 msgstr ""
 
-msgid "Create a new category type. Please use only lowercase ASCII letters"
+msgid "Create a new category"
 msgstr ""
-"Creați un nou tip de categorie. Vă rugăm să folosiți numai litere ASCII mici"
 
 msgid "Create a new child collection"
 msgstr ""
@@ -742,10 +747,8 @@ msgstr "Creat un text nou"
 msgid "Current time"
 msgstr "Timpul actual"
 
-#. ($c->stash->{site}->canonical)
-#. (site.canonical)
-msgid "Custom formats for %1"
-msgstr "Formate personalizate pentru %1"
+msgid "Custom formats"
+msgstr ""
 
 msgid "Custom home page"
 msgstr "Pagina principală personalizată"
@@ -805,9 +808,6 @@ msgstr ""
 "Listele de descriere utilizează două puncte pentru a separa\n"
 "        termenul și descrierea."
 
-msgid "Desired URI"
-msgstr "URI-ul dorit"
-
 msgid "Destination"
 msgstr "Destinație"
 
@@ -835,6 +835,9 @@ msgstr ""
 
 msgid "Disable /mirror/ URL for anonymous users"
 msgstr "Dezactivați URL-ul /mirror/ pentru utilizatorii anonimi"
+
+msgid "Display only, this goes into the title page"
+msgstr ""
 
 msgid "Display the latest entries on special pages"
 msgstr "Afișați cele mai recente proiecte pe pagini speciale"
@@ -873,6 +876,12 @@ msgid "Double bars"
 msgstr "Double bars"
 
 msgid "Download"
+msgstr ""
+
+msgid "Download Backup"
+msgstr ""
+
+msgid "Download Current Catalog CSV"
 msgstr ""
 
 msgid "Downloads"
@@ -939,9 +948,6 @@ msgstr "Editează utilizatorul %1"
 
 msgid "Editing"
 msgstr "Editare"
-
-msgid "Effect"
-msgstr ""
 
 msgid "Email"
 msgstr "Email"
@@ -1033,12 +1039,6 @@ msgstr "Redirecții existente"
 msgid "Expected pages"
 msgstr "Pagini așteptate"
 
-msgid "Exposed to OAI-PMH as shelf location code"
-msgstr ""
-
-msgid "Exposed to OAI-PMH as trade price"
-msgstr ""
-
 msgid "Failed"
 msgstr "Eșuat"
 
@@ -1050,6 +1050,9 @@ msgstr "Nu s-a reușit adăugarea depozitului la distanță %1"
 msgid "Failed to remove Remote repository %1"
 msgstr "Nu s-a reușit eliminarea depozitului de la distanță %1"
 
+msgid "Failure parsing your file"
+msgstr ""
+
 msgid "Federation"
 msgstr "Federație"
 
@@ -1058,6 +1061,9 @@ msgstr "Metoda de închidere a fluxurilor (OPDS și RSS)"
 
 msgid "Fetch"
 msgstr "Obține"
+
+msgid "Field separator for multiple values"
+msgstr ""
 
 msgid "File"
 msgstr ""
@@ -1109,6 +1115,9 @@ msgstr "Prima autoare și a doua autoare"
 
 msgid "First Author, Second Author"
 msgstr "Prima autoare, A doua autoare"
+
+msgid "First Edition Date"
+msgstr ""
 
 msgid "First slide"
 msgstr "Primul diapozitiv"
@@ -1177,8 +1186,8 @@ msgstr ""
 "Neconcordanță între notele de subsol: a găsit %1 note de subsol (%2) și a "
 "găsit %3 referințe de note de subsol în corp (%4), ignorând modificările."
 
-msgid "For texts from the internet use"
-msgstr "Pentru texte de pe internet, utilizați"
+msgid "For texts from the internet use: Retrieved on DATE from URL"
+msgstr ""
 
 msgid "For texts without a table of content, start text on the very first page"
 msgstr "În cazul textelor fără cuprins, începeți textul pe prima pagină"
@@ -1223,14 +1232,11 @@ msgstr "Lățime completă, aspect fluid"
 msgid "General configuration"
 msgstr "Configurare generală"
 
-msgid "Generate Index"
-msgstr "Generază index"
+msgid "Generate Index Page"
+msgstr ""
 
 msgid "Generic (fits in A4 and Letter)"
 msgstr "Generic (se potrivește în format A4 și Letter)"
-
-msgid "Get generated URI"
-msgstr "Obține URI generat"
 
 msgid ""
 "Get the repository HTTPS URL, e.g. https://example.com/git/test and add it "
@@ -1312,6 +1318,12 @@ msgstr "Text de ajutor"
 
 msgid "Here you can find a preview of the Beamer themes and color themes"
 msgstr "Aici poți previzualiza temele Beamer și de culori"
+
+msgid ""
+"Here you can provide a spreadsheet with your bibliographical entries. We are "
+"going to create an entry for each record. First you need to set the field "
+"names. Empty fields will be ignored."
+msgstr ""
 
 msgid ""
 "Here you can save or load your templates. The text list\n"
@@ -1412,16 +1424,19 @@ msgstr ""
 "Dacă nu este cazul, vă rugăm să deschideți un raport de eroare la https://"
 "github.com/melmothx/amusewiki/issues"
 
-#. ('ssl/' _ esite.canonical _ '/key.pem')
-#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
-#. ('ssl/' _ esite.canonical _ '/cert.pem')
-#. ('ssl/' _ esite.canonical _ '/chain.pem')
 #. ("ssl/' _ esite.canonical _ '/key.pem")
 #. ("ssl/' _ esite.canonical _ '/fullchain.pem")
 #. ("ssl/' _ esite.canonical _ '/cert.pem")
 #. ("ssl/' _ esite.canonical _ '/chain.pem")
+#. ('ssl/' _ esite.canonical _ '/key.pem')
+#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
+#. ('ssl/' _ esite.canonical _ '/cert.pem')
+#. ('ssl/' _ esite.canonical _ '/chain.pem')
 msgid "If not set %1 will be looked up from the application directory."
 msgstr "Dacă nu este setat, %1 va fi căutat din directorul aplicației."
+
+msgid "If not set, the author display is used instead."
+msgstr ""
 
 msgid ""
 "If present, hide the\n"
@@ -1523,12 +1538,11 @@ msgstr ""
 "Dacă v-ați uitat parola, puteți alege una nouă vizitând\n"
 "acest link (faceți clic pe el sau copiați-l și lipiți-l în browserul dvs.):"
 
-msgid ""
-"If you have a file in .doc or .odt, you can easily convert it saving it as "
-"HTML"
+msgid "If you leave it blank, it will be automatically populated"
 msgstr ""
-"Dacă aveți un fișier în format .doc sau .odt, îl puteți converti cu ușurință "
-"salvându-l ca HTML"
+
+msgid "If you need more fields, please see this page."
+msgstr ""
 
 msgid ""
 "If you request a rebuild when one is ongoing, you will\n"
@@ -1576,11 +1590,9 @@ msgid "Image dimensions %1 x %2 exceed limit of %3 x %4 pixels"
 msgstr "Dimensiunile imaginii %1 x %2 depășesc limita de %3 x %4 pixeli"
 
 msgid ""
-"Image uploading may be done on the next step, when you can\n"
-"        review and preview the upload."
+"Image uploading and table formatting may be done on the next step, when you "
+"can review and preview the upload."
 msgstr ""
-"Încărcarea imaginilor se poate face la pasul următor, când puteți\n"
-"        revizui și previzualiza încărcarea."
 
 msgid "Image url"
 msgstr "URL imagine"
@@ -1591,8 +1603,14 @@ msgstr "Imagini"
 msgid "Import session"
 msgstr ""
 
+msgid "Import this sheet"
+msgstr ""
+
 msgid "Imposition schemas"
 msgstr "Scheme de impoziție"
+
+msgid "In Creation Form"
+msgstr ""
 
 msgid "In both case you will get a reverse indentation."
 msgstr "În ambele cazuri, veți obține o indentare inversă."
@@ -1605,8 +1623,8 @@ msgstr ""
 "          referință la o notă de subsol, în cazul în care o astfel de notă "
 "există."
 
-#. (c.uri_for_action('/opds/start')
 #. (c.uri_for_action("/opds/start"))
+#. (c.uri_for_action('/opds/start')
 msgid ""
 "In this example, we use FBreader, but the procedure is\n"
 "  pretty much the same for all applications. All you have to do is to\n"
@@ -1625,6 +1643,9 @@ msgstr "Elemente în linie"
 
 msgid "Insert the file into the body at the cursor position"
 msgstr "Introduceți fișierul în corp la poziția cursorului"
+
+msgid "Internal"
+msgstr ""
 
 msgid "Internal list of translations"
 msgstr "Lista internă de traduceri"
@@ -1719,40 +1740,16 @@ msgstr "Posturi în așteptare înainte de a ta:"
 msgid "Just packs 2 consecutives logical pages on a physical one."
 msgstr "Doar împachetează 2 pagini logice consecutive pe una fizică."
 
-msgid ""
-"Keep in mind that I’m cleaning the text and give it\n"
-"        back to you in the markup used on this site. It’s up to you to\n"
-"        check it and finally upload it. Some rarely used markup will\n"
-"        be lost in the process. Please check the preview on the next\n"
-"        step, where you can also insert images."
-msgstr ""
-"Țineți cont de faptul că eu curăț textul și îi dau\n"
-"        înapoi în markup-ul folosit pe acest site. Depinde de dvs. să\n"
-"        verificați și în final să îl încărcați. Unele markup-uri folosite "
-"rar vor fi\n"
-"        fi pierdute în acest proces. Vă rugăm să verificați previzualizarea "
-"de pe următorul\n"
-"        pas, unde puteți, de asemenea, să inserați imagini."
-
 msgid "Keep in mind that some character may be missing in the required font."
 msgstr ""
 "Țineți cont de faptul că este posibil ca unele caractere să lipsească din "
 "fontul necesar."
 
-msgid ""
-"Keep in mind that unusually\n"
-"        complex formatting will be stripped. Is it possible to add\n"
-"        tables and images only on the next step."
-msgstr ""
-"Țineți cont de faptul că formatting neobișnuit de complex\n"
-"        va fi eliminat. Este posibil să se adauge\n"
-"        tabele și imagini doar în etapa următoare."
-
-msgid "Label"
-msgstr ""
-
 msgid "Language"
 msgstr "Limbaj"
+
+msgid "Language ISO code (two letters)"
+msgstr ""
 
 msgid "Language code of the document (2 or 3 letters). "
 msgstr "Codul lingvistic al documentului (2 sau 3 litere). "
@@ -1863,9 +1860,6 @@ msgstr "Numele de gazdă principal canonic, fără protocol"
 msgid "Main font"
 msgstr "Font principal"
 
-msgid "Main text"
-msgstr "Text principal"
-
 msgid "Maintainer's FAQ"
 msgstr "Întrebări frecvente ale întreținătorilor"
 
@@ -1883,9 +1877,6 @@ msgstr ""
 
 msgid "Manage categories"
 msgstr "Gestionați categoriile"
-
-msgid "Manage category types"
-msgstr "Gestionați tipurile de categorii"
 
 msgid "Margins: please choose a division factor or set width and height"
 msgstr ""
@@ -1905,6 +1896,12 @@ msgstr "Dimensiunea maximă pentru încărcări în Mb"
 
 msgid "Message"
 msgstr "Mesaj"
+
+msgid "Metadata definitions"
+msgstr ""
+
+msgid "Metadata only"
+msgstr ""
 
 #. (8)
 msgid "Minimum %1 characters"
@@ -2054,6 +2051,9 @@ msgstr "Nu există"
 msgid "Not a periodical"
 msgstr ""
 
+msgid "Not exposed"
+msgstr ""
+
 #. ($c->loc('Save')
 msgid ""
 "Not finished yet! Please have a look at the text and then click on \"%1\" to "
@@ -2105,6 +2105,9 @@ msgid "Number of results to show on paginated pages (an integer)"
 msgstr ""
 "Numărul de rezultate care trebuie afișate pe paginile paginate (un număr "
 "întreg)"
+
+msgid "OAI-PMH Field"
+msgstr ""
 
 msgid "OPDS"
 msgstr "OPDS"
@@ -2176,8 +2179,8 @@ msgstr "logo PDF"
 msgid "PDFs cannot be used in the body."
 msgstr "PDF-urile nu pot fi utilizate în corp."
 
-#. ('#ATTACH')
 #. ("#ATTACH")
+#. ('#ATTACH')
 msgid "PDFs not listed in the %1 directive will be stored but ignored."
 msgstr ""
 "PDF-urile care nu sunt enumerate în directiva %1 vor fi stocate, dar "
@@ -2293,6 +2296,10 @@ msgstr "Așezați notele pe spatele primei pagini, în stil impressum"
 msgid "Plain PDF"
 msgstr "PDF simplu"
 
+#. (pending_url)
+msgid "Please approve, discard or edit it at %1"
+msgstr ""
+
 msgid ""
 "Please check your inbox, we tried to deliver a mail to the address you "
 "specified with a password reset link"
@@ -2394,16 +2401,6 @@ msgid "Please note that wrapping tags must be placed on a line by themselves."
 msgstr ""
 "Vă rugăm să rețineți că etichetele de împachetare trebuie să fie plasate pe "
 "o singură linie."
-
-msgid ""
-"Please note that you may want to paste from a\n"
-"        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
-"        from word” button. This is supposed to preserve the markup."
-msgstr ""
-"Vă rugăm să rețineți că este posibil să lipiți de pe un fișier\n"
-"        document Word/OpenOffice/LibreOffice/HTML utilizând funcția "
-"\"paste\".\n"
-"        din Word\". Acest lucru ar trebui să păstreze markup-ul."
 
 msgid ""
 "Please note: without any prefix, protocol or hostname, just\n"
@@ -2634,6 +2631,9 @@ msgstr "Verifică din nou"
 msgid "Record deleted!"
 msgstr ""
 
+msgid "Records trying to overwrite entries with a text body will be ignored."
+msgstr ""
+
 msgid "Redirections"
 msgstr "Redirecționări"
 
@@ -2721,9 +2721,6 @@ msgstr "Rezultate pe pagină:"
 
 msgid "Resume session"
 msgstr ""
-
-msgid "Retrieved on DATE from URL"
-msgstr "Preluat la DATA de la URL"
 
 msgid "Retrieved on March 8, 2012 from"
 msgstr "Preluat la 8 martie 2012 din"
@@ -2962,11 +2959,6 @@ msgstr ""
 "Ca să putem fi siguri că nu trimitem parolele prin mail unor persoane la "
 "întâmplare"
 
-msgid ""
-"Some annotation codes are special and have side effects if you create them "
-"with these codes."
-msgstr ""
-
 msgid "Some fields are missing, all are required"
 msgstr "Unele câmpuri lipsesc, toate sunt obligatorii"
 
@@ -3017,6 +3009,15 @@ msgstr ""
 "Specificați o listă de limbi, separate prin spații albe, pentru a-l activa."
 
 msgid "Spine Width (mm)"
+msgstr ""
+
+msgid "Spreadsheet"
+msgstr ""
+
+msgid "Spreadsheet Import"
+msgstr ""
+
+msgid "Spreadsheet field"
 msgstr ""
 
 #, fuzzy
@@ -3123,6 +3124,9 @@ msgstr "Aplicații testate, în această ordine de preferință"
 msgid "Text"
 msgstr ""
 
+msgid "Text body"
+msgstr ""
+
 msgid "Text body only (no title, no final pages)"
 msgstr "Numai corpul textului (fără titlu, fără pagini finale)"
 
@@ -3176,6 +3180,12 @@ msgstr ""
 msgid "The changes will propagate automatically once you push."
 msgstr "Modificările se vor propaga automat după ce faceți push."
 
+msgid ""
+"The default settings reflect the CSV we provide above, so you can do local "
+"changes on the CSV leaving the headers intact and upload it again to have "
+"the changes applied."
+msgstr ""
+
 #. ($uri)
 msgid "The description for %1 has been updated"
 msgstr "Descrierea pentru %1 a fost actualizată"
@@ -3185,6 +3195,10 @@ msgid ""
 msgstr ""
 "Diferențele dintre lista de note de subsol și cea de referințe sunt "
 "prezentate mai jos."
+
+msgid ""
+"The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX"
+msgstr ""
 
 msgid "The file uploaded is not an HTML file!"
 msgstr "Fișierul încărcat nu este un fișier HTML!"
@@ -3366,8 +3380,12 @@ msgstr "Această revizuire este în curs de editare de altcineva!"
 msgid "This section will not produce a slide"
 msgstr "Această secție nu va produce un diapozitiv"
 
-msgid "This setting affects only the text creation form."
-msgstr "Această setare afectează numai creearea textului."
+#. (                            active_default => $self->multilanguage ? 1 : 0,                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string)
+msgid ""
+"This should be set if you want to generate translation relationships between "
+"texts. If you set the same ID (an arbitrary string) on two different texts, "
+"they will appear as the same text in different languages."
+msgstr ""
 
 msgid ""
 "This site is a pure mirror and untracked pages will be removed automatically"
@@ -3457,8 +3475,8 @@ msgstr "Pentru a formata ”plays” rapid, folosește"
 msgid "To resume the editing you can visit the following URL"
 msgstr "Pentru a relua editarea poți vizitaa următorul URL"
 
-#. (loc('Update')
 #. (loc("Update"))
+#. (loc('Update')
 msgid ""
 "To save or update the templates, you need first to save\n"
 "    the options with the \"%1\" button"
@@ -3575,11 +3593,11 @@ msgid ""
 msgstr ""
 "Din nefericire, repository-ul partajat situat la %1 nu a fost sincronizat."
 
-msgid "Unique ID for the text"
-msgstr "ID-ul unic pentru text"
+msgid "Unique ID"
+msgstr ""
 
-#. ('my-uri-1')
 #. ("my-uri-1")
+#. ('my-uri-1')
 msgid ""
 "Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase "
 "characters and digits, optionally separated by a hyphen, e.g. %1"
@@ -3734,6 +3752,9 @@ msgstr ""
 msgid "Verbatim block"
 msgstr "Verbatim block"
 
+msgid "View all the details"
+msgstr ""
+
 msgid "View history"
 msgstr "Vezi istoricul"
 
@@ -3743,6 +3764,9 @@ msgstr "Virtual hosts"
 
 msgid "Virtual hosts, one per line"
 msgstr "Virtual hosts, 1 per line"
+
+msgid "We accept only CSV, XLS or XLSX files"
+msgstr ""
 
 msgid "What links here"
 msgstr "Ce link duce aici"
@@ -3909,8 +3933,19 @@ msgstr "Puteți crea un peer la %1"
 msgid "You can do so answering a simple question."
 msgstr "Puteți face acest lucru răspunzând la o întrebare simplă."
 
+msgid ""
+"You can paste from a Word/OpenOffice/LibreOffice/HTML document and the most "
+"relevant formatting will be preserved (bold, italics, headers)"
+msgstr ""
+
 msgid "You can tune them editing them here."
 msgstr "Puteți să le ajustați editându-le aici."
+
+msgid ""
+"You can upload only an HTML file. Any other format (.doc, .odt, .docx, etc.) "
+"needs to be converted to HTML first. You can do that easily with e.g. "
+"LibreOffice and upload the resulting .html file."
+msgstr ""
 
 msgid ""
 "You can use the following prefixes to search a word in a specific field, "
@@ -4029,10 +4064,10 @@ msgstr "any"
 msgid "article"
 msgstr ""
 
-msgid "automatically generated if not present, using author and title"
-msgstr "generată automat dacă nu este prezentă, folosind autorul și titlul"
-
 msgid "book"
+msgstr ""
+
+msgid "catalog_upload"
 msgstr ""
 
 msgid "code and monospace"
@@ -4074,9 +4109,6 @@ msgstr "filtered from _MAX_ total entries"
 msgid "for code, monospaced"
 msgstr "for code, monospaced"
 
-msgid "for display"
-msgstr "for display"
-
 msgid "for poetry"
 msgstr "for poetry"
 
@@ -4104,8 +4136,14 @@ msgstr "markup *not* interpreted"
 msgid "max %1 Mb"
 msgstr "max %1 Mb"
 
+msgid "metadata_only"
+msgstr ""
+
 msgid "minutes"
 msgstr "minutes"
+
+msgid "mirror"
+msgstr ""
 
 msgid "new-example-uri"
 msgstr "new-example-uri"
@@ -4136,6 +4174,12 @@ msgstr "processing"
 
 msgid "published"
 msgstr "publicat"
+
+msgid "rebuild"
+msgstr ""
+
+msgid "reindex"
+msgstr ""
 
 msgid "revision"
 msgstr "revizuire"
@@ -4205,6 +4249,115 @@ msgstr ""
 "    în timpul editării, dar este încă acolo, în cazul în care cineva dorește "
 "să o ia.\n"
 "    să o preia atunci când editează un text."
+
+#~ msgid ""
+#~ "An URI is a string which uniquely identifies the text\n"
+#~ "      in the archive. In theory, it could be anything, but if you want\n"
+#~ "      to set it yourself, please stick with the convention: author\n"
+#~ "      name, title, language, eventual number for disambiguation, e.g.\n"
+#~ "      errico-malatesta-anarchy-2. Please note that this is normally\n"
+#~ "      not needed"
+#~ msgstr ""
+#~ "Un URI este un șir de caractere care identifică în mod unic textul\n"
+#~ "      în arhivă. Teoretic, ar putea fi orice, dar dacă doriți ca\n"
+#~ "      să îl stabiliți singur, vă rugăm să respectați convenția: autor\n"
+#~ "      nume, titlu, limbă, eventual număr pentru dezambiguizare, de "
+#~ "exemplu\n"
+#~ "      errico-malatesta-anarhie-2. Vă rugăm să rețineți că, în mod normal, "
+#~ "acest lucru este\n"
+#~ "      nu este necesar"
+
+#~ msgid "Category types for %1"
+#~ msgstr "Tipuri de categorii pentru %1"
+
+#~ msgid "Create a new category type. Please use only lowercase ASCII letters"
+#~ msgstr ""
+#~ "Creați un nou tip de categorie. Vă rugăm să folosiți numai litere ASCII "
+#~ "mici"
+
+#~ msgid "Custom formats for %1"
+#~ msgstr "Formate personalizate pentru %1"
+
+#~ msgid "Desired URI"
+#~ msgstr "URI-ul dorit"
+
+#~ msgid "For texts from the internet use"
+#~ msgstr "Pentru texte de pe internet, utilizați"
+
+#~ msgid "Generate Index"
+#~ msgstr "Generază index"
+
+#~ msgid "Get generated URI"
+#~ msgstr "Obține URI generat"
+
+#~ msgid ""
+#~ "If you have a file in .doc or .odt, you can easily convert it saving it "
+#~ "as HTML"
+#~ msgstr ""
+#~ "Dacă aveți un fișier în format .doc sau .odt, îl puteți converti cu "
+#~ "ușurință salvându-l ca HTML"
+
+#~ msgid ""
+#~ "Image uploading may be done on the next step, when you can\n"
+#~ "        review and preview the upload."
+#~ msgstr ""
+#~ "Încărcarea imaginilor se poate face la pasul următor, când puteți\n"
+#~ "        revizui și previzualiza încărcarea."
+
+#~ msgid ""
+#~ "Keep in mind that I’m cleaning the text and give it\n"
+#~ "        back to you in the markup used on this site. It’s up to you to\n"
+#~ "        check it and finally upload it. Some rarely used markup will\n"
+#~ "        be lost in the process. Please check the preview on the next\n"
+#~ "        step, where you can also insert images."
+#~ msgstr ""
+#~ "Țineți cont de faptul că eu curăț textul și îi dau\n"
+#~ "        înapoi în markup-ul folosit pe acest site. Depinde de dvs. să\n"
+#~ "        verificați și în final să îl încărcați. Unele markup-uri folosite "
+#~ "rar vor fi\n"
+#~ "        fi pierdute în acest proces. Vă rugăm să verificați "
+#~ "previzualizarea de pe următorul\n"
+#~ "        pas, unde puteți, de asemenea, să inserați imagini."
+
+#~ msgid ""
+#~ "Keep in mind that unusually\n"
+#~ "        complex formatting will be stripped. Is it possible to add\n"
+#~ "        tables and images only on the next step."
+#~ msgstr ""
+#~ "Țineți cont de faptul că formatting neobișnuit de complex\n"
+#~ "        va fi eliminat. Este posibil să se adauge\n"
+#~ "        tabele și imagini doar în etapa următoare."
+
+#~ msgid "Main text"
+#~ msgstr "Text principal"
+
+#~ msgid "Manage category types"
+#~ msgstr "Gestionați tipurile de categorii"
+
+#~ msgid ""
+#~ "Please note that you may want to paste from a\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
+#~ "        from word” button. This is supposed to preserve the markup."
+#~ msgstr ""
+#~ "Vă rugăm să rețineți că este posibil să lipiți de pe un fișier\n"
+#~ "        document Word/OpenOffice/LibreOffice/HTML utilizând funcția "
+#~ "\"paste\".\n"
+#~ "        din Word\". Acest lucru ar trebui să păstreze markup-ul."
+
+#~ msgid "Retrieved on DATE from URL"
+#~ msgstr "Preluat la DATA de la URL"
+
+#~ msgid "This setting affects only the text creation form."
+#~ msgstr "Această setare afectează numai creearea textului."
+
+#~ msgid "Unique ID for the text"
+#~ msgstr "ID-ul unic pentru text"
+
+#~ msgid "automatically generated if not present, using author and title"
+#~ msgstr "generată automat dacă nu este prezentă, folosind autorul și titlul"
+
+#~ msgid "for display"
+#~ msgstr "for display"
 
 #~ msgid "Sources"
 #~ msgstr "Surse"

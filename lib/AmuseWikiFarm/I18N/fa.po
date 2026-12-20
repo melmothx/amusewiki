@@ -95,6 +95,10 @@ msgstr ""
 " مثال: \"http://test.me Test site\""
 
 #. (location)
+msgid "A new bibliographical entry has been created at %1"
+msgstr ""
+
+#. (location)
 msgid "A new text has been created at %1"
 msgstr "%1 از متن کامل شده‌است"
 
@@ -187,6 +191,9 @@ msgstr ""
 msgid "Added %1 sources."
 msgstr ""
 
+msgid "Additional Notes"
+msgstr ""
+
 msgid ""
 "Additional information (full date, original title, translators, credits, "
 "etc)."
@@ -195,8 +202,8 @@ msgstr "اطلاعات تکمیلی(تاریخ کامل، عنوان اصلی، 
 msgid "Additional nginx configuration"
 msgstr "پیکربندی اضافی nginx"
 
-#. (c.uri_for_action('/console/unpublished')
 #. (c.uri_for_action("/console/unpublished").path)
+#. (c.uri_for_action('/console/unpublished')
 msgid ""
 "After the approval of the\n"
 "  change, it will appear under %1. There is a big red\n"
@@ -273,20 +280,8 @@ msgstr ""
 msgid "Alternate Text"
 msgstr "متن جایگزین"
 
-msgid ""
-"An URI is a string which uniquely identifies the text\n"
-"      in the archive. In theory, it could be anything, but if you want\n"
-"      to set it yourself, please stick with the convention: author\n"
-"      name, title, language, eventual number for disambiguation, e.g.\n"
-"      errico-malatesta-anarchy-2. Please note that this is normally\n"
-"      not needed"
+msgid "Annotation"
 msgstr ""
-"یوآرآی(URI) رشته‌ای است یونیک که متن را در آرشیو مشخص می‌کند.\n"
-"در تئوری می‌تواند هر چیزی باشد، اما اگر می‌خواهید خودتان آنرا تنظیم کنید،\n"
-"لطفا قراردادها را رعایت کنید: نویسنده، عنوان، زبان، شماره نهایی برای "
-"ابهام‌زدایی.\n"
-"مثال: اریکو-مالاتستا-آنارشی-۲. لطفا توجه داشته باشید که معمولا این کار نیاز "
-"نیست"
 
 msgid "Annotations"
 msgstr ""
@@ -295,10 +290,6 @@ msgid ""
 "Annotations are text metadata which are not included in the muse file. "
 "Examples could be: prices, catalog numbers, shelf location, working copies "
 "of large binary files, internal comments."
-msgstr ""
-
-#. ($site->canonical)
-msgid "Annotations for %1"
 msgstr ""
 
 msgid "Annotations, collections, aggregations"
@@ -346,11 +337,17 @@ msgstr "ضمیمه کردن"
 msgid "Attached images"
 msgstr "تصویر ضمیمه شده"
 
+msgid "Attachment"
+msgstr ""
+
 msgid "Attachments"
 msgstr "ضمیمه"
 
 msgid "Author"
 msgstr "نویسنده"
+
+msgid "Author (as displayed)"
+msgstr ""
 
 msgid "Author and title. If one side document: title."
 msgstr "نویسنده و عنوان. اگر متن یک طرفه است: عنوان."
@@ -408,6 +405,9 @@ msgstr "تم Beamer"
 
 msgid "Beside topics and authors you can add more categories here"
 msgstr "غیر از موضوعات و نویسندگان می‌توانید دسته‌بندی‌های دیگری اضافه کنید"
+
+msgid "Bibliographical entry only, no text"
+msgstr ""
 
 msgid "Binding correction in millimeters (additional inner margin)"
 msgstr "ویرایش الزامی به میلی‌متر(حاشیه‌ی اضافی داخلی)"
@@ -493,16 +493,20 @@ msgstr "لغو"
 msgid "Canonical name"
 msgstr "نام رسمی"
 
+msgid "Catalog Spreadsheets"
+msgstr ""
+
 msgid "Categories"
 msgstr "دسته‌بندی‌ها"
 
-msgid "Category editing is disabled (autoimport file present)"
+msgid "Categories compose the headers of the muse file."
 msgstr ""
 
-#. ($site->canonical)
-#. (site.canonical)
-msgid "Category types for %1"
-msgstr "انواع دسته‌بندی برای %1"
+msgid "Category"
+msgstr ""
+
+msgid "Category editing is disabled (autoimport file present)"
+msgstr ""
 
 msgid "Center all the sectioning titles."
 msgstr "در مرکز قرار دادن عناوین بخش بندی شده."
@@ -644,6 +648,9 @@ msgstr "به صورت اتوماتیک URI ساخته نمی‌شود!"
 msgid "Couldn't build that"
 msgstr "ساخته نمی‌شود"
 
+msgid "Cover"
+msgstr ""
+
 msgid "Cover Height (mm)"
 msgstr ""
 
@@ -668,8 +675,8 @@ msgstr ""
 msgid "Create a new annotation."
 msgstr ""
 
-msgid "Create a new category type. Please use only lowercase ASCII letters"
-msgstr "ایجاد کردن دسته‌بندی جدید. لطفا فقط از حروف کوچک ASCII استفاده کنید"
+msgid "Create a new category"
+msgstr ""
 
 msgid "Create a new child collection"
 msgstr ""
@@ -726,10 +733,8 @@ msgstr "متن جدید ساخته شد"
 msgid "Current time"
 msgstr "زمان فعلی"
 
-#. ($c->stash->{site}->canonical)
-#. (site.canonical)
-msgid "Custom formats for %1"
-msgstr "دستی سازی فرمت‌ها برای %1"
+msgid "Custom formats"
+msgstr ""
 
 msgid "Custom home page"
 msgstr "شخصی‌سازی صفحه‌ی اصلی"
@@ -786,9 +791,6 @@ msgid ""
 "        term and the description."
 msgstr "فهرست توضیحات از :: برای جدا کردن عبارت و توضیحات استفاده می کنند."
 
-msgid "Desired URI"
-msgstr "یوآرآی(URI) موردنظر"
-
 msgid "Destination"
 msgstr "مقصد"
 
@@ -815,6 +817,9 @@ msgstr ""
 
 msgid "Disable /mirror/ URL for anonymous users"
 msgstr "غیرفعال کردن قرینه‌سازی و URL برای کاربران ناشناس"
+
+msgid "Display only, this goes into the title page"
+msgstr ""
 
 msgid "Display the latest entries on special pages"
 msgstr "نمایش آخرین محتویات در صفحه‌ی ویژه"
@@ -853,6 +858,12 @@ msgid "Double bars"
 msgstr ""
 
 msgid "Download"
+msgstr ""
+
+msgid "Download Backup"
+msgstr ""
+
+msgid "Download Current Catalog CSV"
 msgstr ""
 
 msgid "Downloads"
@@ -918,9 +929,6 @@ msgstr "ویرایش کاربر %1"
 
 msgid "Editing"
 msgstr "در حال ویرایش"
-
-msgid "Effect"
-msgstr ""
 
 msgid "Email"
 msgstr "ایمیل"
@@ -1009,12 +1017,6 @@ msgstr "تغییر مسیرهای موجود"
 msgid "Expected pages"
 msgstr "صفحات مدنظر"
 
-msgid "Exposed to OAI-PMH as shelf location code"
-msgstr ""
-
-msgid "Exposed to OAI-PMH as trade price"
-msgstr ""
-
 msgid "Failed"
 msgstr "ناموفق"
 
@@ -1026,6 +1028,9 @@ msgstr "ناموفق در افزودن ریپازیتوری راه دور %1"
 msgid "Failed to remove Remote repository %1"
 msgstr "ناموفق در حذف کردن ریپازیتوری راه دور %1"
 
+msgid "Failure parsing your file"
+msgstr ""
+
 msgid "Federation"
 msgstr "فدراسیون"
 
@@ -1034,6 +1039,9 @@ msgstr "روش ضمیمه کردن محتوا (OPDS ,RSS)"
 
 msgid "Fetch"
 msgstr "دسترسی داشتن"
+
+msgid "Field separator for multiple values"
+msgstr ""
 
 msgid "File"
 msgstr ""
@@ -1083,6 +1091,9 @@ msgstr "نویسنده اول و نویسنده دوم"
 
 msgid "First Author, Second Author"
 msgstr "نویسنده اول، نویسنده دوم"
+
+msgid "First Edition Date"
+msgstr ""
 
 msgid "First slide"
 msgstr "اسلاید اول"
@@ -1149,8 +1160,8 @@ msgstr ""
 "عدم تطابق پی‌نوشت: پی‌نوشت %1، (%2) و %3 برگرفته از متن(%4)، صرف نظر از "
 "تغییرات."
 
-msgid "For texts from the internet use"
-msgstr "برای استفاده اینترنت از متن‌ها"
+msgid "For texts from the internet use: Retrieved on DATE from URL"
+msgstr ""
 
 msgid "For texts without a table of content, start text on the very first page"
 msgstr "برای متن‌هایی که از صفحه‌ی اول شروع می‌شوند و فهرست ندارند"
@@ -1195,14 +1206,11 @@ msgstr "عرض کامل، طرح سیال"
 msgid "General configuration"
 msgstr "پیکربندی کلی"
 
-msgid "Generate Index"
-msgstr "ساخت ایندکس"
+msgid "Generate Index Page"
+msgstr ""
 
 msgid "Generic (fits in A4 and Letter)"
 msgstr "عمومی (مناسب در A4 و Letter)"
-
-msgid "Get generated URI"
-msgstr "دریافت URI ساخته شده"
 
 msgid ""
 "Get the repository HTTPS URL, e.g. https://example.com/git/test and add it "
@@ -1278,6 +1286,12 @@ msgstr "متن کمکی"
 
 msgid "Here you can find a preview of the Beamer themes and color themes"
 msgstr "اینجا می‌توانید پیش‌نمایش تم و رنگ Beamer را پیدا کنید"
+
+msgid ""
+"Here you can provide a spreadsheet with your bibliographical entries. We are "
+"going to create an entry for each record. First you need to set the field "
+"names. Empty fields will be ignored."
+msgstr ""
 
 msgid ""
 "Here you can save or load your templates. The text list\n"
@@ -1377,16 +1391,19 @@ msgstr ""
 "اگر مشکل شما این نیست، لطفا گزارش مشکل خود را در این آدرس ثبت کنید https://"
 "github.com/melmothx/amusewiki/issues"
 
-#. ('ssl/' _ esite.canonical _ '/key.pem')
-#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
-#. ('ssl/' _ esite.canonical _ '/cert.pem')
-#. ('ssl/' _ esite.canonical _ '/chain.pem')
 #. ("ssl/' _ esite.canonical _ '/key.pem")
 #. ("ssl/' _ esite.canonical _ '/fullchain.pem")
 #. ("ssl/' _ esite.canonical _ '/cert.pem")
 #. ("ssl/' _ esite.canonical _ '/chain.pem")
+#. ('ssl/' _ esite.canonical _ '/key.pem')
+#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
+#. ('ssl/' _ esite.canonical _ '/cert.pem')
+#. ('ssl/' _ esite.canonical _ '/chain.pem')
 msgid "If not set %1 will be looked up from the application directory."
 msgstr "اگر تنظیم نشده باشد %1 از فهرست برنامه جستجو می شود."
+
+msgid "If not set, the author display is used instead."
+msgstr ""
 
 msgid ""
 "If present, hide the\n"
@@ -1477,12 +1494,11 @@ msgstr ""
 "اگر رمز عبور خود را فراموش کرده‌اید، می‌توانید با بازدید از این سایت\n"
 "رمز حدید خود را انتخاب کنید(کلیک کنید یا آن‌را در مرورگر خود کپی کنید):"
 
-msgid ""
-"If you have a file in .doc or .odt, you can easily convert it saving it as "
-"HTML"
+msgid "If you leave it blank, it will be automatically populated"
 msgstr ""
-"اگر فایلی با فرمت doc. یا odt. دارید، می‌توانید به راحتی آن را به HTML تبدیل "
-"کنید"
+
+msgid "If you need more fields, please see this page."
+msgstr ""
 
 msgid ""
 "If you request a rebuild when one is ongoing, you will\n"
@@ -1527,11 +1543,9 @@ msgid "Image dimensions %1 x %2 exceed limit of %3 x %4 pixels"
 msgstr "ابعاد تصویر %1 * %2 از پیکسل‌های حد مجاز %3 * %4 بیشتر است"
 
 msgid ""
-"Image uploading may be done on the next step, when you can\n"
-"        review and preview the upload."
+"Image uploading and table formatting may be done on the next step, when you "
+"can review and preview the upload."
 msgstr ""
-"آپلود تصویر ممکن است در مرحله بعدی انجام شود،\n"
-" زمانی که می توانید تصویر را بررسی و قبل از آپلود ببینید."
 
 msgid "Image url"
 msgstr "آدرس URL عکس"
@@ -1542,8 +1556,14 @@ msgstr "عکس‌ها"
 msgid "Import session"
 msgstr ""
 
+msgid "Import this sheet"
+msgstr ""
+
 msgid "Imposition schemas"
 msgstr "طرح‌های انتخابی"
+
+msgid "In Creation Form"
+msgstr ""
 
 msgid "In both case you will get a reverse indentation."
 msgstr "در هر دو مورد، یک تورفتگی معکوس دریافت خواهید کرد."
@@ -1554,8 +1574,8 @@ msgid ""
 msgstr ""
 "در صورت وجود پی‌نوشت در متن، عددی داخل پرانتز به عنوان مرجع پی‌نوشت مشخص می‌شود."
 
-#. (c.uri_for_action('/opds/start')
 #. (c.uri_for_action("/opds/start"))
+#. (c.uri_for_action('/opds/start')
 msgid ""
 "In this example, we use FBreader, but the procedure is\n"
 "  pretty much the same for all applications. All you have to do is to\n"
@@ -1574,6 +1594,9 @@ msgstr "عناصر درون خطی"
 
 msgid "Insert the file into the body at the cursor position"
 msgstr "فایل را در بدنه در موقعیت مکان‌نما(کرسر)ا قرار دهید"
+
+msgid "Internal"
+msgstr ""
 
 msgid "Internal list of translations"
 msgstr "فهرست ترجمه‌های داخلی"
@@ -1667,43 +1690,16 @@ msgstr "عملیات‌های در انتظار شما:"
 msgid "Just packs 2 consecutives logical pages on a physical one."
 msgstr "فقط 2 صفحه لاجیکال متوالی را در یک صفحه‌ی فیزیکی بسته بندی می‌کند."
 
-msgid ""
-"Keep in mind that I’m cleaning the text and give it\n"
-"        back to you in the markup used on this site. It’s up to you to\n"
-"        check it and finally upload it. Some rarely used markup will\n"
-"        be lost in the process. Please check the preview on the next\n"
-"        step, where you can also insert images."
-msgstr ""
-"به خاطر داشته باشید که من متن را پاک می کنم و در نشانه گذاری استفاده شده در "
-"این سایت به شما برمیگردانم.\n"
-" این به شما بستگی دارد که آن را بررسی کنید و در نهایت آن را آپلود کنید. برخی "
-"از نشانه‌گذاری‌هایی که به ندرت\n"
-" استفاده می‌شوند در این فرآیند از بین خواهند رفت. لطفاً پیش نمایش را در مرحله "
-"بعدی بررسی، و در صورت نیاز\n"
-" تصاویر را اضافه کنید."
-
 msgid "Keep in mind that some character may be missing in the required font."
 msgstr ""
 "به خاطر داشته باشید که ممکن است برخی از کاراکترها در فونت مورد نظر وجود "
 "نداشته باشند."
 
-msgid ""
-"Keep in mind that unusually\n"
-"        complex formatting will be stripped. Is it possible to add\n"
-"        tables and images only on the next step."
-msgstr ""
-"به خاطر داشته باشید که قالب بندی پیچیده و غیرمعمول حذف خواهد شد.\n"
-" امکان افزودن فهرست و تصاویر فقط در مرحله بعد وجود دارد. \n"
-"نکته مهم: در صورت وجود نیم‌فاصله در متن لطفا اطمینان حاصل کنید که\n"
-"آن را با استفاده از ترکیب دکمه‌های (ctrl+shift+2) اضافه کرده‌اید، چنانچه \n"
-"از روش‌های دیگری جهت افزودن نیم‌فاصله استفاده کرده باشید، نیم‌فاصله‌های شما \n"
-"حذف و متن‌تان ساختاری بهم ریخته پیدا می‌کند."
-
-msgid "Label"
-msgstr ""
-
 msgid "Language"
 msgstr "زبان"
+
+msgid "Language ISO code (two letters)"
+msgstr ""
 
 msgid "Language code of the document (2 or 3 letters). "
 msgstr "کد زبان متن (2 یا 3 حرف). "
@@ -1814,9 +1810,6 @@ msgstr "نام اصلی هاست، بدون پروتکل"
 msgid "Main font"
 msgstr "فونت اصلی"
 
-msgid "Main text"
-msgstr "متن اصلی"
-
 msgid "Maintainer's FAQ"
 msgstr "نگهدارنده سوالات متداول"
 
@@ -1835,9 +1828,6 @@ msgstr ""
 msgid "Manage categories"
 msgstr "مدیریت دسته‌بندی‌ها"
 
-msgid "Manage category types"
-msgstr "مدیریت انواع دسته‌بندی‌ها"
-
 msgid "Margins: please choose a division factor or set width and height"
 msgstr "حاشیه: لطفاً یک ضریب تقسیم را انتخاب کنید یا عرض و ارتفاع را تنظیم کنید"
 
@@ -1852,6 +1842,12 @@ msgstr "حداکثر اندازه برای آپلود به مگابایت"
 
 msgid "Message"
 msgstr "پیام‌"
+
+msgid "Metadata definitions"
+msgstr ""
+
+msgid "Metadata only"
+msgstr ""
 
 #. (8)
 msgid "Minimum %1 characters"
@@ -2000,6 +1996,9 @@ msgstr "هیچ چیز"
 msgid "Not a periodical"
 msgstr ""
 
+msgid "Not exposed"
+msgstr ""
+
 #. ($c->loc('Save')
 msgid ""
 "Not finished yet! Please have a look at the text and then click on \"%1\" to "
@@ -2047,6 +2046,9 @@ msgstr ""
 
 msgid "Number of results to show on paginated pages (an integer)"
 msgstr "تعداد نتایج برای نمایش در صفحات صفحه‌بندی شده (عدد)"
+
+msgid "OAI-PMH Field"
+msgstr ""
 
 msgid "OPDS"
 msgstr "توزیع OPDS"
@@ -2115,8 +2117,8 @@ msgstr "لوگوی PDF"
 msgid "PDFs cannot be used in the body."
 msgstr "فایل های PDF را نمی‌توان در بدنه استفاده کرد."
 
-#. ('#ATTACH')
 #. ("#ATTACH")
+#. ('#ATTACH')
 msgid "PDFs not listed in the %1 directive will be stored but ignored."
 msgstr ""
 "فایل‌های PDF که در دستورالعمل %1 فهرست نشده‌اند ذخیره می‌شوند اما نادیده گرفته "
@@ -2225,6 +2227,10 @@ msgstr ""
 msgid "Plain PDF"
 msgstr "فایل PDF ساده"
 
+#. (pending_url)
+msgid "Please approve, discard or edit it at %1"
+msgstr ""
+
 msgid ""
 "Please check your inbox, we tried to deliver a mail to the address you "
 "specified with a password reset link"
@@ -2313,16 +2319,6 @@ msgstr ""
 
 msgid "Please note that wrapping tags must be placed on a line by themselves."
 msgstr "لطفا توجه داشته باشید که تگ‌ها باید به تنهایی روی یک خط قرار داده شوند."
-
-msgid ""
-"Please note that you may want to paste from a\n"
-"        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
-"        from word” button. This is supposed to preserve the markup."
-msgstr ""
-"لطفاً توجه داشته باشید که ممکن است بخواهید از یک\n"
-" داکیومنت Word / OpenOffice / LibreOffice / HTML کپی کنید، این‌ کار را با "
-"استفاده\n"
-" از دکمه\"چسباندن از word\" انجام دهید. این قرار است نشانه گذاری را حفظ کند."
 
 msgid ""
 "Please note: without any prefix, protocol or hostname, just\n"
@@ -2542,6 +2538,9 @@ msgstr "بررسی دوباره"
 msgid "Record deleted!"
 msgstr ""
 
+msgid "Records trying to overwrite entries with a text body will be ignored."
+msgstr ""
+
 msgid "Redirections"
 msgstr "تغییر مسیرها"
 
@@ -2628,9 +2627,6 @@ msgstr "نتایج در هر صفحه:"
 
 msgid "Resume session"
 msgstr ""
-
-msgid "Retrieved on DATE from URL"
-msgstr "تاریخ روز بوسیله URL بازیابی شد"
 
 msgid "Retrieved on March 8, 2012 from"
 msgstr "بازبینی شده در 8 مارس 2012 از"
@@ -2868,11 +2864,6 @@ msgid "So we can be sure we are not mailing passwords to random people"
 msgstr ""
 "بنابراین می توانیم مطمئن باشیم که رمز عبور را برای افراد تصادفی پست نمی‌کنیم"
 
-msgid ""
-"Some annotation codes are special and have side effects if you create them "
-"with these codes."
-msgstr ""
-
 msgid "Some fields are missing, all are required"
 msgstr "برخی از فیلدها خالی هستند، همه‌شان الزامی است"
 
@@ -2920,6 +2911,15 @@ msgid "Specify a whitespace-separated list of languages to activate it."
 msgstr "برای فعال کردن، فهرستی از زبان‌های جدا شده با فضای خالی را مشخص کنید."
 
 msgid "Spine Width (mm)"
+msgstr ""
+
+msgid "Spreadsheet"
+msgstr ""
+
+msgid "Spreadsheet Import"
+msgstr ""
+
+msgid "Spreadsheet field"
 msgstr ""
 
 msgid "Stale editing"
@@ -3025,6 +3025,9 @@ msgstr "برنامه‌های آزمایش شده، به ترتیب اولویت
 msgid "Text"
 msgstr ""
 
+msgid "Text body"
+msgstr ""
+
 msgid "Text body only (no title, no final pages)"
 msgstr "فقط متن (بدون عنوان، بدون صفحات پایانی)"
 
@@ -3073,6 +3076,12 @@ msgstr ""
 msgid "The changes will propagate automatically once you push."
 msgstr "پس از ارسال کردن، تغییرات به طور خودکار منتشر می‌شوند."
 
+msgid ""
+"The default settings reflect the CSV we provide above, so you can do local "
+"changes on the CSV leaving the headers intact and upload it again to have "
+"the changes applied."
+msgstr ""
+
 #. ($uri)
 msgid "The description for %1 has been updated"
 msgstr "توضیحات %1 بروزرسانی شد"
@@ -3080,6 +3089,10 @@ msgstr "توضیحات %1 بروزرسانی شد"
 msgid ""
 "The differences between the list of footnotes and references is shown below."
 msgstr "تفاوت بین فهرست پاورقی‌ها و مراجع در زیر نشان داده شده است."
+
+msgid ""
+"The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX"
+msgstr ""
 
 msgid "The file uploaded is not an HTML file!"
 msgstr "فایلی که آپلود شده است HTML نیست!"
@@ -3245,8 +3258,12 @@ msgstr "این بازنگری بوسیله شخص دیگری در حال ویر�
 msgid "This section will not produce a slide"
 msgstr "این بخش اسلاید تولید نمی‌کند"
 
-msgid "This setting affects only the text creation form."
-msgstr "این تنظیم فقط بر شیوه‌ی ایجاد متن تأثیر می‌گذارد."
+#. (                            active_default => $self->multilanguage ? 1 : 0,                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string)
+msgid ""
+"This should be set if you want to generate translation relationships between "
+"texts. If you set the same ID (an arbitrary string) on two different texts, "
+"they will appear as the same text in different languages."
+msgstr ""
 
 msgid ""
 "This site is a pure mirror and untracked pages will be removed automatically"
@@ -3332,8 +3349,8 @@ msgstr "برای قالب‌بندی سریع نمایش‌ها، استفاده
 msgid "To resume the editing you can visit the following URL"
 msgstr "برای از سرگیری ویرایش می توانید به آدرس زیر مراجعه کنید"
 
-#. (loc('Update')
 #. (loc("Update"))
+#. (loc('Update')
 msgid ""
 "To save or update the templates, you need first to save\n"
 "    the options with the \"%1\" button"
@@ -3446,11 +3463,11 @@ msgid ""
 "Unfortunately, the shared repository located at %1 appeared out of sync."
 msgstr ""
 
-msgid "Unique ID for the text"
-msgstr "شناسه خاص برای متن"
+msgid "Unique ID"
+msgstr ""
 
-#. ('my-uri-1')
 #. ("my-uri-1")
+#. ('my-uri-1')
 msgid ""
 "Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase "
 "characters and digits, optionally separated by a hyphen, e.g. %1"
@@ -3603,6 +3620,9 @@ msgstr ""
 msgid "Verbatim block"
 msgstr "قرار دادن متن درون جعبه(verbatim block)"
 
+msgid "View all the details"
+msgstr ""
+
 msgid "View history"
 msgstr "مشاهده تاریخچه"
 
@@ -3611,6 +3631,9 @@ msgstr "هاست‌های مجازی"
 
 msgid "Virtual hosts, one per line"
 msgstr "هاست‌های مجازی، هر کدام در یک خط"
+
+msgid "We accept only CSV, XLS or XLSX files"
+msgstr ""
 
 msgid "What links here"
 msgstr "چه لینک‌هایی اینجاست"
@@ -3766,8 +3789,19 @@ msgstr "می توانید یک جفت(peer) در %1 ایجاد کنید"
 msgid "You can do so answering a simple question."
 msgstr "می‌توانید این کار را با پاسخ دادن به یک سوال ساده انجام دهید."
 
+msgid ""
+"You can paste from a Word/OpenOffice/LibreOffice/HTML document and the most "
+"relevant formatting will be preserved (bold, italics, headers)"
+msgstr ""
+
 msgid "You can tune them editing them here."
 msgstr "می‌توانید آنها را با ویرایش در اینجا تنظیم کنید."
+
+msgid ""
+"You can upload only an HTML file. Any other format (.doc, .odt, .docx, etc.) "
+"needs to be converted to HTML first. You can do that easily with e.g. "
+"LibreOffice and upload the resulting .html file."
+msgstr ""
 
 msgid ""
 "You can use the following prefixes to search a word in a specific field, "
@@ -3886,11 +3920,10 @@ msgstr "هرچیزی"
 msgid "article"
 msgstr ""
 
-msgid "automatically generated if not present, using author and title"
-msgstr ""
-"در صورت عدم وجود، با استفاده از نویسنده و عنوان به طور خودکار تولید می‌شود"
-
 msgid "book"
+msgstr ""
+
+msgid "catalog_upload"
 msgstr ""
 
 msgid "code and monospace"
@@ -3932,9 +3965,6 @@ msgstr ""
 msgid "for code, monospaced"
 msgstr "برای monospaced و code"
 
-msgid "for display"
-msgstr "برای نمایش"
-
 msgid "for poetry"
 msgstr "برای شعر"
 
@@ -3962,8 +3992,14 @@ msgstr ""
 msgid "max %1 Mb"
 msgstr "حداکثر %1 مگابایت"
 
+msgid "metadata_only"
+msgstr ""
+
 msgid "minutes"
 msgstr "دقیقه"
+
+msgid "mirror"
+msgstr ""
 
 msgid "new-example-uri"
 msgstr "جدید-مثال-uri"
@@ -3994,6 +4030,12 @@ msgstr "در حال پردازش"
 
 msgid "published"
 msgstr "منتشر شده"
+
+msgid "rebuild"
+msgstr ""
+
+msgid "reindex"
+msgstr ""
 
 msgid "revision"
 msgstr "بازنگری"
@@ -4062,6 +4104,116 @@ msgstr ""
 "است،\n"
 " اما همچنان وجود دارد، در صورتی که کسی بخواهد هنگام ویرایش یک متن آن را "
 "انتخاب کند."
+
+#~ msgid ""
+#~ "An URI is a string which uniquely identifies the text\n"
+#~ "      in the archive. In theory, it could be anything, but if you want\n"
+#~ "      to set it yourself, please stick with the convention: author\n"
+#~ "      name, title, language, eventual number for disambiguation, e.g.\n"
+#~ "      errico-malatesta-anarchy-2. Please note that this is normally\n"
+#~ "      not needed"
+#~ msgstr ""
+#~ "یوآرآی(URI) رشته‌ای است یونیک که متن را در آرشیو مشخص می‌کند.\n"
+#~ "در تئوری می‌تواند هر چیزی باشد، اما اگر می‌خواهید خودتان آنرا تنظیم کنید،\n"
+#~ "لطفا قراردادها را رعایت کنید: نویسنده، عنوان، زبان، شماره نهایی برای "
+#~ "ابهام‌زدایی.\n"
+#~ "مثال: اریکو-مالاتستا-آنارشی-۲. لطفا توجه داشته باشید که معمولا این کار "
+#~ "نیاز نیست"
+
+#~ msgid "Category types for %1"
+#~ msgstr "انواع دسته‌بندی برای %1"
+
+#~ msgid "Create a new category type. Please use only lowercase ASCII letters"
+#~ msgstr "ایجاد کردن دسته‌بندی جدید. لطفا فقط از حروف کوچک ASCII استفاده کنید"
+
+#~ msgid "Custom formats for %1"
+#~ msgstr "دستی سازی فرمت‌ها برای %1"
+
+#~ msgid "Desired URI"
+#~ msgstr "یوآرآی(URI) موردنظر"
+
+#~ msgid "For texts from the internet use"
+#~ msgstr "برای استفاده اینترنت از متن‌ها"
+
+#~ msgid "Generate Index"
+#~ msgstr "ساخت ایندکس"
+
+#~ msgid "Get generated URI"
+#~ msgstr "دریافت URI ساخته شده"
+
+#~ msgid ""
+#~ "If you have a file in .doc or .odt, you can easily convert it saving it "
+#~ "as HTML"
+#~ msgstr ""
+#~ "اگر فایلی با فرمت doc. یا odt. دارید، می‌توانید به راحتی آن را به HTML "
+#~ "تبدیل کنید"
+
+#~ msgid ""
+#~ "Image uploading may be done on the next step, when you can\n"
+#~ "        review and preview the upload."
+#~ msgstr ""
+#~ "آپلود تصویر ممکن است در مرحله بعدی انجام شود،\n"
+#~ " زمانی که می توانید تصویر را بررسی و قبل از آپلود ببینید."
+
+#~ msgid ""
+#~ "Keep in mind that I’m cleaning the text and give it\n"
+#~ "        back to you in the markup used on this site. It’s up to you to\n"
+#~ "        check it and finally upload it. Some rarely used markup will\n"
+#~ "        be lost in the process. Please check the preview on the next\n"
+#~ "        step, where you can also insert images."
+#~ msgstr ""
+#~ "به خاطر داشته باشید که من متن را پاک می کنم و در نشانه گذاری استفاده شده "
+#~ "در این سایت به شما برمیگردانم.\n"
+#~ " این به شما بستگی دارد که آن را بررسی کنید و در نهایت آن را آپلود کنید. "
+#~ "برخی از نشانه‌گذاری‌هایی که به ندرت\n"
+#~ " استفاده می‌شوند در این فرآیند از بین خواهند رفت. لطفاً پیش نمایش را در "
+#~ "مرحله بعدی بررسی، و در صورت نیاز\n"
+#~ " تصاویر را اضافه کنید."
+
+#~ msgid ""
+#~ "Keep in mind that unusually\n"
+#~ "        complex formatting will be stripped. Is it possible to add\n"
+#~ "        tables and images only on the next step."
+#~ msgstr ""
+#~ "به خاطر داشته باشید که قالب بندی پیچیده و غیرمعمول حذف خواهد شد.\n"
+#~ " امکان افزودن فهرست و تصاویر فقط در مرحله بعد وجود دارد. \n"
+#~ "نکته مهم: در صورت وجود نیم‌فاصله در متن لطفا اطمینان حاصل کنید که\n"
+#~ "آن را با استفاده از ترکیب دکمه‌های (ctrl+shift+2) اضافه کرده‌اید، چنانچه \n"
+#~ "از روش‌های دیگری جهت افزودن نیم‌فاصله استفاده کرده باشید، نیم‌فاصله‌های شما \n"
+#~ "حذف و متن‌تان ساختاری بهم ریخته پیدا می‌کند."
+
+#~ msgid "Main text"
+#~ msgstr "متن اصلی"
+
+#~ msgid "Manage category types"
+#~ msgstr "مدیریت انواع دسته‌بندی‌ها"
+
+#~ msgid ""
+#~ "Please note that you may want to paste from a\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
+#~ "        from word” button. This is supposed to preserve the markup."
+#~ msgstr ""
+#~ "لطفاً توجه داشته باشید که ممکن است بخواهید از یک\n"
+#~ " داکیومنت Word / OpenOffice / LibreOffice / HTML کپی کنید، این‌ کار را با "
+#~ "استفاده\n"
+#~ " از دکمه\"چسباندن از word\" انجام دهید. این قرار است نشانه گذاری را حفظ "
+#~ "کند."
+
+#~ msgid "Retrieved on DATE from URL"
+#~ msgstr "تاریخ روز بوسیله URL بازیابی شد"
+
+#~ msgid "This setting affects only the text creation form."
+#~ msgstr "این تنظیم فقط بر شیوه‌ی ایجاد متن تأثیر می‌گذارد."
+
+#~ msgid "Unique ID for the text"
+#~ msgstr "شناسه خاص برای متن"
+
+#~ msgid "automatically generated if not present, using author and title"
+#~ msgstr ""
+#~ "در صورت عدم وجود، با استفاده از نویسنده و عنوان به طور خودکار تولید می‌شود"
+
+#~ msgid "for display"
+#~ msgstr "برای نمایش"
 
 #~ msgid "Sources"
 #~ msgstr "منابع"

@@ -86,6 +86,10 @@ msgstr ""
 "「http://test.me 测试」。"
 
 #. (location)
+msgid "A new bibliographical entry has been created at %1"
+msgstr ""
+
+#. (location)
 msgid "A new text has been created at %1"
 msgstr "%1 处已生成新文章"
 
@@ -178,6 +182,9 @@ msgstr ""
 msgid "Added %1 sources."
 msgstr ""
 
+msgid "Additional Notes"
+msgstr ""
+
 msgid ""
 "Additional information (full date, original title, translators, credits, "
 "etc)."
@@ -186,8 +193,8 @@ msgstr "更多信息（完整日期、原题、译者、作者等）"
 msgid "Additional nginx configuration"
 msgstr ""
 
-#. (c.uri_for_action('/console/unpublished')
 #. (c.uri_for_action("/console/unpublished").path)
+#. (c.uri_for_action('/console/unpublished')
 msgid ""
 "After the approval of the\n"
 "  change, it will appear under %1. There is a big red\n"
@@ -256,17 +263,8 @@ msgstr ""
 msgid "Alternate Text"
 msgstr ""
 
-msgid ""
-"An URI is a string which uniquely identifies the text\n"
-"      in the archive. In theory, it could be anything, but if you want\n"
-"      to set it yourself, please stick with the convention: author\n"
-"      name, title, language, eventual number for disambiguation, e.g.\n"
-"      errico-malatesta-anarchy-2. Please note that this is normally\n"
-"      not needed"
+msgid "Annotation"
 msgstr ""
-"URI是资料库文章的唯一标识。理论上来说，它可以是任意的，但是如果你想要自己设定"
-"的话，请按照以下的规范：作者名，标题，语言，最后用于去歧义的数字标识，比如"
-"「errico-malatesta-anarchy-2」。请注意一般来说这是没必要的"
 
 msgid "Annotations"
 msgstr ""
@@ -275,10 +273,6 @@ msgid ""
 "Annotations are text metadata which are not included in the muse file. "
 "Examples could be: prices, catalog numbers, shelf location, working copies "
 "of large binary files, internal comments."
-msgstr ""
-
-#. ($site->canonical)
-msgid "Annotations for %1"
 msgstr ""
 
 msgid "Annotations, collections, aggregations"
@@ -326,11 +320,17 @@ msgstr "插入附件"
 msgid "Attached images"
 msgstr "图片附件"
 
+msgid "Attachment"
+msgstr ""
+
 msgid "Attachments"
 msgstr "附件"
 
 msgid "Author"
 msgstr "作者"
+
+msgid "Author (as displayed)"
+msgstr ""
 
 msgid "Author and title. If one side document: title."
 msgstr "作者和标题。如果是单面文档的话：标题。"
@@ -387,6 +387,9 @@ msgstr "Beamer主题"
 
 msgid "Beside topics and authors you can add more categories here"
 msgstr "除了主题和作者，你可以在这里添加更多的类别"
+
+msgid "Bibliographical entry only, no text"
+msgstr ""
 
 msgid "Binding correction in millimeters (additional inner margin)"
 msgstr "由毫米计的订书纠正（额外内缘）"
@@ -472,16 +475,20 @@ msgstr "取消"
 msgid "Canonical name"
 msgstr "正统名称"
 
+msgid "Catalog Spreadsheets"
+msgstr ""
+
 msgid "Categories"
 msgstr "类别"
 
-msgid "Category editing is disabled (autoimport file present)"
+msgid "Categories compose the headers of the muse file."
 msgstr ""
 
-#. ($site->canonical)
-#. (site.canonical)
-msgid "Category types for %1"
-msgstr "%1的类别"
+msgid "Category"
+msgstr ""
+
+msgid "Category editing is disabled (autoimport file present)"
+msgstr ""
 
 msgid "Center all the sectioning titles."
 msgstr "节标题居中。"
@@ -619,6 +626,9 @@ msgstr "无法自动生成URI！"
 msgid "Couldn't build that"
 msgstr "无法建书"
 
+msgid "Cover"
+msgstr ""
+
 msgid "Cover Height (mm)"
 msgstr ""
 
@@ -643,8 +653,8 @@ msgstr ""
 msgid "Create a new annotation."
 msgstr ""
 
-msgid "Create a new category type. Please use only lowercase ASCII letters"
-msgstr "新建类别。请只用小写ASCII字符"
+msgid "Create a new category"
+msgstr ""
 
 msgid "Create a new child collection"
 msgstr ""
@@ -699,10 +709,8 @@ msgstr "已新建文章"
 msgid "Current time"
 msgstr "现在时间"
 
-#. ($c->stash->{site}->canonical)
-#. (site.canonical)
-msgid "Custom formats for %1"
-msgstr "%1的自定义格式"
+msgid "Custom formats"
+msgstr ""
 
 msgid "Custom home page"
 msgstr "自定义主页"
@@ -759,9 +767,6 @@ msgid ""
 "        term and the description."
 msgstr "描述列表使用两个半角冒号来分割词语和描述。"
 
-msgid "Desired URI"
-msgstr "想要的URI"
-
 msgid "Destination"
 msgstr "终点"
 
@@ -787,6 +792,9 @@ msgstr ""
 
 msgid "Disable /mirror/ URL for anonymous users"
 msgstr "为匿名用户禁用 /mirror/ URL"
+
+msgid "Display only, this goes into the title page"
+msgstr ""
 
 msgid "Display the latest entries on special pages"
 msgstr ""
@@ -825,6 +833,12 @@ msgid "Double bars"
 msgstr "双杠"
 
 msgid "Download"
+msgstr ""
+
+msgid "Download Backup"
+msgstr ""
+
+msgid "Download Current Catalog CSV"
 msgstr ""
 
 msgid "Downloads"
@@ -889,9 +903,6 @@ msgstr "编辑用户%1"
 
 msgid "Editing"
 msgstr "编辑中"
-
-msgid "Effect"
-msgstr ""
 
 msgid "Email"
 msgstr "邮件"
@@ -974,12 +985,6 @@ msgstr "现存重定向"
 msgid "Expected pages"
 msgstr "预计页数"
 
-msgid "Exposed to OAI-PMH as shelf location code"
-msgstr ""
-
-msgid "Exposed to OAI-PMH as trade price"
-msgstr ""
-
 msgid "Failed"
 msgstr "失败"
 
@@ -991,6 +996,9 @@ msgstr "添加远程仓库%1失败"
 msgid "Failed to remove Remote repository %1"
 msgstr "移除远程仓库%1失败"
 
+msgid "Failure parsing your file"
+msgstr ""
+
 msgid "Federation"
 msgstr ""
 
@@ -998,6 +1006,9 @@ msgid "Feed enclosure method (OPDS and RSS)"
 msgstr ""
 
 msgid "Fetch"
+msgstr ""
+
+msgid "Field separator for multiple values"
 msgstr ""
 
 msgid "File"
@@ -1048,6 +1059,9 @@ msgstr "第一作者和第二作者"
 
 msgid "First Author, Second Author"
 msgstr "第一作者，第二作者"
+
+msgid "First Edition Date"
+msgstr ""
 
 msgid "First slide"
 msgstr "第一张幻灯片"
@@ -1113,8 +1127,8 @@ msgid ""
 msgstr ""
 "脚注不匹配：发现%1 脚注（%2）并在正文中发现%3 脚注引用（%4），忽略更改。"
 
-msgid "For texts from the internet use"
-msgstr "对于来自互联网的文本使用"
+msgid "For texts from the internet use: Retrieved on DATE from URL"
+msgstr ""
 
 msgid "For texts without a table of content, start text on the very first page"
 msgstr "对于没有目录的文本，请在第一页开始文本"
@@ -1157,14 +1171,11 @@ msgstr "全宽度，流性排版"
 msgid "General configuration"
 msgstr "一般配置"
 
-msgid "Generate Index"
+msgid "Generate Index Page"
 msgstr ""
 
 msgid "Generic (fits in A4 and Letter)"
 msgstr "通用（适合A4和信纸）"
-
-msgid "Get generated URI"
-msgstr ""
 
 msgid ""
 "Get the repository HTTPS URL, e.g. https://example.com/git/test and add it "
@@ -1236,6 +1247,12 @@ msgstr ""
 
 msgid "Here you can find a preview of the Beamer themes and color themes"
 msgstr "这里你能找到Beamer主题和色彩主题的预览"
+
+msgid ""
+"Here you can provide a spreadsheet with your bibliographical entries. We are "
+"going to create an entry for each record. First you need to set the field "
+"names. Empty fields will be ignored."
+msgstr ""
 
 msgid ""
 "Here you can save or load your templates. The text list\n"
@@ -1328,16 +1345,19 @@ msgstr ""
 "如果不是这样，请在https://github.com/melmothx/amusewiki/issues，开一个错误报"
 "告"
 
-#. ('ssl/' _ esite.canonical _ '/key.pem')
-#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
-#. ('ssl/' _ esite.canonical _ '/cert.pem')
-#. ('ssl/' _ esite.canonical _ '/chain.pem')
 #. ("ssl/' _ esite.canonical _ '/key.pem")
 #. ("ssl/' _ esite.canonical _ '/fullchain.pem")
 #. ("ssl/' _ esite.canonical _ '/cert.pem")
 #. ("ssl/' _ esite.canonical _ '/chain.pem")
+#. ('ssl/' _ esite.canonical _ '/key.pem')
+#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
+#. ('ssl/' _ esite.canonical _ '/cert.pem')
+#. ('ssl/' _ esite.canonical _ '/chain.pem')
 msgid "If not set %1 will be looked up from the application directory."
 msgstr "如果没有设置，%1将从应用程序目录中查找。"
+
+msgid "If not set, the author display is used instead."
+msgstr ""
 
 msgid ""
 "If present, hide the\n"
@@ -1417,10 +1437,11 @@ msgstr ""
 "如果你忘记了你的密码，你可以访问这个链接选择一个新的密码（点击它或在你的浏览"
 "器中复制和粘贴它）："
 
-msgid ""
-"If you have a file in .doc or .odt, you can easily convert it saving it as "
-"HTML"
-msgstr "如果你有一个.doc或.odt格式的文件，你可以很容易地将其转换为HTML格式"
+msgid "If you leave it blank, it will be automatically populated"
+msgstr ""
+
+msgid "If you need more fields, please see this page."
+msgstr ""
 
 msgid ""
 "If you request a rebuild when one is ongoing, you will\n"
@@ -1459,9 +1480,9 @@ msgid "Image dimensions %1 x %2 exceed limit of %3 x %4 pixels"
 msgstr "图片尺寸%1 × %2 超过%3 × %4像素的上限"
 
 msgid ""
-"Image uploading may be done on the next step, when you can\n"
-"        review and preview the upload."
-msgstr "图片上传可在下一步完成，此时你可以审查和预览上传。"
+"Image uploading and table formatting may be done on the next step, when you "
+"can review and preview the upload."
+msgstr ""
 
 msgid "Image url"
 msgstr "图片URL"
@@ -1472,8 +1493,14 @@ msgstr "图片"
 msgid "Import session"
 msgstr ""
 
+msgid "Import this sheet"
+msgstr ""
+
 msgid "Imposition schemas"
 msgstr "强制模式"
+
+msgid "In Creation Form"
+msgstr ""
 
 msgid "In both case you will get a reverse indentation."
 msgstr "在这两种情况下，你都会得到一个反向缩进。"
@@ -1483,8 +1510,8 @@ msgid ""
 "          footnote reference, if such footnote exists."
 msgstr "在文本中，方括号内的数字被解释为脚注参考，如果存在这种脚注。"
 
-#. (c.uri_for_action('/opds/start')
 #. (c.uri_for_action("/opds/start"))
+#. (c.uri_for_action('/opds/start')
 msgid ""
 "In this example, we use FBreader, but the procedure is\n"
 "  pretty much the same for all applications. All you have to do is to\n"
@@ -1501,6 +1528,9 @@ msgstr "行内元素"
 
 msgid "Insert the file into the body at the cursor position"
 msgstr "把文件插入到正文光标位置"
+
+msgid "Internal"
+msgstr ""
 
 msgid "Internal list of translations"
 msgstr "内部翻译列表"
@@ -1588,31 +1618,14 @@ msgstr "在你的工作前等待的："
 msgid "Just packs 2 consecutives logical pages on a physical one."
 msgstr "把两个连续的页面放在一个物理页面上。"
 
-msgid ""
-"Keep in mind that I’m cleaning the text and give it\n"
-"        back to you in the markup used on this site. It’s up to you to\n"
-"        check it and finally upload it. Some rarely used markup will\n"
-"        be lost in the process. Please check the preview on the next\n"
-"        step, where you can also insert images."
-msgstr ""
-"请记住，我正在清理文本，并将其以本网站使用的标记方式还给你。由你来检查并最终"
-"上传。在这个过程中，一些很少使用的标记将被丢失。请检查下一步的预览，在那里你"
-"也可以插入图片。"
-
 msgid "Keep in mind that some character may be missing in the required font."
 msgstr "请记住，在所需的字体中可能缺少一些字符。"
 
-msgid ""
-"Keep in mind that unusually\n"
-"        complex formatting will be stripped. Is it possible to add\n"
-"        tables and images only on the next step."
-msgstr "请记住，异常复杂的格式会被剥离。可以只在下一步添加表格和图片。"
-
-msgid "Label"
-msgstr ""
-
 msgid "Language"
 msgstr "语言"
+
+msgid "Language ISO code (two letters)"
+msgstr ""
 
 msgid "Language code of the document (2 or 3 letters). "
 msgstr "文档的语言码（2或3个字符）。"
@@ -1723,9 +1736,6 @@ msgstr "主要的规范化主机名，不含协议"
 msgid "Main font"
 msgstr "主要字体"
 
-msgid "Main text"
-msgstr "主要文本"
-
 msgid "Maintainer's FAQ"
 msgstr "维护者的最热门问题"
 
@@ -1744,9 +1754,6 @@ msgstr ""
 msgid "Manage categories"
 msgstr "管理类别"
 
-msgid "Manage category types"
-msgstr ""
-
 msgid "Margins: please choose a division factor or set width and height"
 msgstr ""
 
@@ -1761,6 +1768,12 @@ msgstr "上传的最大文件大小（Mb）"
 
 msgid "Message"
 msgstr "消息"
+
+msgid "Metadata definitions"
+msgstr ""
+
+msgid "Metadata only"
+msgstr ""
 
 #. (8)
 msgid "Minimum %1 characters"
@@ -1908,6 +1921,9 @@ msgstr "无"
 msgid "Not a periodical"
 msgstr ""
 
+msgid "Not exposed"
+msgstr ""
+
 #. ($c->loc('Save')
 msgid ""
 "Not finished yet! Please have a look at the text and then click on \"%1\" to "
@@ -1951,6 +1967,9 @@ msgstr ""
 
 msgid "Number of results to show on paginated pages (an integer)"
 msgstr "在分页页面上显示的结果数量（整数）。"
+
+msgid "OAI-PMH Field"
+msgstr ""
 
 msgid "OPDS"
 msgstr "OPDS"
@@ -2015,8 +2034,8 @@ msgstr "PDF图标"
 msgid "PDFs cannot be used in the body."
 msgstr "不能在正文中使用PDF，"
 
-#. ('#ATTACH')
 #. ("#ATTACH")
+#. ('#ATTACH')
 msgid "PDFs not listed in the %1 directive will be stored but ignored."
 msgstr "在%1指令中未列出的PDF将被储存并忽略。"
 
@@ -2120,6 +2139,10 @@ msgstr "将注释放在第一页的背面，像法律通知一样"
 msgid "Plain PDF"
 msgstr "简单PDF"
 
+#. (pending_url)
+msgid "Please approve, discard or edit it at %1"
+msgstr ""
+
 msgid ""
 "Please check your inbox, we tried to deliver a mail to the address you "
 "specified with a password reset link"
@@ -2199,14 +2222,6 @@ msgstr "如果您想就这一变化获得联系，请留下邮件"
 
 msgid "Please note that wrapping tags must be placed on a line by themselves."
 msgstr "请注意，包装标签必须单独放在一行中。"
-
-msgid ""
-"Please note that you may want to paste from a\n"
-"        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
-"        from word” button. This is supposed to preserve the markup."
-msgstr ""
-"请注意，你可能想使用「从Word粘贴」按钮从Word/OpenOffice/LibreOffice/HTML文档"
-"中粘贴。这应该可以保留标记。"
 
 msgid ""
 "Please note: without any prefix, protocol or hostname, just\n"
@@ -2418,6 +2433,9 @@ msgstr "重新检查"
 msgid "Record deleted!"
 msgstr ""
 
+msgid "Records trying to overwrite entries with a text body will be ignored."
+msgstr ""
+
 msgid "Redirections"
 msgstr "重定向"
 
@@ -2504,9 +2522,6 @@ msgstr "每页结果数："
 
 msgid "Resume session"
 msgstr ""
-
-msgid "Retrieved on DATE from URL"
-msgstr "于DATE从URL拾获"
 
 msgid "Retrieved on March 8, 2012 from"
 msgstr "于2012年3月8日拾获于"
@@ -2743,11 +2758,6 @@ msgstr "小型大写字母"
 msgid "So we can be sure we are not mailing passwords to random people"
 msgstr "这样我们可以确定我们没有把密码邮寄给随机的人"
 
-msgid ""
-"Some annotation codes are special and have side effects if you create them "
-"with these codes."
-msgstr ""
-
 msgid "Some fields are missing, all are required"
 msgstr "有些字段缺失，所有字段都是必须的"
 
@@ -2794,6 +2804,15 @@ msgid "Specify a whitespace-separated list of languages to activate it."
 msgstr "指定一个用空格分隔的语言列表来激活它。"
 
 msgid "Spine Width (mm)"
+msgstr ""
+
+msgid "Spreadsheet"
+msgstr ""
+
+msgid "Spreadsheet Import"
+msgstr ""
+
+msgid "Spreadsheet field"
 msgstr ""
 
 msgid "Stale editing"
@@ -2897,6 +2916,9 @@ msgstr "已测试的应用，顺序按照喜好"
 msgid "Text"
 msgstr ""
 
+msgid "Text body"
+msgstr ""
+
 msgid "Text body only (no title, no final pages)"
 msgstr ""
 
@@ -2940,6 +2962,12 @@ msgstr ""
 msgid "The changes will propagate automatically once you push."
 msgstr "一旦推送，变化会自动散布。"
 
+msgid ""
+"The default settings reflect the CSV we provide above, so you can do local "
+"changes on the CSV leaving the headers intact and upload it again to have "
+"the changes applied."
+msgstr ""
+
 #. ($uri)
 msgid "The description for %1 has been updated"
 msgstr "%1 的描述已更新"
@@ -2947,6 +2975,10 @@ msgstr "%1 的描述已更新"
 msgid ""
 "The differences between the list of footnotes and references is shown below."
 msgstr "脚注和参考文献清单之间的差异如下所示。"
+
+msgid ""
+"The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX"
+msgstr ""
 
 msgid "The file uploaded is not an HTML file!"
 msgstr "上传的文件不是一个HTML文件！"
@@ -3102,7 +3134,11 @@ msgstr "这个修订版正在被其它人编辑中！"
 msgid "This section will not produce a slide"
 msgstr "这一节不会生成幻灯片"
 
-msgid "This setting affects only the text creation form."
+#. (                            active_default => $self->multilanguage ? 1 : 0,                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string)
+msgid ""
+"This should be set if you want to generate translation relationships between "
+"texts. If you set the same ID (an arbitrary string) on two different texts, "
+"they will appear as the same text in different languages."
 msgstr ""
 
 msgid ""
@@ -3187,8 +3223,8 @@ msgstr "要快速格式化戏剧，请使用"
 msgid "To resume the editing you can visit the following URL"
 msgstr "要恢复编辑，你可以访问以下网址"
 
-#. (loc('Update')
 #. (loc("Update"))
+#. (loc('Update')
 msgid ""
 "To save or update the templates, you need first to save\n"
 "    the options with the \"%1\" button"
@@ -3295,11 +3331,11 @@ msgid ""
 "Unfortunately, the shared repository located at %1 appeared out of sync."
 msgstr "糟糕，位于%1的共享仓库出现了不同步的情况。"
 
-msgid "Unique ID for the text"
-msgstr "文本的唯一ID"
+msgid "Unique ID"
+msgstr ""
 
-#. ('my-uri-1')
 #. ("my-uri-1")
+#. ('my-uri-1')
 msgid ""
 "Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase "
 "characters and digits, optionally separated by a hyphen, e.g. %1"
@@ -3443,6 +3479,9 @@ msgstr "通常这是由高流量和坏运气造成的，它可以通过再次推
 msgid "Verbatim block"
 msgstr "逐字块"
 
+msgid "View all the details"
+msgstr ""
+
 msgid "View history"
 msgstr "显示历史"
 
@@ -3451,6 +3490,9 @@ msgstr "虚拟主机"
 
 msgid "Virtual hosts, one per line"
 msgstr "虚拟主机，每行一个"
+
+msgid "We accept only CSV, XLS or XLSX files"
+msgstr ""
 
 msgid "What links here"
 msgstr "什么地方链接到这里"
@@ -3589,8 +3631,19 @@ msgstr "你可以在%1创建一个对等体"
 msgid "You can do so answering a simple question."
 msgstr "回答一个简单的问题"
 
+msgid ""
+"You can paste from a Word/OpenOffice/LibreOffice/HTML document and the most "
+"relevant formatting will be preserved (bold, italics, headers)"
+msgstr ""
+
 msgid "You can tune them editing them here."
 msgstr "你可以在这里调整编辑它们。"
+
+msgid ""
+"You can upload only an HTML file. Any other format (.doc, .odt, .docx, etc.) "
+"needs to be converted to HTML first. You can do that easily with e.g. "
+"LibreOffice and upload the resulting .html file."
+msgstr ""
 
 msgid ""
 "You can use the following prefixes to search a word in a specific field, "
@@ -3701,10 +3754,10 @@ msgstr "任意"
 msgid "article"
 msgstr ""
 
-msgid "automatically generated if not present, using author and title"
-msgstr "若留空，将使用作者和标题自动生成"
-
 msgid "book"
+msgstr ""
+
+msgid "catalog_upload"
 msgstr ""
 
 msgid "code and monospace"
@@ -3746,9 +3799,6 @@ msgstr "从共 _MAX_ 项中筛选出"
 msgid "for code, monospaced"
 msgstr "代码用，使用单空格"
 
-msgid "for display"
-msgstr "显示"
-
 msgid "for poetry"
 msgstr "诗歌用"
 
@@ -3774,8 +3824,14 @@ msgstr "标注未解释"
 msgid "max %1 Mb"
 msgstr "最大 %1 Mb"
 
+msgid "metadata_only"
+msgstr ""
+
 msgid "minutes"
 msgstr "分钟"
+
+msgid "mirror"
+msgstr ""
 
 msgid "new-example-uri"
 msgstr "new-example-uri"
@@ -3806,6 +3862,12 @@ msgstr "处理中"
 
 msgid "published"
 msgstr "已发布"
+
+msgid "rebuild"
+msgstr ""
+
+msgid "reindex"
+msgstr ""
 
 msgid "revision"
 msgstr "版本"
@@ -3872,6 +3934,83 @@ msgid ""
 msgstr ""
 "「陈旧编辑」意味着版本已在编辑时被放弃，但它仍然存在，以防有人在编辑文本时继"
 "续使用它。"
+
+#~ msgid ""
+#~ "An URI is a string which uniquely identifies the text\n"
+#~ "      in the archive. In theory, it could be anything, but if you want\n"
+#~ "      to set it yourself, please stick with the convention: author\n"
+#~ "      name, title, language, eventual number for disambiguation, e.g.\n"
+#~ "      errico-malatesta-anarchy-2. Please note that this is normally\n"
+#~ "      not needed"
+#~ msgstr ""
+#~ "URI是资料库文章的唯一标识。理论上来说，它可以是任意的，但是如果你想要自己"
+#~ "设定的话，请按照以下的规范：作者名，标题，语言，最后用于去歧义的数字标识，"
+#~ "比如「errico-malatesta-anarchy-2」。请注意一般来说这是没必要的"
+
+#~ msgid "Category types for %1"
+#~ msgstr "%1的类别"
+
+#~ msgid "Create a new category type. Please use only lowercase ASCII letters"
+#~ msgstr "新建类别。请只用小写ASCII字符"
+
+#~ msgid "Custom formats for %1"
+#~ msgstr "%1的自定义格式"
+
+#~ msgid "Desired URI"
+#~ msgstr "想要的URI"
+
+#~ msgid "For texts from the internet use"
+#~ msgstr "对于来自互联网的文本使用"
+
+#~ msgid ""
+#~ "If you have a file in .doc or .odt, you can easily convert it saving it "
+#~ "as HTML"
+#~ msgstr "如果你有一个.doc或.odt格式的文件，你可以很容易地将其转换为HTML格式"
+
+#~ msgid ""
+#~ "Image uploading may be done on the next step, when you can\n"
+#~ "        review and preview the upload."
+#~ msgstr "图片上传可在下一步完成，此时你可以审查和预览上传。"
+
+#~ msgid ""
+#~ "Keep in mind that I’m cleaning the text and give it\n"
+#~ "        back to you in the markup used on this site. It’s up to you to\n"
+#~ "        check it and finally upload it. Some rarely used markup will\n"
+#~ "        be lost in the process. Please check the preview on the next\n"
+#~ "        step, where you can also insert images."
+#~ msgstr ""
+#~ "请记住，我正在清理文本，并将其以本网站使用的标记方式还给你。由你来检查并最"
+#~ "终上传。在这个过程中，一些很少使用的标记将被丢失。请检查下一步的预览，在那"
+#~ "里你也可以插入图片。"
+
+#~ msgid ""
+#~ "Keep in mind that unusually\n"
+#~ "        complex formatting will be stripped. Is it possible to add\n"
+#~ "        tables and images only on the next step."
+#~ msgstr "请记住，异常复杂的格式会被剥离。可以只在下一步添加表格和图片。"
+
+#~ msgid "Main text"
+#~ msgstr "主要文本"
+
+#~ msgid ""
+#~ "Please note that you may want to paste from a\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
+#~ "        from word” button. This is supposed to preserve the markup."
+#~ msgstr ""
+#~ "请注意，你可能想使用「从Word粘贴」按钮从Word/OpenOffice/LibreOffice/HTML文"
+#~ "档中粘贴。这应该可以保留标记。"
+
+#~ msgid "Retrieved on DATE from URL"
+#~ msgstr "于DATE从URL拾获"
+
+#~ msgid "Unique ID for the text"
+#~ msgstr "文本的唯一ID"
+
+#~ msgid "automatically generated if not present, using author and title"
+#~ msgstr "若留空，将使用作者和标题自动生成"
+
+#~ msgid "for display"
+#~ msgstr "显示"
 
 #~ msgid "Sources"
 #~ msgstr "源文件"

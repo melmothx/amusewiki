@@ -98,6 +98,10 @@ msgstr ""
 "διαχωρισμένα με κενό, π.χ. \"http://test.me Test site\""
 
 #. (location)
+msgid "A new bibliographical entry has been created at %1"
+msgstr ""
+
+#. (location)
 msgid "A new text has been created at %1"
 msgstr "Δημιουργήθηκε ένα νέο κείμενο στο %1"
 
@@ -195,6 +199,9 @@ msgstr ""
 msgid "Added %1 sources."
 msgstr ""
 
+msgid "Additional Notes"
+msgstr ""
+
 msgid ""
 "Additional information (full date, original title, translators, credits, "
 "etc)."
@@ -205,8 +212,8 @@ msgstr ""
 msgid "Additional nginx configuration"
 msgstr ""
 
-#. (c.uri_for_action('/console/unpublished')
 #. (c.uri_for_action("/console/unpublished").path)
+#. (c.uri_for_action('/console/unpublished')
 msgid ""
 "After the approval of the\n"
 "  change, it will appear under %1. There is a big red\n"
@@ -284,22 +291,8 @@ msgstr ""
 msgid "Alternate Text"
 msgstr ""
 
-msgid ""
-"An URI is a string which uniquely identifies the text\n"
-"      in the archive. In theory, it could be anything, but if you want\n"
-"      to set it yourself, please stick with the convention: author\n"
-"      name, title, language, eventual number for disambiguation, e.g.\n"
-"      errico-malatesta-anarchy-2. Please note that this is normally\n"
-"      not needed"
+msgid "Annotation"
 msgstr ""
-"Το URI είναι μια ακολουθία χαρακτήρων που \n"
-"ταυτοποιεί μοναδικά το κείμενο στο αρχείο. \n"
-"Θεωρητικά, μπορεί να είναι οτιδήποτε,\n"
-"αλλά αν θέλετε να το ορίσετε εσείς, \n"
-"παρακαλούμε να τηρήσετε τη σύμβαση:\n"
-"όνομα συγγραφέα, τίτλος. γλώσσα, ενδεχόμενος αριθμός για αποσαφήνιση, \n"
-"π.χ. ερρίκο-μαλατέστα-αναρχία-2. \n"
-"Να σημειωθεί πως αυτό φυσιολογικά δεν είναι απαραίτητο"
 
 msgid "Annotations"
 msgstr ""
@@ -308,10 +301,6 @@ msgid ""
 "Annotations are text metadata which are not included in the muse file. "
 "Examples could be: prices, catalog numbers, shelf location, working copies "
 "of large binary files, internal comments."
-msgstr ""
-
-#. ($site->canonical)
-msgid "Annotations for %1"
 msgstr ""
 
 msgid "Annotations, collections, aggregations"
@@ -359,11 +348,17 @@ msgstr "Επισύναψη"
 msgid "Attached images"
 msgstr "Συνημμένες εικόνες"
 
+msgid "Attachment"
+msgstr ""
+
 msgid "Attachments"
 msgstr "Συνημμένα"
 
 msgid "Author"
 msgstr "Συγγραφέας"
+
+msgid "Author (as displayed)"
+msgstr ""
 
 msgid "Author and title. If one side document: title."
 msgstr "Συγγραφέας και τίτλος. Εάν το έγγραφο είναι μονόπλευρο: τίτλος."
@@ -424,6 +419,9 @@ msgid "Beside topics and authors you can add more categories here"
 msgstr ""
 "Πέρα από θέματα και συγγραφείς μπορείτε να προσθέσετε περισσότερες "
 "κατηγορίες εδώ"
+
+msgid "Bibliographical entry only, no text"
+msgstr ""
 
 msgid "Binding correction in millimeters (additional inner margin)"
 msgstr "Διόρθωση βιβλιοδεσίας σε χιλιοστά (πρόσθετο εσωτερικό περιθώριο)"
@@ -514,16 +512,20 @@ msgstr "Ακύρωση"
 msgid "Canonical name"
 msgstr "Κανονικό όνομα"
 
+msgid "Catalog Spreadsheets"
+msgstr ""
+
 msgid "Categories"
 msgstr "Κατηγορίες"
 
-msgid "Category editing is disabled (autoimport file present)"
+msgid "Categories compose the headers of the muse file."
 msgstr ""
 
-#. ($site->canonical)
-#. (site.canonical)
-msgid "Category types for %1"
-msgstr "Τύποι κατηγορίας για %1"
+msgid "Category"
+msgstr ""
+
+msgid "Category editing is disabled (autoimport file present)"
+msgstr ""
 
 msgid "Center all the sectioning titles."
 msgstr "Κεντράρισμα όλων των τίτλων των ενοτήτων."
@@ -666,6 +668,9 @@ msgstr "Η αυτόματη δημιουργία URI δεν ήταν δυνατ�
 msgid "Couldn't build that"
 msgstr "Το χτίσιμο δεν ήταν δυνατό"
 
+msgid "Cover"
+msgstr ""
+
 msgid "Cover Height (mm)"
 msgstr ""
 
@@ -690,9 +695,8 @@ msgstr ""
 msgid "Create a new annotation."
 msgstr ""
 
-msgid "Create a new category type. Please use only lowercase ASCII letters"
+msgid "Create a new category"
 msgstr ""
-"Δημιουργία νέου τύπου κατηγορίας. Χρησιμοποίησε μόνο μικρούς ASCII χαρακτήρες"
 
 msgid "Create a new child collection"
 msgstr ""
@@ -749,10 +753,8 @@ msgstr "Δημιουργήθηκε νέο κείμενο"
 msgid "Current time"
 msgstr "Τρέχουσα ώρα"
 
-#. ($c->stash->{site}->canonical)
-#. (site.canonical)
-msgid "Custom formats for %1"
-msgstr "Ειδικές μορφές για %1"
+msgid "Custom formats"
+msgstr ""
 
 msgid "Custom home page"
 msgstr "Ειδική αρχική σελίδα"
@@ -811,9 +813,6 @@ msgstr ""
 "Οι λίστες περιγραφής χρησιμοποιούν διπλή άνω και κάτω τελεία\n"
 "για τον διαχωρισμό του όρου και της περιγραφής."
 
-msgid "Desired URI"
-msgstr "Επιθυμητό URI"
-
 msgid "Destination"
 msgstr "Προορισμός"
 
@@ -840,6 +839,9 @@ msgstr ""
 
 msgid "Disable /mirror/ URL for anonymous users"
 msgstr "Απενεργοποίηση του /mirror/ URL για ανώνυμους χρήστες"
+
+msgid "Display only, this goes into the title page"
+msgstr ""
 
 msgid "Display the latest entries on special pages"
 msgstr ""
@@ -878,6 +880,12 @@ msgid "Double bars"
 msgstr "Διπλές μπάρες"
 
 msgid "Download"
+msgstr ""
+
+msgid "Download Backup"
+msgstr ""
+
+msgid "Download Current Catalog CSV"
 msgstr ""
 
 msgid "Downloads"
@@ -946,9 +954,6 @@ msgstr "Επεξεργασία χρήστη %1"
 
 msgid "Editing"
 msgstr "Επεξεργασία"
-
-msgid "Effect"
-msgstr ""
 
 msgid "Email"
 msgstr "Email"
@@ -1039,12 +1044,6 @@ msgstr "Υπάρχουσες ανακατευθύνσεις"
 msgid "Expected pages"
 msgstr "Αναμενόμενες σελίδες"
 
-msgid "Exposed to OAI-PMH as shelf location code"
-msgstr ""
-
-msgid "Exposed to OAI-PMH as trade price"
-msgstr ""
-
 msgid "Failed"
 msgstr "Απέτυχε"
 
@@ -1056,6 +1055,9 @@ msgstr "Αποτυχία στην προσθήκη απομακρυσμένου 
 msgid "Failed to remove Remote repository %1"
 msgstr "Αποτυχία στην αφαίρεση απομακρυσμένου αποθετηρίου %1"
 
+msgid "Failure parsing your file"
+msgstr ""
+
 msgid "Federation"
 msgstr ""
 
@@ -1063,6 +1065,9 @@ msgid "Feed enclosure method (OPDS and RSS)"
 msgstr ""
 
 msgid "Fetch"
+msgstr ""
+
+msgid "Field separator for multiple values"
 msgstr ""
 
 msgid "File"
@@ -1115,6 +1120,9 @@ msgstr "Πρώτος Συγγραφέας και Δεύτερος Συγγραφ
 
 msgid "First Author, Second Author"
 msgstr "Πρώτος Συγγραφέας, Δεύτερος Συγγραφέας"
+
+msgid "First Edition Date"
+msgstr ""
 
 msgid "First slide"
 msgstr "Πρώτο σλάιντ"
@@ -1183,8 +1191,8 @@ msgstr ""
 "Αναντιστοιχία υποσημειώσεων: βρέθηκαν %1 υποσημειώσεις (%2) και βρέθηκαν %3 "
 "αναφορές υποσημειώσεων στο σώμα (%4), αγνοώντας τις αλλαγές."
 
-msgid "For texts from the internet use"
-msgstr "Για κείμενα από το διαδίκτυο χρησιμοποιήστε"
+msgid "For texts from the internet use: Retrieved on DATE from URL"
+msgstr ""
 
 msgid "For texts without a table of content, start text on the very first page"
 msgstr ""
@@ -1232,14 +1240,11 @@ msgstr ""
 msgid "General configuration"
 msgstr "Γενική ρύθμιση παραμέτρων"
 
-msgid "Generate Index"
+msgid "Generate Index Page"
 msgstr ""
 
 msgid "Generic (fits in A4 and Letter)"
 msgstr "Γενικό (ταιριάζει με A4 και Letter)"
-
-msgid "Get generated URI"
-msgstr ""
 
 msgid ""
 "Get the repository HTTPS URL, e.g. https://example.com/git/test and add it "
@@ -1320,6 +1325,12 @@ msgstr ""
 msgid "Here you can find a preview of the Beamer themes and color themes"
 msgstr ""
 "Εδώ μπορείς να βρεις μια προεπισκόπηση θεμάτων Beamer και χρωματικών θεμάτων"
+
+msgid ""
+"Here you can provide a spreadsheet with your bibliographical entries. We are "
+"going to create an entry for each record. First you need to set the field "
+"names. Empty fields will be ignored."
+msgstr ""
 
 msgid ""
 "Here you can save or load your templates. The text list\n"
@@ -1422,16 +1433,19 @@ msgstr ""
 "Αν δεν συμβαίνει αυτό, άνοιξε μια αναφορά σφάλματος στη διεύθυνση https://"
 "github.com/melmothx/amusewiki/issues"
 
-#. ('ssl/' _ esite.canonical _ '/key.pem')
-#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
-#. ('ssl/' _ esite.canonical _ '/cert.pem')
-#. ('ssl/' _ esite.canonical _ '/chain.pem')
 #. ("ssl/' _ esite.canonical _ '/key.pem")
 #. ("ssl/' _ esite.canonical _ '/fullchain.pem")
 #. ("ssl/' _ esite.canonical _ '/cert.pem")
 #. ("ssl/' _ esite.canonical _ '/chain.pem")
+#. ('ssl/' _ esite.canonical _ '/key.pem')
+#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
+#. ('ssl/' _ esite.canonical _ '/cert.pem')
+#. ('ssl/' _ esite.canonical _ '/chain.pem')
 msgid "If not set %1 will be looked up from the application directory."
 msgstr "Αν δεν οριστεί, το %1 θα αναζητηθεί από τον κατάλογο της εφαρμογής."
+
+msgid "If not set, the author display is used instead."
+msgstr ""
 
 msgid ""
 "If present, hide the\n"
@@ -1530,12 +1544,11 @@ msgstr ""
 "αυτόν τον σύνδεσμο (κάντε κλικ σε αυτόν ή αντιγράψτε και επικολλήστε τον στο "
 "πρόγραμμα περιήγησής σας):"
 
-msgid ""
-"If you have a file in .doc or .odt, you can easily convert it saving it as "
-"HTML"
+msgid "If you leave it blank, it will be automatically populated"
 msgstr ""
-"Εάν έχετε ένα αρχείο σε .doc ή .odt, μπορείτε εύκολα να το μετατρέψετε και "
-"να το αποθηκεύσετε ως HTML"
+
+msgid "If you need more fields, please see this page."
+msgstr ""
 
 msgid ""
 "If you request a rebuild when one is ongoing, you will\n"
@@ -1587,11 +1600,9 @@ msgstr ""
 "Οι διαστάσεις της εικόνας %1 x %2 υπερβαίνουν το όριο των %3 x %4 pixels"
 
 msgid ""
-"Image uploading may be done on the next step, when you can\n"
-"        review and preview the upload."
+"Image uploading and table formatting may be done on the next step, when you "
+"can review and preview the upload."
 msgstr ""
-"Το ανέβασμα εικόνας μπορεί να γίνει στο επόμενο βήμα, όταν θα μπορείς να\n"
-"        επανεξετάσεις και να κάνεις προεπισκόπηση του ανεβάσματος."
 
 msgid "Image url"
 msgstr "Url εικόνας"
@@ -1602,8 +1613,14 @@ msgstr "Εικόνες"
 msgid "Import session"
 msgstr ""
 
+msgid "Import this sheet"
+msgstr ""
+
 msgid "Imposition schemas"
 msgstr "Σχήματα διάταξης"
+
+msgid "In Creation Form"
+msgstr ""
 
 msgid "In both case you will get a reverse indentation."
 msgstr "Και στις δύο περιπτώσεις θα έχετε μια αντίστροφη εσοχή."
@@ -1615,8 +1632,8 @@ msgstr ""
 "Στο κείμενο, ένας αριθμός μέσα σε αγκύλες ερμηνεύεται ως\n"
 "          αναφορά σε υποσημείωση, εάν υπάρχει τέτοια υποσημείωση."
 
-#. (c.uri_for_action('/opds/start')
 #. (c.uri_for_action("/opds/start"))
+#. (c.uri_for_action('/opds/start')
 msgid ""
 "In this example, we use FBreader, but the procedure is\n"
 "  pretty much the same for all applications. All you have to do is to\n"
@@ -1635,6 +1652,9 @@ msgstr "Ενσωματωμένα στοιχεία"
 
 msgid "Insert the file into the body at the cursor position"
 msgstr "Εισαγωγή του αρχείου στη θέση του κέρσορα"
+
+msgid "Internal"
+msgstr ""
 
 msgid "Internal list of translations"
 msgstr "Εσωτερικός κατάλογος μεταφράσεων"
@@ -1736,41 +1756,16 @@ msgstr "Εργασίες σε αναμονή πριν τη δική σου:"
 msgid "Just packs 2 consecutives logical pages on a physical one."
 msgstr "Απλά συσκευάζει 2 διαδοχικές λογικές σελίδες σε μια φυσική σελίδα."
 
-msgid ""
-"Keep in mind that I’m cleaning the text and give it\n"
-"        back to you in the markup used on this site. It’s up to you to\n"
-"        check it and finally upload it. Some rarely used markup will\n"
-"        be lost in the process. Please check the preview on the next\n"
-"        step, where you can also insert images."
-msgstr ""
-"Λάβε υπόψη ότι καθαρίζω το κείμενο και το δίνω\n"
-"        πίσω σε εσένα στη διαμόρφωση markup που χρησιμοποιείται σε αυτόν τον "
-"ιστότοπο. Είναι στο χέρι σου να\n"
-"        το ελέγξεις και τελικά να το ανεβάσεις. Κάποια σπάνια "
-"χρησιμοποιούμενα markup θα\n"
-"        χαθούν κατά τη διαδικασία. Παρακαλώ έλεγξε την προεπισκόπηση στο "
-"επόμενο\n"
-"        βήμα, όπου μπορείς επίσης να εισάγεις εικόνες."
-
 msgid "Keep in mind that some character may be missing in the required font."
 msgstr ""
 "Λάβετε υπόψη ότι κάποιος χαρακτήρας μπορεί να λείπει από την απαιτούμενη "
 "γραμματοσειρά."
 
-msgid ""
-"Keep in mind that unusually\n"
-"        complex formatting will be stripped. Is it possible to add\n"
-"        tables and images only on the next step."
-msgstr ""
-"Λάβε υπόψη ότι η ασυνήθιστα\n"
-"        πολύπλοκη μορφοποίηση θα αφαιρεθεί. Η προσθήκη πινάκων και εικόνων\n"
-"        μπορεί να γίνει μόνο στο επόμενο βήμα."
-
-msgid "Label"
-msgstr ""
-
 msgid "Language"
 msgstr "Γλώσσα"
+
+msgid "Language ISO code (two letters)"
+msgstr ""
 
 msgid "Language code of the document (2 or 3 letters). "
 msgstr "Κωδικός γλώσσας του εγγράφου (2 ή 3 γράμματα). "
@@ -1881,9 +1876,6 @@ msgstr "Κύριο κανονικό όνομα κεντρικού υπολογι
 msgid "Main font"
 msgstr "Κύρια γραμματοσειρά"
 
-msgid "Main text"
-msgstr "Κύριο κείμενο"
-
 msgid "Maintainer's FAQ"
 msgstr "Συχνές ερωτήσεις του συντηρητή"
 
@@ -1902,9 +1894,6 @@ msgstr ""
 msgid "Manage categories"
 msgstr "Διαχείριση κατηγοριών"
 
-msgid "Manage category types"
-msgstr ""
-
 msgid "Margins: please choose a division factor or set width and height"
 msgstr ""
 
@@ -1921,6 +1910,12 @@ msgstr "Μέγιστο μέγεθος για μεταφορτώσεις σε Mb"
 
 msgid "Message"
 msgstr "Μήνυμα"
+
+msgid "Metadata definitions"
+msgstr ""
+
+msgid "Metadata only"
+msgstr ""
 
 #. (8)
 msgid "Minimum %1 characters"
@@ -2072,6 +2067,9 @@ msgstr "Κανένα"
 msgid "Not a periodical"
 msgstr ""
 
+msgid "Not exposed"
+msgstr ""
+
 #. ($c->loc('Save')
 msgid ""
 "Not finished yet! Please have a look at the text and then click on \"%1\" to "
@@ -2123,6 +2121,9 @@ msgid "Number of results to show on paginated pages (an integer)"
 msgstr ""
 "Αριθμός αποτελεσμάτων που θα εμφανίζονται στις σελιδωτές σελίδες (ακέραιος "
 "αριθμός)"
+
+msgid "OAI-PMH Field"
+msgstr ""
 
 msgid "OPDS"
 msgstr "OPDS"
@@ -2193,8 +2194,8 @@ msgstr "PDF logo"
 msgid "PDFs cannot be used in the body."
 msgstr "Τα PDF δεν μπορούν να χρησιμοποιηθούν στο σώμα."
 
-#. ('#ATTACH')
 #. ("#ATTACH")
+#. ('#ATTACH')
 msgid "PDFs not listed in the %1 directive will be stored but ignored."
 msgstr ""
 "Τα PDF που δεν αναφέρονται στην οδηγία %1 θα αποθηκευτούν αλλά θα αγνοηθούν."
@@ -2309,6 +2310,10 @@ msgstr ""
 msgid "Plain PDF"
 msgstr "Απλό PDF"
 
+#. (pending_url)
+msgid "Please approve, discard or edit it at %1"
+msgstr ""
+
 msgid ""
 "Please check your inbox, we tried to deliver a mail to the address you "
 "specified with a password reset link"
@@ -2406,16 +2411,6 @@ msgid "Please note that wrapping tags must be placed on a line by themselves."
 msgstr ""
 "Λάβετε υπόψη ότι οι ετικέτες περιτύλιξης πρέπει να τοποθετούνται σε μια "
 "γραμμή μόνες τους."
-
-msgid ""
-"Please note that you may want to paste from a\n"
-"        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
-"        from word” button. This is supposed to preserve the markup."
-msgstr ""
-"Σημειώστε ότι μπορεί να θέλετε να κάνετε επικόλληση από ένα\n"
-"        Word/OpenOffice/LibreOffice/HTML χρησιμοποιώντας την επιλογή "
-"\"επικόλληση\".\n"
-"        από το word\". Αυτό υποτίθεται ότι διατηρεί τη σήμανση."
 
 msgid ""
 "Please note: without any prefix, protocol or hostname, just\n"
@@ -2653,6 +2648,9 @@ msgstr "Επανέλεγχος"
 msgid "Record deleted!"
 msgstr ""
 
+msgid "Records trying to overwrite entries with a text body will be ignored."
+msgstr ""
+
 msgid "Redirections"
 msgstr "Επανακατευθύνσεις"
 
@@ -2739,9 +2737,6 @@ msgstr "Αποτελέσματα ανά σελίδα:"
 
 msgid "Resume session"
 msgstr ""
-
-msgid "Retrieved on DATE from URL"
-msgstr "Ανακτήθηκε στις ΗΜΕΡΟΜΗΝΙΑ από URL"
 
 msgid "Retrieved on March 8, 2012 from"
 msgstr "Ανακτήθηκε στις 8 Μαρτίου 2012 από"
@@ -2980,11 +2975,6 @@ msgstr ""
 "Έτσι μπορούμε να είμαστε σίγουροι ότι δεν στέλνουμε κωδικούς πρόσβασης σε "
 "τυχαία άτομα"
 
-msgid ""
-"Some annotation codes are special and have side effects if you create them "
-"with these codes."
-msgstr ""
-
 msgid "Some fields are missing, all are required"
 msgstr "Ορισμένα πεδία λείπουν, όλα είναι υποχρεωτικά"
 
@@ -3035,6 +3025,15 @@ msgstr ""
 "ενεργοποιήσετε."
 
 msgid "Spine Width (mm)"
+msgstr ""
+
+msgid "Spreadsheet"
+msgstr ""
+
+msgid "Spreadsheet Import"
+msgstr ""
+
+msgid "Spreadsheet field"
 msgstr ""
 
 msgid "Stale editing"
@@ -3140,6 +3139,9 @@ msgstr "Δοκιμασμένες εφαρμογές, με αυτή τη σειρ
 msgid "Text"
 msgstr ""
 
+msgid "Text body"
+msgstr ""
+
 msgid "Text body only (no title, no final pages)"
 msgstr ""
 
@@ -3190,6 +3192,12 @@ msgstr ""
 msgid "The changes will propagate automatically once you push."
 msgstr "Οι αλλαγές θα διαδοθούν αυτόματα μόλις τις προωθήσετε."
 
+msgid ""
+"The default settings reflect the CSV we provide above, so you can do local "
+"changes on the CSV leaving the headers intact and upload it again to have "
+"the changes applied."
+msgstr ""
+
 #. ($uri)
 msgid "The description for %1 has been updated"
 msgstr "Η περιγραφή για %1 έχει ενημερωθεί"
@@ -3199,6 +3207,10 @@ msgid ""
 msgstr ""
 "Οι διαφορές μεταξύ του καταλόγου των υποσημειώσεων και των παραπομπών "
 "παρουσιάζονται παρακάτω."
+
+msgid ""
+"The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX"
+msgstr ""
 
 msgid "The file uploaded is not an HTML file!"
 msgstr "Το αρχείο που μεταφορτώθηκε δεν είναι αρχείο HTML!"
@@ -3381,7 +3393,11 @@ msgstr "Αυτή η διόρθωση βρίσκεται υπό επεξεργα�
 msgid "This section will not produce a slide"
 msgstr "Αυτό το τμήμα δεν θα παράγει μια διαφάνεια"
 
-msgid "This setting affects only the text creation form."
+#. (                            active_default => $self->multilanguage ? 1 : 0,                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string)
+msgid ""
+"This should be set if you want to generate translation relationships between "
+"texts. If you set the same ID (an arbitrary string) on two different texts, "
+"they will appear as the same text in different languages."
 msgstr ""
 
 msgid ""
@@ -3475,8 +3491,8 @@ msgstr ""
 "Για να συνεχίσετε την επεξεργασία μπορείτε να επισκεφθείτε την ακόλουθη "
 "διεύθυνση URL"
 
-#. (loc('Update')
 #. (loc("Update"))
+#. (loc('Update')
 msgid ""
 "To save or update the templates, you need first to save\n"
 "    the options with the \"%1\" button"
@@ -3596,11 +3612,11 @@ msgstr ""
 "Δυστυχώς, το κοινόχρηστο αποθετήριο που βρίσκεται στη διεύθυνση %1 "
 "εμφανίστηκε εκτός συγχρονισμού."
 
-msgid "Unique ID for the text"
-msgstr "Μοναδικό αναγνωριστικό για το κείμενο"
+msgid "Unique ID"
+msgstr ""
 
-#. ('my-uri-1')
 #. ("my-uri-1")
+#. ('my-uri-1')
 msgid ""
 "Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase "
 "characters and digits, optionally separated by a hyphen, e.g. %1"
@@ -3760,6 +3776,9 @@ msgstr ""
 msgid "Verbatim block"
 msgstr ""
 
+msgid "View all the details"
+msgstr ""
+
 msgid "View history"
 msgstr "Προβολή ιστορικού"
 
@@ -3767,6 +3786,9 @@ msgid "Virtual hosts"
 msgstr ""
 
 msgid "Virtual hosts, one per line"
+msgstr ""
+
+msgid "We accept only CSV, XLS or XLSX files"
 msgstr ""
 
 msgid "What links here"
@@ -3936,8 +3958,19 @@ msgstr "Μπορείτε να δημιουργήσετε έναν ομότιμο
 msgid "You can do so answering a simple question."
 msgstr "Μπορείτε να το κάνετε απαντώντας σε μια απλή ερώτηση."
 
+msgid ""
+"You can paste from a Word/OpenOffice/LibreOffice/HTML document and the most "
+"relevant formatting will be preserved (bold, italics, headers)"
+msgstr ""
+
 msgid "You can tune them editing them here."
 msgstr "Μπορείτε να τα συντονίσετε με την επεξεργασία τους εδώ."
+
+msgid ""
+"You can upload only an HTML file. Any other format (.doc, .odt, .docx, etc.) "
+"needs to be converted to HTML first. You can do that easily with e.g. "
+"LibreOffice and upload the resulting .html file."
+msgstr ""
 
 msgid ""
 "You can use the following prefixes to search a word in a specific field, "
@@ -4058,12 +4091,10 @@ msgstr "οποιοδήποτε"
 msgid "article"
 msgstr ""
 
-msgid "automatically generated if not present, using author and title"
-msgstr ""
-"δημιουργείται αυτόματα εάν δεν υπάρχει, χρησιμοποιώντας τον συγγραφέα και "
-"τον τίτλο"
-
 msgid "book"
+msgstr ""
+
+msgid "catalog_upload"
 msgstr ""
 
 msgid "code and monospace"
@@ -4105,9 +4136,6 @@ msgstr ""
 msgid "for code, monospaced"
 msgstr ""
 
-msgid "for display"
-msgstr "προς προβολή"
-
 msgid "for poetry"
 msgstr "για ποίηση"
 
@@ -4135,8 +4163,14 @@ msgstr "το markup *δεν* ερμηνεύτηκε"
 msgid "max %1 Mb"
 msgstr "μέγιστο %1 Mb"
 
+msgid "metadata_only"
+msgstr ""
+
 msgid "minutes"
 msgstr "λεπτά"
+
+msgid "mirror"
+msgstr ""
 
 msgid "new-example-uri"
 msgstr "νέο-παράδειγμα-uri"
@@ -4167,6 +4201,12 @@ msgstr "επεξεργασία"
 
 msgid "published"
 msgstr "δημοσιευμένο"
+
+msgid "rebuild"
+msgstr ""
+
+msgid "reindex"
+msgstr ""
 
 msgid "revision"
 msgstr "διόρθωση"
@@ -4235,6 +4275,107 @@ msgstr ""
 "    κατά τη διάρκεια της επεξεργασίας, αλλά είναι ακόμα εκεί, σε περίπτωση "
 "που κάποιο άτομο θέλει να\n"
 "    την ανακτήσει κατά την επεξεργασία ενός κειμένου."
+
+#~ msgid ""
+#~ "An URI is a string which uniquely identifies the text\n"
+#~ "      in the archive. In theory, it could be anything, but if you want\n"
+#~ "      to set it yourself, please stick with the convention: author\n"
+#~ "      name, title, language, eventual number for disambiguation, e.g.\n"
+#~ "      errico-malatesta-anarchy-2. Please note that this is normally\n"
+#~ "      not needed"
+#~ msgstr ""
+#~ "Το URI είναι μια ακολουθία χαρακτήρων που \n"
+#~ "ταυτοποιεί μοναδικά το κείμενο στο αρχείο. \n"
+#~ "Θεωρητικά, μπορεί να είναι οτιδήποτε,\n"
+#~ "αλλά αν θέλετε να το ορίσετε εσείς, \n"
+#~ "παρακαλούμε να τηρήσετε τη σύμβαση:\n"
+#~ "όνομα συγγραφέα, τίτλος. γλώσσα, ενδεχόμενος αριθμός για αποσαφήνιση, \n"
+#~ "π.χ. ερρίκο-μαλατέστα-αναρχία-2. \n"
+#~ "Να σημειωθεί πως αυτό φυσιολογικά δεν είναι απαραίτητο"
+
+#~ msgid "Category types for %1"
+#~ msgstr "Τύποι κατηγορίας για %1"
+
+#~ msgid "Create a new category type. Please use only lowercase ASCII letters"
+#~ msgstr ""
+#~ "Δημιουργία νέου τύπου κατηγορίας. Χρησιμοποίησε μόνο μικρούς ASCII "
+#~ "χαρακτήρες"
+
+#~ msgid "Custom formats for %1"
+#~ msgstr "Ειδικές μορφές για %1"
+
+#~ msgid "Desired URI"
+#~ msgstr "Επιθυμητό URI"
+
+#~ msgid "For texts from the internet use"
+#~ msgstr "Για κείμενα από το διαδίκτυο χρησιμοποιήστε"
+
+#~ msgid ""
+#~ "If you have a file in .doc or .odt, you can easily convert it saving it "
+#~ "as HTML"
+#~ msgstr ""
+#~ "Εάν έχετε ένα αρχείο σε .doc ή .odt, μπορείτε εύκολα να το μετατρέψετε "
+#~ "και να το αποθηκεύσετε ως HTML"
+
+#~ msgid ""
+#~ "Image uploading may be done on the next step, when you can\n"
+#~ "        review and preview the upload."
+#~ msgstr ""
+#~ "Το ανέβασμα εικόνας μπορεί να γίνει στο επόμενο βήμα, όταν θα μπορείς να\n"
+#~ "        επανεξετάσεις και να κάνεις προεπισκόπηση του ανεβάσματος."
+
+#~ msgid ""
+#~ "Keep in mind that I’m cleaning the text and give it\n"
+#~ "        back to you in the markup used on this site. It’s up to you to\n"
+#~ "        check it and finally upload it. Some rarely used markup will\n"
+#~ "        be lost in the process. Please check the preview on the next\n"
+#~ "        step, where you can also insert images."
+#~ msgstr ""
+#~ "Λάβε υπόψη ότι καθαρίζω το κείμενο και το δίνω\n"
+#~ "        πίσω σε εσένα στη διαμόρφωση markup που χρησιμοποιείται σε αυτόν "
+#~ "τον ιστότοπο. Είναι στο χέρι σου να\n"
+#~ "        το ελέγξεις και τελικά να το ανεβάσεις. Κάποια σπάνια "
+#~ "χρησιμοποιούμενα markup θα\n"
+#~ "        χαθούν κατά τη διαδικασία. Παρακαλώ έλεγξε την προεπισκόπηση στο "
+#~ "επόμενο\n"
+#~ "        βήμα, όπου μπορείς επίσης να εισάγεις εικόνες."
+
+#~ msgid ""
+#~ "Keep in mind that unusually\n"
+#~ "        complex formatting will be stripped. Is it possible to add\n"
+#~ "        tables and images only on the next step."
+#~ msgstr ""
+#~ "Λάβε υπόψη ότι η ασυνήθιστα\n"
+#~ "        πολύπλοκη μορφοποίηση θα αφαιρεθεί. Η προσθήκη πινάκων και "
+#~ "εικόνων\n"
+#~ "        μπορεί να γίνει μόνο στο επόμενο βήμα."
+
+#~ msgid "Main text"
+#~ msgstr "Κύριο κείμενο"
+
+#~ msgid ""
+#~ "Please note that you may want to paste from a\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
+#~ "        from word” button. This is supposed to preserve the markup."
+#~ msgstr ""
+#~ "Σημειώστε ότι μπορεί να θέλετε να κάνετε επικόλληση από ένα\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML χρησιμοποιώντας την επιλογή "
+#~ "\"επικόλληση\".\n"
+#~ "        από το word\". Αυτό υποτίθεται ότι διατηρεί τη σήμανση."
+
+#~ msgid "Retrieved on DATE from URL"
+#~ msgstr "Ανακτήθηκε στις ΗΜΕΡΟΜΗΝΙΑ από URL"
+
+#~ msgid "Unique ID for the text"
+#~ msgstr "Μοναδικό αναγνωριστικό για το κείμενο"
+
+#~ msgid "automatically generated if not present, using author and title"
+#~ msgstr ""
+#~ "δημιουργείται αυτόματα εάν δεν υπάρχει, χρησιμοποιώντας τον συγγραφέα και "
+#~ "τον τίτλο"
+
+#~ msgid "for display"
+#~ msgstr "προς προβολή"
 
 #~ msgid "Sources"
 #~ msgstr "Πηγές"

@@ -91,6 +91,10 @@ msgstr ""
 "            oddělený mezerou, např. \"http://test.me Testovací stránka\""
 
 #. (location)
+msgid "A new bibliographical entry has been created at %1"
+msgstr ""
+
+#. (location)
 msgid "A new text has been created at %1"
 msgstr "Nový text byl vytvořen v %1"
 
@@ -186,6 +190,9 @@ msgstr ""
 msgid "Added %1 sources."
 msgstr ""
 
+msgid "Additional Notes"
+msgstr ""
+
 msgid ""
 "Additional information (full date, original title, translators, credits, "
 "etc)."
@@ -196,8 +203,8 @@ msgstr ""
 msgid "Additional nginx configuration"
 msgstr "Další konfigurace programu nginx"
 
-#. (c.uri_for_action('/console/unpublished')
 #. (c.uri_for_action("/console/unpublished").path)
+#. (c.uri_for_action('/console/unpublished')
 msgid ""
 "After the approval of the\n"
 "  change, it will appear under %1. There is a big red\n"
@@ -276,20 +283,8 @@ msgstr ""
 msgid "Alternate Text"
 msgstr ""
 
-msgid ""
-"An URI is a string which uniquely identifies the text\n"
-"      in the archive. In theory, it could be anything, but if you want\n"
-"      to set it yourself, please stick with the convention: author\n"
-"      name, title, language, eventual number for disambiguation, e.g.\n"
-"      errico-malatesta-anarchy-2. Please note that this is normally\n"
-"      not needed"
+msgid "Annotation"
 msgstr ""
-"URI je textový řetězec, který jednoznačně identifikuje text\n"
-"      v archivu. Teoreticky to může být cokoliv, ale pokud ho chceš\n"
-"      nastavit samostatně, prosím přidržuj se konvence: autorské\n"
-"      jméno, název, jazyk, případné číslo pro odlišení, např. \n"
-"      errico-malatesta-anarchy-2. Prosím ber na vědomí, že toto běžně\n"
-"      není potřeba"
 
 msgid "Annotations"
 msgstr ""
@@ -298,10 +293,6 @@ msgid ""
 "Annotations are text metadata which are not included in the muse file. "
 "Examples could be: prices, catalog numbers, shelf location, working copies "
 "of large binary files, internal comments."
-msgstr ""
-
-#. ($site->canonical)
-msgid "Annotations for %1"
 msgstr ""
 
 msgid "Annotations, collections, aggregations"
@@ -349,11 +340,17 @@ msgstr "Přilož"
 msgid "Attached images"
 msgstr "Přiložené obrázky"
 
+msgid "Attachment"
+msgstr ""
+
 msgid "Attachments"
 msgstr "Přílohy"
 
 msgid "Author"
 msgstr "Autor"
+
+msgid "Author (as displayed)"
+msgstr ""
 
 msgid "Author and title. If one side document: title."
 msgstr "Autor a název. Pokud jedna strana dokumentu: název."
@@ -412,6 +409,9 @@ msgstr "Motiv pro Beameru"
 
 msgid "Beside topics and authors you can add more categories here"
 msgstr "Krom témat a autorů můžeš přidat více kategorií zde"
+
+msgid "Bibliographical entry only, no text"
+msgstr ""
 
 msgid "Binding correction in millimeters (additional inner margin)"
 msgstr "Opravy vazeb v milimetrech (dodatečný vnitřní okraj)"
@@ -502,16 +502,20 @@ msgstr "Zrušit"
 msgid "Canonical name"
 msgstr "Kanonické jméno"
 
+msgid "Catalog Spreadsheets"
+msgstr ""
+
 msgid "Categories"
 msgstr "Kategorie"
 
-msgid "Category editing is disabled (autoimport file present)"
+msgid "Categories compose the headers of the muse file."
 msgstr ""
 
-#. ($site->canonical)
-#. (site.canonical)
-msgid "Category types for %1"
-msgstr "Typy kategorií pro %1"
+msgid "Category"
+msgstr ""
+
+msgid "Category editing is disabled (autoimport file present)"
+msgstr ""
 
 msgid "Center all the sectioning titles."
 msgstr "Zarovnej všechny tituly sekcí na střed."
@@ -651,6 +655,9 @@ msgstr "URI nemohlo být automaticky vygenerováno!"
 msgid "Couldn't build that"
 msgstr "Toto nešlo sestavit"
 
+msgid "Cover"
+msgstr ""
+
 msgid "Cover Height (mm)"
 msgstr ""
 
@@ -675,8 +682,8 @@ msgstr ""
 msgid "Create a new annotation."
 msgstr ""
 
-msgid "Create a new category type. Please use only lowercase ASCII letters"
-msgstr "Vytvoř nový typ kategorie. Prosím používej pouze malá písmena ASCII"
+msgid "Create a new category"
+msgstr ""
 
 msgid "Create a new child collection"
 msgstr ""
@@ -733,10 +740,8 @@ msgstr "Vytvořen nový text"
 msgid "Current time"
 msgstr "Aktuální čas"
 
-#. ($c->stash->{site}->canonical)
-#. (site.canonical)
-msgid "Custom formats for %1"
-msgstr "Vlastní formáty pro %1"
+msgid "Custom formats"
+msgstr ""
 
 msgid "Custom home page"
 msgstr "Vlastní domovská stránka"
@@ -795,9 +800,6 @@ msgstr ""
 "Seznamy popisů používají dvě dvojtečky k oddělení\n"
 "        pojmu a popisu."
 
-msgid "Desired URI"
-msgstr "Požadované URI"
-
 msgid "Destination"
 msgstr "Destinace"
 
@@ -824,6 +826,9 @@ msgstr ""
 
 msgid "Disable /mirror/ URL for anonymous users"
 msgstr "Zakázat /mirror/ URL pro anonymní uživatelstvo"
+
+msgid "Display only, this goes into the title page"
+msgstr ""
 
 msgid "Display the latest entries on special pages"
 msgstr "Zobrazovat pouze nejnovější záznamy na zvláštních stránkách"
@@ -862,6 +867,12 @@ msgid "Double bars"
 msgstr ""
 
 msgid "Download"
+msgstr ""
+
+msgid "Download Backup"
+msgstr ""
+
+msgid "Download Current Catalog CSV"
 msgstr ""
 
 msgid "Downloads"
@@ -927,9 +938,6 @@ msgstr "Upravuj uživatelstvo %1"
 
 msgid "Editing"
 msgstr "Upravuji"
-
-msgid "Effect"
-msgstr ""
 
 msgid "Email"
 msgstr "Email"
@@ -1020,12 +1028,6 @@ msgstr "Existující přesměrování"
 msgid "Expected pages"
 msgstr "Očekávané stránky"
 
-msgid "Exposed to OAI-PMH as shelf location code"
-msgstr ""
-
-msgid "Exposed to OAI-PMH as trade price"
-msgstr ""
-
 msgid "Failed"
 msgstr "Selhalo"
 
@@ -1037,6 +1039,9 @@ msgstr "Přidání vzdáleného repozitáře %1 selhalo"
 msgid "Failed to remove Remote repository %1"
 msgstr "Odstranění vzdáleného repozitáře %1 selhalo"
 
+msgid "Failure parsing your file"
+msgstr ""
+
 msgid "Federation"
 msgstr "Federace"
 
@@ -1044,6 +1049,9 @@ msgid "Feed enclosure method (OPDS and RSS)"
 msgstr ""
 
 msgid "Fetch"
+msgstr ""
+
+msgid "Field separator for multiple values"
 msgstr ""
 
 msgid "File"
@@ -1095,6 +1103,9 @@ msgstr "První autor*ka a Druhý*á autor*ka"
 
 msgid "First Author, Second Author"
 msgstr "První autor*ka, Druhý*á autor*ka"
+
+msgid "First Edition Date"
+msgstr ""
 
 msgid "First slide"
 msgstr "První slajd"
@@ -1164,8 +1175,8 @@ msgstr ""
 "Poznámky pod čarou se neshodují: nalezeno %1 poznámek pod čarou (%2) a "
 "nalezeno %3 odkazy na poznámky pod čarou v těle textu (%4), ignoruji změny."
 
-msgid "For texts from the internet use"
-msgstr "Pro texty z internetu použij"
+msgid "For texts from the internet use: Retrieved on DATE from URL"
+msgstr ""
 
 msgid "For texts without a table of content, start text on the very first page"
 msgstr "Pro texty bez obsahu začni text na úplně první straně"
@@ -1208,14 +1219,11 @@ msgstr "Plná šířka, fluidní rozvržení"
 msgid "General configuration"
 msgstr "Obecná nastavení"
 
-msgid "Generate Index"
-msgstr "Generovat Index"
+msgid "Generate Index Page"
+msgstr ""
 
 msgid "Generic (fits in A4 and Letter)"
 msgstr "Generické (vejde se do A4 a do Letter)"
-
-msgid "Get generated URI"
-msgstr "Dostaň vygenerované URI"
 
 msgid ""
 "Get the repository HTTPS URL, e.g. https://example.com/git/test and add it "
@@ -1291,6 +1299,12 @@ msgstr ""
 
 msgid "Here you can find a preview of the Beamer themes and color themes"
 msgstr "Zde lze najít náhled motivů Beameru a barevných motivů"
+
+msgid ""
+"Here you can provide a spreadsheet with your bibliographical entries. We are "
+"going to create an entry for each record. First you need to set the field "
+"names. Empty fields will be ignored."
+msgstr ""
 
 msgid ""
 "Here you can save or load your templates. The text list\n"
@@ -1391,16 +1405,19 @@ msgstr ""
 "Pokud to tak není, prosím otevři bug report na https://github.com/melmothx/"
 "amusewiki/issues"
 
-#. ('ssl/' _ esite.canonical _ '/key.pem')
-#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
-#. ('ssl/' _ esite.canonical _ '/cert.pem')
-#. ('ssl/' _ esite.canonical _ '/chain.pem')
 #. ("ssl/' _ esite.canonical _ '/key.pem")
 #. ("ssl/' _ esite.canonical _ '/fullchain.pem")
 #. ("ssl/' _ esite.canonical _ '/cert.pem")
 #. ("ssl/' _ esite.canonical _ '/chain.pem")
+#. ('ssl/' _ esite.canonical _ '/key.pem')
+#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
+#. ('ssl/' _ esite.canonical _ '/cert.pem')
+#. ('ssl/' _ esite.canonical _ '/chain.pem')
 msgid "If not set %1 will be looked up from the application directory."
 msgstr "Pokud to není nastaveno, %1 bude vyhledáno z adresáře aplikací."
+
+msgid "If not set, the author display is used instead."
+msgstr ""
 
 msgid ""
 "If present, hide the\n"
@@ -1497,12 +1514,11 @@ msgstr ""
 "Pokud jsi zapomněl svoje heslo, můžeš si vybrat nové tím, že navštívíš\n"
 "tento odkaz (klikni na něj, nebo jej zkopíruj a vlož do prohlížeče):"
 
-msgid ""
-"If you have a file in .doc or .odt, you can easily convert it saving it as "
-"HTML"
+msgid "If you leave it blank, it will be automatically populated"
 msgstr ""
-"Pokud máš soubor ve formátu .doc nebo .odr, můžeš ho jednoduše "
-"konvertovat,když jej uložíš jako HTML"
+
+msgid "If you need more fields, please see this page."
+msgstr ""
 
 msgid ""
 "If you request a rebuild when one is ongoing, you will\n"
@@ -1548,11 +1564,9 @@ msgid "Image dimensions %1 x %2 exceed limit of %3 x %4 pixels"
 msgstr "Rozměry obrázku %1 x %2 přesahují limit %3 x %4 pixelů"
 
 msgid ""
-"Image uploading may be done on the next step, when you can\n"
-"        review and preview the upload."
+"Image uploading and table formatting may be done on the next step, when you "
+"can review and preview the upload."
 msgstr ""
-"Nahrávání obrázků můžeš udělat v příštím kroku, kde můžeš\n"
-"        posoudit a podívat se na náhled nahraného souboru."
 
 msgid "Image url"
 msgstr "Url obrázku"
@@ -1563,8 +1577,14 @@ msgstr "Obrázky"
 msgid "Import session"
 msgstr ""
 
+msgid "Import this sheet"
+msgstr ""
+
 msgid "Imposition schemas"
 msgstr "Schémata archové montáže (impozice)"
+
+msgid "In Creation Form"
+msgstr ""
 
 msgid "In both case you will get a reverse indentation."
 msgstr "V obou případech dostaneš obrácené odsazení."
@@ -1576,8 +1596,8 @@ msgstr ""
 "V textu se číslo ve hranatých závorkách interpretuje jakoodkaz na poznámku "
 "pod čarou, pokud taková poznámka existuje."
 
-#. (c.uri_for_action('/opds/start')
 #. (c.uri_for_action("/opds/start"))
+#. (c.uri_for_action('/opds/start')
 msgid ""
 "In this example, we use FBreader, but the procedure is\n"
 "  pretty much the same for all applications. All you have to do is to\n"
@@ -1595,6 +1615,9 @@ msgstr "Prvky v řádku"
 
 msgid "Insert the file into the body at the cursor position"
 msgstr "Vlož soubor do těla a na pozici kurzoru"
+
+msgid "Internal"
+msgstr ""
 
 msgid "Internal list of translations"
 msgstr "Interní seznam překladů"
@@ -1690,36 +1713,14 @@ msgstr "Úkoly čekající před tvým:"
 msgid "Just packs 2 consecutives logical pages on a physical one."
 msgstr "Prostě sbal 2 následující logické stránky na fyzickou stránku."
 
-msgid ""
-"Keep in mind that I’m cleaning the text and give it\n"
-"        back to you in the markup used on this site. It’s up to you to\n"
-"        check it and finally upload it. Some rarely used markup will\n"
-"        be lost in the process. Please check the preview on the next\n"
-"        step, where you can also insert images."
-msgstr ""
-"Pamatuj, že čistím text a vracím ti ho v markupu,\n"
-"        který používá tato stránka. Je na tobě ho zkontrolovat\n"
-"        a konečně ho nahrát. Některý zřídka použitý markup bude ztracen\n"
-"        v procesu. Prosím zkontroluj si náhled v dalším kroku,\n"
-"        kde také můžeš vkládat obrázky."
-
 msgid "Keep in mind that some character may be missing in the required font."
 msgstr "Měj na paměti, že některé znaky mohou chybět v požadovaném fontu."
 
-msgid ""
-"Keep in mind that unusually\n"
-"        complex formatting will be stripped. Is it possible to add\n"
-"        tables and images only on the next step."
-msgstr ""
-"Měj na paměti, že neobvykle\n"
-"        komplexní formátování bude odděleno. Tabulky obrázky je\n"
-"        možné přidat pouze v dalším kroku."
-
-msgid "Label"
-msgstr ""
-
 msgid "Language"
 msgstr "Jazyk"
+
+msgid "Language ISO code (two letters)"
+msgstr ""
 
 msgid "Language code of the document (2 or 3 letters). "
 msgstr "Jazykový kód dokumentu (2 nebo 3 písmena). "
@@ -1830,9 +1831,6 @@ msgstr "Hlavní kanonický hostname, bez protokolu"
 msgid "Main font"
 msgstr "Hlavní font"
 
-msgid "Main text"
-msgstr "Hlavní text"
-
 msgid "Maintainer's FAQ"
 msgstr "FAQ pro knihovnictvo"
 
@@ -1851,9 +1849,6 @@ msgstr ""
 msgid "Manage categories"
 msgstr "Spravuj kategorie"
 
-msgid "Manage category types"
-msgstr "Spravuj typy kategorií"
-
 msgid "Margins: please choose a division factor or set width and height"
 msgstr "Okraje: prosím vyber dělitele, nebo nastav šířku a výšku"
 
@@ -1868,6 +1863,12 @@ msgstr "Maximální velikost pro nahrané soubory v Mb"
 
 msgid "Message"
 msgstr "Zpráva"
+
+msgid "Metadata definitions"
+msgstr ""
+
+msgid "Metadata only"
+msgstr ""
 
 #. (8)
 msgid "Minimum %1 characters"
@@ -2017,6 +2018,9 @@ msgstr "Žádné"
 msgid "Not a periodical"
 msgstr ""
 
+msgid "Not exposed"
+msgstr ""
+
 #. ($c->loc('Save')
 msgid ""
 "Not finished yet! Please have a look at the text and then click on \"%1\" to "
@@ -2065,6 +2069,9 @@ msgstr ""
 msgid "Number of results to show on paginated pages (an integer)"
 msgstr ""
 "Počet výsledků, které se mají ukázat na stránkovaných stránkách (celé číslo)"
+
+msgid "OAI-PMH Field"
+msgstr ""
 
 msgid "OPDS"
 msgstr "OPDS"
@@ -2134,8 +2141,8 @@ msgstr "PDF logo"
 msgid "PDFs cannot be used in the body."
 msgstr "PDF soubory nelze použít v těle."
 
-#. ('#ATTACH')
 #. ("#ATTACH")
+#. ('#ATTACH')
 msgid "PDFs not listed in the %1 directive will be stored but ignored."
 msgstr "PDF soubory neuvedeny v direktivě %1 budou uloženy ale ignorovány."
 
@@ -2243,6 +2250,10 @@ msgstr "Vložit poznámky na zadní část první strany, jako impresum"
 msgid "Plain PDF"
 msgstr "Jednoduchá PDF"
 
+#. (pending_url)
+msgid "Please approve, discard or edit it at %1"
+msgstr ""
+
 msgid ""
 "Please check your inbox, we tried to deliver a mail to the address you "
 "specified with a password reset link"
@@ -2331,15 +2342,6 @@ msgstr "Prosím zanech zde mail, pokud chceš dostat ohledně této změny zprá
 msgid "Please note that wrapping tags must be placed on a line by themselves."
 msgstr ""
 "Vezmi na vědomí, že obalové značky musí být umístěny na řádku samy o sobě."
-
-msgid ""
-"Please note that you may want to paste from a\n"
-"        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
-"        from word” button. This is supposed to preserve the markup."
-msgstr ""
-"Vezmi na vědomí, že můžeš chtít vložit\n"
-"        z Word/OpenOffice/LibreOffice/HTML dokumentu za použití tlačítka\n"
-"        „vlož z Wordu“. To by mělo zanechat markup."
 
 msgid ""
 "Please note: without any prefix, protocol or hostname, just\n"
@@ -2568,6 +2570,9 @@ msgstr "Znovu zkontroluj"
 msgid "Record deleted!"
 msgstr ""
 
+msgid "Records trying to overwrite entries with a text body will be ignored."
+msgstr ""
+
 msgid "Redirections"
 msgstr "Přesměrování"
 
@@ -2654,9 +2659,6 @@ msgstr "Výsledky na stránku:"
 
 msgid "Resume session"
 msgstr ""
-
-msgid "Retrieved on DATE from URL"
-msgstr "Získáno DATUM z URL"
 
 msgid "Retrieved on March 8, 2012 from"
 msgstr "Získáno 8. března, 2012 z"
@@ -2893,11 +2895,6 @@ msgstr "Kapitálky"
 msgid "So we can be sure we are not mailing passwords to random people"
 msgstr "Abychom si mohli být jistí, že neposíláme hesla náhodným lidem"
 
-msgid ""
-"Some annotation codes are special and have side effects if you create them "
-"with these codes."
-msgstr ""
-
 msgid "Some fields are missing, all are required"
 msgstr "Některá políča chybí, ale všechna jsou vyžadovaná"
 
@@ -2946,6 +2943,15 @@ msgid "Specify a whitespace-separated list of languages to activate it."
 msgstr "Specifikuj seznam jazyků oddělených mezerami, pro aktivaci."
 
 msgid "Spine Width (mm)"
+msgstr ""
+
+msgid "Spreadsheet"
+msgstr ""
+
+msgid "Spreadsheet Import"
+msgstr ""
+
+msgid "Spreadsheet field"
 msgstr ""
 
 msgid "Stale editing"
@@ -3051,6 +3057,9 @@ msgstr "Testované aplikace, v tomto pořadí preference"
 msgid "Text"
 msgstr ""
 
+msgid "Text body"
+msgstr ""
+
 msgid "Text body only (no title, no final pages)"
 msgstr "Pouze tělo textu (bez názvu, žádné konečné stránky)"
 
@@ -3100,6 +3109,12 @@ msgstr ""
 msgid "The changes will propagate automatically once you push."
 msgstr "Změny se budou automaticky propagovat, jakmile provedeš push."
 
+msgid ""
+"The default settings reflect the CSV we provide above, so you can do local "
+"changes on the CSV leaving the headers intact and upload it again to have "
+"the changes applied."
+msgstr ""
+
 #. ($uri)
 msgid "The description for %1 has been updated"
 msgstr "Popis pro %1 byl upraven"
@@ -3107,6 +3122,10 @@ msgstr "Popis pro %1 byl upraven"
 msgid ""
 "The differences between the list of footnotes and references is shown below."
 msgstr "Rozdíly mezi seznamy poznámek pod čarou a odkazy jsou ukázány níže."
+
+msgid ""
+"The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX"
+msgstr ""
 
 msgid "The file uploaded is not an HTML file!"
 msgstr "Nahraný soubor není ve formátu HTML!"
@@ -3276,8 +3295,12 @@ msgstr "Tuto revizi právě aktivně edituje někdo jiný!"
 msgid "This section will not produce a slide"
 msgstr "Tato sekce nevyprodukuje slajd"
 
-msgid "This setting affects only the text creation form."
-msgstr "Toto nastavení má vliv pouze na formulář k vytvoření textu."
+#. (                            active_default => $self->multilanguage ? 1 : 0,                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string)
+msgid ""
+"This should be set if you want to generate translation relationships between "
+"texts. If you set the same ID (an arbitrary string) on two different texts, "
+"they will appear as the same text in different languages."
+msgstr ""
 
 msgid ""
 "This site is a pure mirror and untracked pages will be removed automatically"
@@ -3366,8 +3389,8 @@ msgstr "Pro rychlé formátování her použij"
 msgid "To resume the editing you can visit the following URL"
 msgstr "Pro pokračování v editaci můžeš navštívit následující URL"
 
-#. (loc('Update')
 #. (loc("Update"))
+#. (loc('Update')
 msgid ""
 "To save or update the templates, you need first to save\n"
 "    the options with the \"%1\" button"
@@ -3482,11 +3505,11 @@ msgid ""
 msgstr ""
 "Naneštěstí se sdílený repozitář na místě %1 zdál být nesynchronizovaný."
 
-msgid "Unique ID for the text"
-msgstr "Jedinečné ID pro text"
+msgid "Unique ID"
+msgstr ""
 
-#. ('my-uri-1')
 #. ("my-uri-1")
+#. ('my-uri-1')
 msgid ""
 "Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase "
 "characters and digits, optionally separated by a hyphen, e.g. %1"
@@ -3641,6 +3664,9 @@ msgstr ""
 msgid "Verbatim block"
 msgstr "Blok verbatim"
 
+msgid "View all the details"
+msgstr ""
+
 msgid "View history"
 msgstr "Zobraz historii"
 
@@ -3649,6 +3675,9 @@ msgstr "Virtuální hosti"
 
 msgid "Virtual hosts, one per line"
 msgstr "Virtuální hosti, jeden na řádek"
+
+msgid "We accept only CSV, XLS or XLSX files"
+msgstr ""
 
 msgid "What links here"
 msgstr "Co odkazuje sem"
@@ -3805,8 +3834,19 @@ msgstr ""
 msgid "You can do so answering a simple question."
 msgstr "Můžeš to udělat tím, že zodpovíš jednoduchou otázku."
 
+msgid ""
+"You can paste from a Word/OpenOffice/LibreOffice/HTML document and the most "
+"relevant formatting will be preserved (bold, italics, headers)"
+msgstr ""
+
 msgid "You can tune them editing them here."
 msgstr "Můžeš je vyladit tím, že je zde upravíš."
+
+msgid ""
+"You can upload only an HTML file. Any other format (.doc, .odt, .docx, etc.) "
+"needs to be converted to HTML first. You can do that easily with e.g. "
+"LibreOffice and upload the resulting .html file."
+msgstr ""
 
 msgid ""
 "You can use the following prefixes to search a word in a specific field, "
@@ -3921,10 +3961,10 @@ msgstr "jakékoliv"
 msgid "article"
 msgstr ""
 
-msgid "automatically generated if not present, using author and title"
-msgstr "automaticky generované, pokud chybí, za použití autora a názvu"
-
 msgid "book"
+msgstr ""
+
+msgid "catalog_upload"
 msgstr ""
 
 msgid "code and monospace"
@@ -3966,9 +4006,6 @@ msgstr "filtrováno z _MAX_ celkových vstupů"
 msgid "for code, monospaced"
 msgstr "pro kód, neproporcionální (monospace)"
 
-msgid "for display"
-msgstr "pro displej"
-
 msgid "for poetry"
 msgstr "pro poezii"
 
@@ -3995,8 +4032,14 @@ msgstr "markup *není* interpretován"
 msgid "max %1 Mb"
 msgstr "maximálně %1 Mb"
 
+msgid "metadata_only"
+msgstr ""
+
 msgid "minutes"
 msgstr "minuty"
+
+msgid "mirror"
+msgstr ""
 
 msgid "new-example-uri"
 msgstr "new-example-uri"
@@ -4027,6 +4070,12 @@ msgstr "procesuji"
 
 msgid "published"
 msgstr "publikováno"
+
+msgid "rebuild"
+msgstr ""
+
+msgid "reindex"
+msgstr ""
 
 msgid "revision"
 msgstr "revize"
@@ -4094,6 +4143,108 @@ msgstr ""
 "„Zastaralé úpravy“ znamená, že revize byla opuštěna\n"
 "    během editace, ale stále tu je, kdyby v ní náhodou\n"
 "    někdo chtěl pokračovat při úpravách textu."
+
+#~ msgid ""
+#~ "An URI is a string which uniquely identifies the text\n"
+#~ "      in the archive. In theory, it could be anything, but if you want\n"
+#~ "      to set it yourself, please stick with the convention: author\n"
+#~ "      name, title, language, eventual number for disambiguation, e.g.\n"
+#~ "      errico-malatesta-anarchy-2. Please note that this is normally\n"
+#~ "      not needed"
+#~ msgstr ""
+#~ "URI je textový řetězec, který jednoznačně identifikuje text\n"
+#~ "      v archivu. Teoreticky to může být cokoliv, ale pokud ho chceš\n"
+#~ "      nastavit samostatně, prosím přidržuj se konvence: autorské\n"
+#~ "      jméno, název, jazyk, případné číslo pro odlišení, např. \n"
+#~ "      errico-malatesta-anarchy-2. Prosím ber na vědomí, že toto běžně\n"
+#~ "      není potřeba"
+
+#~ msgid "Category types for %1"
+#~ msgstr "Typy kategorií pro %1"
+
+#~ msgid "Create a new category type. Please use only lowercase ASCII letters"
+#~ msgstr "Vytvoř nový typ kategorie. Prosím používej pouze malá písmena ASCII"
+
+#~ msgid "Custom formats for %1"
+#~ msgstr "Vlastní formáty pro %1"
+
+#~ msgid "Desired URI"
+#~ msgstr "Požadované URI"
+
+#~ msgid "For texts from the internet use"
+#~ msgstr "Pro texty z internetu použij"
+
+#~ msgid "Generate Index"
+#~ msgstr "Generovat Index"
+
+#~ msgid "Get generated URI"
+#~ msgstr "Dostaň vygenerované URI"
+
+#~ msgid ""
+#~ "If you have a file in .doc or .odt, you can easily convert it saving it "
+#~ "as HTML"
+#~ msgstr ""
+#~ "Pokud máš soubor ve formátu .doc nebo .odr, můžeš ho jednoduše "
+#~ "konvertovat,když jej uložíš jako HTML"
+
+#~ msgid ""
+#~ "Image uploading may be done on the next step, when you can\n"
+#~ "        review and preview the upload."
+#~ msgstr ""
+#~ "Nahrávání obrázků můžeš udělat v příštím kroku, kde můžeš\n"
+#~ "        posoudit a podívat se na náhled nahraného souboru."
+
+#~ msgid ""
+#~ "Keep in mind that I’m cleaning the text and give it\n"
+#~ "        back to you in the markup used on this site. It’s up to you to\n"
+#~ "        check it and finally upload it. Some rarely used markup will\n"
+#~ "        be lost in the process. Please check the preview on the next\n"
+#~ "        step, where you can also insert images."
+#~ msgstr ""
+#~ "Pamatuj, že čistím text a vracím ti ho v markupu,\n"
+#~ "        který používá tato stránka. Je na tobě ho zkontrolovat\n"
+#~ "        a konečně ho nahrát. Některý zřídka použitý markup bude ztracen\n"
+#~ "        v procesu. Prosím zkontroluj si náhled v dalším kroku,\n"
+#~ "        kde také můžeš vkládat obrázky."
+
+#~ msgid ""
+#~ "Keep in mind that unusually\n"
+#~ "        complex formatting will be stripped. Is it possible to add\n"
+#~ "        tables and images only on the next step."
+#~ msgstr ""
+#~ "Měj na paměti, že neobvykle\n"
+#~ "        komplexní formátování bude odděleno. Tabulky obrázky je\n"
+#~ "        možné přidat pouze v dalším kroku."
+
+#~ msgid "Main text"
+#~ msgstr "Hlavní text"
+
+#~ msgid "Manage category types"
+#~ msgstr "Spravuj typy kategorií"
+
+#~ msgid ""
+#~ "Please note that you may want to paste from a\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
+#~ "        from word” button. This is supposed to preserve the markup."
+#~ msgstr ""
+#~ "Vezmi na vědomí, že můžeš chtít vložit\n"
+#~ "        z Word/OpenOffice/LibreOffice/HTML dokumentu za použití tlačítka\n"
+#~ "        „vlož z Wordu“. To by mělo zanechat markup."
+
+#~ msgid "Retrieved on DATE from URL"
+#~ msgstr "Získáno DATUM z URL"
+
+#~ msgid "This setting affects only the text creation form."
+#~ msgstr "Toto nastavení má vliv pouze na formulář k vytvoření textu."
+
+#~ msgid "Unique ID for the text"
+#~ msgstr "Jedinečné ID pro text"
+
+#~ msgid "automatically generated if not present, using author and title"
+#~ msgstr "automaticky generované, pokud chybí, za použití autora a názvu"
+
+#~ msgid "for display"
+#~ msgstr "pro displej"
 
 #~ msgid "Sources"
 #~ msgstr "Zdroje"

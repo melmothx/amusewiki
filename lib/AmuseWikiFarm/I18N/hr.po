@@ -89,6 +89,10 @@ msgstr ""
 "\"http://test.me Test sajt\""
 
 #. (location)
+msgid "A new bibliographical entry has been created at %1"
+msgstr ""
+
+#. (location)
 msgid "A new text has been created at %1"
 msgstr "Novi tekst: %1"
 
@@ -183,6 +187,9 @@ msgstr ""
 msgid "Added %1 sources."
 msgstr ""
 
+msgid "Additional Notes"
+msgstr ""
+
 msgid ""
 "Additional information (full date, original title, translators, credits, "
 "etc)."
@@ -192,8 +199,8 @@ msgstr ""
 msgid "Additional nginx configuration"
 msgstr ""
 
-#. (c.uri_for_action('/console/unpublished')
 #. (c.uri_for_action("/console/unpublished").path)
+#. (c.uri_for_action('/console/unpublished')
 msgid ""
 "After the approval of the\n"
 "  change, it will appear under %1. There is a big red\n"
@@ -265,18 +272,8 @@ msgstr ""
 msgid "Alternate Text"
 msgstr ""
 
-msgid ""
-"An URI is a string which uniquely identifies the text\n"
-"      in the archive. In theory, it could be anything, but if you want\n"
-"      to set it yourself, please stick with the convention: author\n"
-"      name, title, language, eventual number for disambiguation, e.g.\n"
-"      errico-malatesta-anarchy-2. Please note that this is normally\n"
-"      not needed"
+msgid "Annotation"
 msgstr ""
-"URI je niz znakova koji na jedinstven način određuje tekst u arhivi.\n"
-"Teoretski može biti bilo što, ali zbog dosljednosti molimo da se\n"
-"pridržavate ovog principa: autor, ime, naslov, jezik, eventualni broj,\n"
-"npr. \"errico-malatesta-anarchy-2\". Inače to nije potrebno."
 
 msgid "Annotations"
 msgstr ""
@@ -285,10 +282,6 @@ msgid ""
 "Annotations are text metadata which are not included in the muse file. "
 "Examples could be: prices, catalog numbers, shelf location, working copies "
 "of large binary files, internal comments."
-msgstr ""
-
-#. ($site->canonical)
-msgid "Annotations for %1"
 msgstr ""
 
 msgid "Annotations, collections, aggregations"
@@ -336,11 +329,17 @@ msgstr "Privitak"
 msgid "Attached images"
 msgstr "Slike u privitku"
 
+msgid "Attachment"
+msgstr ""
+
 msgid "Attachments"
 msgstr "Prilozi"
 
 msgid "Author"
 msgstr "Autor"
+
+msgid "Author (as displayed)"
+msgstr ""
 
 msgid "Author and title. If one side document: title."
 msgstr "Autor i naslov. Za jednostrani prijelom: naslov."
@@ -396,6 +395,9 @@ msgid "Beamer theme"
 msgstr "Beamer tema"
 
 msgid "Beside topics and authors you can add more categories here"
+msgstr ""
+
+msgid "Bibliographical entry only, no text"
 msgstr ""
 
 msgid "Binding correction in millimeters (additional inner margin)"
@@ -482,15 +484,19 @@ msgstr "Poništi"
 msgid "Canonical name"
 msgstr "Glavno osnovno ime"
 
+msgid "Catalog Spreadsheets"
+msgstr ""
+
 msgid "Categories"
 msgstr "Teme"
 
-msgid "Category editing is disabled (autoimport file present)"
+msgid "Categories compose the headers of the muse file."
 msgstr ""
 
-#. ($site->canonical)
-#. (site.canonical)
-msgid "Category types for %1"
+msgid "Category"
+msgstr ""
+
+msgid "Category editing is disabled (autoimport file present)"
 msgstr ""
 
 msgid "Center all the sectioning titles."
@@ -630,6 +636,9 @@ msgstr "Nemoguće automatski generirati jedan URI za ovaj tekst"
 msgid "Couldn't build that"
 msgstr "Ne mogu stvoriti zbirku"
 
+msgid "Cover"
+msgstr ""
+
 msgid "Cover Height (mm)"
 msgstr ""
 
@@ -654,7 +663,7 @@ msgstr ""
 msgid "Create a new annotation."
 msgstr ""
 
-msgid "Create a new category type. Please use only lowercase ASCII letters"
+msgid "Create a new category"
 msgstr ""
 
 msgid "Create a new child collection"
@@ -710,10 +719,8 @@ msgstr "Novi tekst stvoren"
 msgid "Current time"
 msgstr "Vrijeme"
 
-#. ($c->stash->{site}->canonical)
-#. (site.canonical)
-msgid "Custom formats for %1"
-msgstr "Posebni formati za %1"
+msgid "Custom formats"
+msgstr "Posebni formati"
 
 msgid "Custom home page"
 msgstr "Koristi ovaj stranicu kao homepage"
@@ -772,9 +779,6 @@ msgstr ""
 "U popisima definicija koriste se dvostruke dvije točne koji odvajaju\n"
 "pojam i definiciju."
 
-msgid "Desired URI"
-msgstr "URI po želji"
-
 msgid "Destination"
 msgstr "Odredište"
 
@@ -801,6 +805,9 @@ msgstr ""
 
 msgid "Disable /mirror/ URL for anonymous users"
 msgstr "Onemogućavaj URL /mirror/ za anonimne korisnike"
+
+msgid "Display only, this goes into the title page"
+msgstr ""
 
 msgid "Display the latest entries on special pages"
 msgstr ""
@@ -839,6 +846,12 @@ msgid "Double bars"
 msgstr "Dvostruke trake (\"||\")"
 
 msgid "Download"
+msgstr ""
+
+msgid "Download Backup"
+msgstr ""
+
+msgid "Download Current Catalog CSV"
 msgstr ""
 
 msgid "Downloads"
@@ -904,9 +917,6 @@ msgstr "Uredi korisnika %1"
 
 msgid "Editing"
 msgstr "Uređivanje"
-
-msgid "Effect"
-msgstr ""
 
 msgid "Email"
 msgstr "E-mail"
@@ -994,12 +1004,6 @@ msgstr "Postojeća preusmjeravanja"
 msgid "Expected pages"
 msgstr ""
 
-msgid "Exposed to OAI-PMH as shelf location code"
-msgstr ""
-
-msgid "Exposed to OAI-PMH as trade price"
-msgstr ""
-
 msgid "Failed"
 msgstr "Neuspješno"
 
@@ -1011,6 +1015,9 @@ msgstr "Greška pri dodavanju udaljenog repozitorija %1"
 msgid "Failed to remove Remote repository %1"
 msgstr "Greška pri izbrisanju udaljenog repozitorija %1"
 
+msgid "Failure parsing your file"
+msgstr ""
+
 msgid "Federation"
 msgstr ""
 
@@ -1018,6 +1025,9 @@ msgid "Feed enclosure method (OPDS and RSS)"
 msgstr ""
 
 msgid "Fetch"
+msgstr ""
+
+msgid "Field separator for multiple values"
 msgstr ""
 
 msgid "File"
@@ -1070,6 +1080,9 @@ msgstr "Prvi Autor i Drugi Autor"
 
 msgid "First Author, Second Author"
 msgstr "Prvi Autor, Drugi Autor"
+
+msgid "First Edition Date"
+msgstr ""
 
 msgid "First slide"
 msgstr "Prvi slajd"
@@ -1138,8 +1151,8 @@ msgstr ""
 "Neusklađene fusnote: pronađeno %1 fusnota (%2) i pronađeno %3 fusnota\n"
 "u tekstu (%4), zanemarivši izmjene. "
 
-msgid "For texts from the internet use"
-msgstr "Za tekstove pronađene na internetu upotrijebi"
+msgid "For texts from the internet use: Retrieved on DATE from URL"
+msgstr ""
 
 msgid "For texts without a table of content, start text on the very first page"
 msgstr "Ako tekst nema poglavlja, počni tekst na prvoj stranici (bez omotnice)"
@@ -1182,14 +1195,11 @@ msgstr ""
 msgid "General configuration"
 msgstr "Opća konfiguracija"
 
-msgid "Generate Index"
+msgid "Generate Index Page"
 msgstr ""
 
 msgid "Generic (fits in A4 and Letter)"
 msgstr "Generičan format (može stati i na A4 i na Letter)"
-
-msgid "Get generated URI"
-msgstr ""
 
 msgid ""
 "Get the repository HTTPS URL, e.g. https://example.com/git/test and add it "
@@ -1263,6 +1273,12 @@ msgstr ""
 
 msgid "Here you can find a preview of the Beamer themes and color themes"
 msgstr "Ovdje možeš naći pregled tema i boja za slajdove"
+
+msgid ""
+"Here you can provide a spreadsheet with your bibliographical entries. We are "
+"going to create an entry for each record. First you need to set the field "
+"names. Empty fields will be ignored."
+msgstr ""
 
 msgid ""
 "Here you can save or load your templates. The text list\n"
@@ -1360,16 +1376,19 @@ msgid ""
 "melmothx/amusewiki/issues"
 msgstr ""
 
-#. ('ssl/' _ esite.canonical _ '/key.pem')
-#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
-#. ('ssl/' _ esite.canonical _ '/cert.pem')
-#. ('ssl/' _ esite.canonical _ '/chain.pem')
 #. ("ssl/' _ esite.canonical _ '/key.pem")
 #. ("ssl/' _ esite.canonical _ '/fullchain.pem")
 #. ("ssl/' _ esite.canonical _ '/cert.pem")
 #. ("ssl/' _ esite.canonical _ '/chain.pem")
+#. ('ssl/' _ esite.canonical _ '/key.pem')
+#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
+#. ('ssl/' _ esite.canonical _ '/cert.pem')
+#. ('ssl/' _ esite.canonical _ '/chain.pem')
 msgid "If not set %1 will be looked up from the application directory."
 msgstr "Ako je prazno, koristit će se %1 iz direktorija aplikacije."
+
+msgid "If not set, the author display is used instead."
+msgstr ""
 
 msgid ""
 "If present, hide the\n"
@@ -1461,12 +1480,11 @@ msgstr ""
 "Ako ste zaboravili lozinku, možete je ponovo birati na sljedećoj\n"
 "poveznici (kliknite ili zalijepite u vašem browseru):"
 
-msgid ""
-"If you have a file in .doc or .odt, you can easily convert it saving it as "
-"HTML"
+msgid "If you leave it blank, it will be automatically populated"
 msgstr ""
-"Ako imaš .doc ili .odt datoteku, možeš pretvoriti je u HTML spremajući\n"
-"je kao HTML."
+
+msgid "If you need more fields, please see this page."
+msgstr ""
 
 msgid ""
 "If you request a rebuild when one is ongoing, you will\n"
@@ -1511,10 +1529,9 @@ msgid "Image dimensions %1 x %2 exceed limit of %3 x %4 pixels"
 msgstr "Veličina slike %1 za %2 prekorači granicu od %3 za %4 piksela"
 
 msgid ""
-"Image uploading may be done on the next step, when you can\n"
-"        review and preview the upload."
+"Image uploading and table formatting may be done on the next step, when you "
+"can review and preview the upload."
 msgstr ""
-"Učitavanje slika u idućem koraku, gdje možeš vidjeti i pregledati izmjene"
 
 msgid "Image url"
 msgstr "URL slike"
@@ -1525,8 +1542,14 @@ msgstr "Slike"
 msgid "Import session"
 msgstr ""
 
+msgid "Import this sheet"
+msgstr ""
+
 msgid "Imposition schemas"
 msgstr "Obrasci prijeloma teksta"
+
+msgid "In Creation Form"
+msgstr ""
 
 msgid "In both case you will get a reverse indentation."
 msgstr "U oba slučaja tekst će biti obrnuto uvučen"
@@ -1538,8 +1561,8 @@ msgstr ""
 "U tekstu se broj unutar uglatih zagrada interpretira kao fusnota, ako "
 "fusnota postoji"
 
-#. (c.uri_for_action('/opds/start')
 #. (c.uri_for_action("/opds/start"))
+#. (c.uri_for_action('/opds/start')
 msgid ""
 "In this example, we use FBreader, but the procedure is\n"
 "  pretty much the same for all applications. All you have to do is to\n"
@@ -1556,6 +1579,9 @@ msgstr "Elementi po retku"
 
 msgid "Insert the file into the body at the cursor position"
 msgstr "Dodaj datoteku tekstu tamo gdje se nalazi kursor"
+
+msgid "Internal"
+msgstr ""
 
 msgid "Internal list of translations"
 msgstr "Unutarnji popis prijevoda"
@@ -1647,35 +1673,14 @@ msgstr ""
 "Dvije logičke susljedne stranice se jednostavno nalaze na jednoj jedinoj "
 "fizičkoj stranici."
 
-msgid ""
-"Keep in mind that I’m cleaning the text and give it\n"
-"        back to you in the markup used on this site. It’s up to you to\n"
-"        check it and finally upload it. Some rarely used markup will\n"
-"        be lost in the process. Please check the preview on the next\n"
-"        step, where you can also insert images."
-msgstr ""
-"Pazi, ja čistim tekst i vraćam ti ga u wiki formatu korištenom na ovom\n"
-"sajtu. Ti ga trebaš sam pregledati, provjeriti i spremiti. Rijetko\n"
-"korišteno oblikovanje bit će izgubljeno u toku procesa. Molim te,\n"
-"provjeri pregled na slijedećoj stranici, gdje možeš dodati i slike."
-
 msgid "Keep in mind that some character may be missing in the required font."
 msgstr "Neka slova mogu nedostajati u željenim fontovima."
 
-msgid ""
-"Keep in mind that unusually\n"
-"        complex formatting will be stripped. Is it possible to add\n"
-"        tables and images only on the next step."
-msgstr ""
-"Pazi, neobično i kompleksno oblikovani tekstovi bit će\n"
-"pojednostavljeni. Možeš dodati tabele i slike samo na slijedećoj\n"
-"stranici."
-
-msgid "Label"
-msgstr ""
-
 msgid "Language"
 msgstr "Jezik"
+
+msgid "Language ISO code (two letters)"
+msgstr ""
 
 msgid "Language code of the document (2 or 3 letters). "
 msgstr "Kod jezika teksta (2 ili 3 slova)"
@@ -1786,9 +1791,6 @@ msgstr "Glavni osnovni hostname, bez protokola"
 msgid "Main font"
 msgstr "Glavni font"
 
-msgid "Main text"
-msgstr "Tekst"
-
 msgid "Maintainer's FAQ"
 msgstr "Česta pitanja za urednike"
 
@@ -1807,9 +1809,6 @@ msgstr ""
 msgid "Manage categories"
 msgstr "Upravljanje kategorijama"
 
-msgid "Manage category types"
-msgstr ""
-
 msgid "Margins: please choose a division factor or set width and height"
 msgstr ""
 
@@ -1824,6 +1823,12 @@ msgstr "Najveća veličina fajlova (Mb)"
 
 msgid "Message"
 msgstr "Poruka"
+
+msgid "Metadata definitions"
+msgstr ""
+
+msgid "Metadata only"
+msgstr ""
 
 #. (8)
 msgid "Minimum %1 characters"
@@ -1971,6 +1976,9 @@ msgstr "Bez"
 msgid "Not a periodical"
 msgstr ""
 
+msgid "Not exposed"
+msgstr ""
+
 #. ($c->loc('Save')
 msgid ""
 "Not finished yet! Please have a look at the text and then click on \"%1\" to "
@@ -2014,6 +2022,9 @@ msgstr "Broj stranica"
 
 msgid "Number of results to show on paginated pages (an integer)"
 msgstr "Broj rezultata po stranici kad popis ima više stranica (pagination)"
+
+msgid "OAI-PMH Field"
+msgstr ""
 
 msgid "OPDS"
 msgstr "OPDS"
@@ -2080,8 +2091,8 @@ msgstr "PDF logo"
 msgid "PDFs cannot be used in the body."
 msgstr "Nije moguće koristi PDF-ove unutar tekstova."
 
-#. ('#ATTACH')
 #. ("#ATTACH")
+#. ('#ATTACH')
 msgid "PDFs not listed in the %1 directive will be stored but ignored."
 msgstr "PDF-ovi koji nisu na popisu %1 polja bit će pohranjeni ali zanemareni."
 
@@ -2188,6 +2199,10 @@ msgstr "Ubaci napomene u drugu stranicu umjesto zadnje, kao impresum"
 msgid "Plain PDF"
 msgstr "Običan PDF"
 
+#. (pending_url)
+msgid "Please approve, discard or edit it at %1"
+msgstr ""
+
 msgid ""
 "Please check your inbox, we tried to deliver a mail to the address you "
 "specified with a password reset link"
@@ -2275,15 +2290,6 @@ msgid "Please note that wrapping tags must be placed on a line by themselves."
 msgstr ""
 "Pazi: oznake između kojih se nalazi dio teksta moraju biti same u jednom "
 "retku, bez razmaka ili nečeg drugog."
-
-msgid ""
-"Please note that you may want to paste from a\n"
-"        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
-"        from word” button. This is supposed to preserve the markup."
-msgstr ""
-"Ako želiš zalijepiti (copy-paste) iz Word/OpenOffice/LibreOffice/HTML "
-"dokumenta možeš to učiniti samo ovdje da bi sačuvao izvorni izgled teksta "
-"(kurziv, podebljano itd.)"
 
 msgid ""
 "Please note: without any prefix, protocol or hostname, just\n"
@@ -2506,6 +2512,9 @@ msgstr "Ponovo provjeri"
 msgid "Record deleted!"
 msgstr ""
 
+msgid "Records trying to overwrite entries with a text body will be ignored."
+msgstr ""
+
 msgid "Redirections"
 msgstr "Preusmjeravanja"
 
@@ -2592,9 +2601,6 @@ msgstr "Rezultati po stranici:"
 
 msgid "Resume session"
 msgstr ""
-
-msgid "Retrieved on DATE from URL"
-msgstr "Pronađeno DANA na URL-u"
 
 msgid "Retrieved on March 8, 2012 from"
 msgstr "Pronađeno 8. marta 2012. na"
@@ -2831,11 +2837,6 @@ msgstr ""
 msgid "So we can be sure we are not mailing passwords to random people"
 msgstr "Tako da ne šaljemo lozinke pogrešnim osobama"
 
-msgid ""
-"Some annotation codes are special and have side effects if you create them "
-"with these codes."
-msgstr ""
-
 msgid "Some fields are missing, all are required"
 msgstr "Neka polja nedostaju, a sva su potrebna"
 
@@ -2882,6 +2883,15 @@ msgid "Specify a whitespace-separated list of languages to activate it."
 msgstr "Za aktivaciju dodaj popis jezika odvojenih razmakom."
 
 msgid "Spine Width (mm)"
+msgstr ""
+
+msgid "Spreadsheet"
+msgstr ""
+
+msgid "Spreadsheet Import"
+msgstr ""
+
+msgid "Spreadsheet field"
 msgstr ""
 
 msgid "Stale editing"
@@ -2987,6 +2997,9 @@ msgstr "Testirane aplikacije"
 msgid "Text"
 msgstr ""
 
+msgid "Text body"
+msgstr ""
+
 msgid "Text body only (no title, no final pages)"
 msgstr ""
 
@@ -3035,6 +3048,12 @@ msgstr ""
 msgid "The changes will propagate automatically once you push."
 msgstr ""
 
+msgid ""
+"The default settings reflect the CSV we provide above, so you can do local "
+"changes on the CSV leaving the headers intact and upload it again to have "
+"the changes applied."
+msgstr ""
+
 #. ($uri)
 msgid "The description for %1 has been updated"
 msgstr "Opis za %1 uređena"
@@ -3044,6 +3063,10 @@ msgid ""
 msgstr ""
 "Dolje se pokazuju razlike između fusnota i fusnota koje nalaze u\n"
 "tekstu."
+
+msgid ""
+"The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX"
+msgstr ""
 
 msgid "The file uploaded is not an HTML file!"
 msgstr "Učitana datoteka nije u HTML-u!"
@@ -3203,7 +3226,11 @@ msgstr "Ova izmjena je u toku od strane nekog drugog!"
 msgid "This section will not produce a slide"
 msgstr "Ovaj odjeljak neće proizvoditi slajd"
 
-msgid "This setting affects only the text creation form."
+#. (                            active_default => $self->multilanguage ? 1 : 0,                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string)
+msgid ""
+"This should be set if you want to generate translation relationships between "
+"texts. If you set the same ID (an arbitrary string) on two different texts, "
+"they will appear as the same text in different languages."
 msgstr ""
 
 msgid ""
@@ -3290,8 +3317,8 @@ msgstr "Za brzo oblikovanje drama upotrijebi"
 msgid "To resume the editing you can visit the following URL"
 msgstr "Za nastavak uređivanja, možeš ići na ovaj URL"
 
-#. (loc('Update')
 #. (loc("Update"))
+#. (loc('Update')
 msgid ""
 "To save or update the templates, you need first to save\n"
 "    the options with the \"%1\" button"
@@ -3399,11 +3426,11 @@ msgid ""
 "Unfortunately, the shared repository located at %1 appeared out of sync."
 msgstr ""
 
-msgid "Unique ID for the text"
-msgstr "Jedinstveni ID za tekst"
+msgid "Unique ID"
+msgstr ""
 
-#. ('my-uri-1')
 #. ("my-uri-1")
+#. ('my-uri-1')
 msgid ""
 "Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase "
 "characters and digits, optionally separated by a hyphen, e.g. %1"
@@ -3553,6 +3580,9 @@ msgstr ""
 msgid "Verbatim block"
 msgstr "Predformatirani dio"
 
+msgid "View all the details"
+msgstr ""
+
 msgid "View history"
 msgstr "Vidi stare izmjene"
 
@@ -3561,6 +3591,9 @@ msgstr "Virtualni hostovi"
 
 msgid "Virtual hosts, one per line"
 msgstr "Virtualni hostovi, po jedan za redak"
+
+msgid "We accept only CSV, XLS or XLSX files"
+msgstr ""
 
 msgid "What links here"
 msgstr "Što vodi ovamo"
@@ -3711,8 +3744,19 @@ msgstr "Možeš stvoriti račun na %1"
 msgid "You can do so answering a simple question."
 msgstr "Odgovarajući na jednostavno pitanje."
 
+msgid ""
+"You can paste from a Word/OpenOffice/LibreOffice/HTML document and the most "
+"relevant formatting will be preserved (bold, italics, headers)"
+msgstr ""
+
 msgid "You can tune them editing them here."
 msgstr "Možeš ih podesiti ovdje."
+
+msgid ""
+"You can upload only an HTML file. Any other format (.doc, .odt, .docx, etc.) "
+"needs to be converted to HTML first. You can do that easily with e.g. "
+"LibreOffice and upload the resulting .html file."
+msgstr ""
 
 msgid ""
 "You can use the following prefixes to search a word in a specific field, "
@@ -3829,11 +3873,11 @@ msgstr "bilo koja"
 msgid "article"
 msgstr "članak"
 
-msgid "automatically generated if not present, using author and title"
-msgstr "automatski generiran ako nedostaje, s autorom i naslovom"
-
 msgid "book"
 msgstr "knjiga"
+
+msgid "catalog_upload"
+msgstr ""
 
 msgid "code and monospace"
 msgstr "oblikovanje koda"
@@ -3874,9 +3918,6 @@ msgstr ""
 msgid "for code, monospaced"
 msgstr "za kod"
 
-msgid "for display"
-msgstr "kao što je prikazano"
-
 msgid "for poetry"
 msgstr "za poeziju"
 
@@ -3902,8 +3943,14 @@ msgstr "ovaj markup *nije* tumačen"
 msgid "max %1 Mb"
 msgstr "Najviše %1 Mb"
 
+msgid "metadata_only"
+msgstr ""
+
 msgid "minutes"
 msgstr "minuta"
+
+msgid "mirror"
+msgstr ""
 
 msgid "new-example-uri"
 msgstr "novi-uri-kao-primjer"
@@ -3934,6 +3981,12 @@ msgstr "u toku"
 
 msgid "published"
 msgstr "objavljeno"
+
+msgid "rebuild"
+msgstr ""
+
+msgid "reindex"
+msgstr ""
 
 msgid "revision"
 msgstr "izmjena"
@@ -4000,6 +4053,86 @@ msgid ""
 msgstr ""
 "\"Izmjena u toku napuštena\" znači da izmjena nije dovršena ali je i dalje "
 "tamo, u slučaju da netko želi nastaviti."
+
+#~ msgid ""
+#~ "An URI is a string which uniquely identifies the text\n"
+#~ "      in the archive. In theory, it could be anything, but if you want\n"
+#~ "      to set it yourself, please stick with the convention: author\n"
+#~ "      name, title, language, eventual number for disambiguation, e.g.\n"
+#~ "      errico-malatesta-anarchy-2. Please note that this is normally\n"
+#~ "      not needed"
+#~ msgstr ""
+#~ "URI je niz znakova koji na jedinstven način određuje tekst u arhivi.\n"
+#~ "Teoretski može biti bilo što, ali zbog dosljednosti molimo da se\n"
+#~ "pridržavate ovog principa: autor, ime, naslov, jezik, eventualni broj,\n"
+#~ "npr. \"errico-malatesta-anarchy-2\". Inače to nije potrebno."
+
+#~ msgid "Custom formats for %1"
+#~ msgstr "Posebni formati za %1"
+
+#~ msgid "Desired URI"
+#~ msgstr "URI po želji"
+
+#~ msgid "For texts from the internet use"
+#~ msgstr "Za tekstove pronađene na internetu upotrijebi"
+
+#~ msgid ""
+#~ "If you have a file in .doc or .odt, you can easily convert it saving it "
+#~ "as HTML"
+#~ msgstr ""
+#~ "Ako imaš .doc ili .odt datoteku, možeš pretvoriti je u HTML spremajući\n"
+#~ "je kao HTML."
+
+#~ msgid ""
+#~ "Image uploading may be done on the next step, when you can\n"
+#~ "        review and preview the upload."
+#~ msgstr ""
+#~ "Učitavanje slika u idućem koraku, gdje možeš vidjeti i pregledati izmjene"
+
+#~ msgid ""
+#~ "Keep in mind that I’m cleaning the text and give it\n"
+#~ "        back to you in the markup used on this site. It’s up to you to\n"
+#~ "        check it and finally upload it. Some rarely used markup will\n"
+#~ "        be lost in the process. Please check the preview on the next\n"
+#~ "        step, where you can also insert images."
+#~ msgstr ""
+#~ "Pazi, ja čistim tekst i vraćam ti ga u wiki formatu korištenom na ovom\n"
+#~ "sajtu. Ti ga trebaš sam pregledati, provjeriti i spremiti. Rijetko\n"
+#~ "korišteno oblikovanje bit će izgubljeno u toku procesa. Molim te,\n"
+#~ "provjeri pregled na slijedećoj stranici, gdje možeš dodati i slike."
+
+#~ msgid ""
+#~ "Keep in mind that unusually\n"
+#~ "        complex formatting will be stripped. Is it possible to add\n"
+#~ "        tables and images only on the next step."
+#~ msgstr ""
+#~ "Pazi, neobično i kompleksno oblikovani tekstovi bit će\n"
+#~ "pojednostavljeni. Možeš dodati tabele i slike samo na slijedećoj\n"
+#~ "stranici."
+
+#~ msgid "Main text"
+#~ msgstr "Tekst"
+
+#~ msgid ""
+#~ "Please note that you may want to paste from a\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
+#~ "        from word” button. This is supposed to preserve the markup."
+#~ msgstr ""
+#~ "Ako želiš zalijepiti (copy-paste) iz Word/OpenOffice/LibreOffice/HTML "
+#~ "dokumenta možeš to učiniti samo ovdje da bi sačuvao izvorni izgled teksta "
+#~ "(kurziv, podebljano itd.)"
+
+#~ msgid "Retrieved on DATE from URL"
+#~ msgstr "Pronađeno DANA na URL-u"
+
+#~ msgid "Unique ID for the text"
+#~ msgstr "Jedinstveni ID za tekst"
+
+#~ msgid "automatically generated if not present, using author and title"
+#~ msgstr "automatski generiran ako nedostaje, s autorom i naslovom"
+
+#~ msgid "for display"
+#~ msgstr "kao što je prikazano"
 
 #~ msgid "Sources"
 #~ msgstr "Izvori"
@@ -4186,9 +4319,6 @@ msgstr ""
 
 #~ msgid "Bare HTML, needed by the application"
 #~ msgstr "Goli HTML, zahtjeva ga aplikacija"
-
-#~ msgid "Custom formats"
-#~ msgstr "Posebni formati"
 
 #~ msgid "HTML"
 #~ msgstr "HTML"

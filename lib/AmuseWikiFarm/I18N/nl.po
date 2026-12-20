@@ -95,6 +95,10 @@ msgstr ""
 "            bijvoorbeeld '\"http://test.me Test site\""
 
 #. (location)
+msgid "A new bibliographical entry has been created at %1"
+msgstr ""
+
+#. (location)
 msgid "A new text has been created at %1"
 msgstr "Er is een nieuwe tekst aangemaakt bij %1"
 
@@ -191,6 +195,9 @@ msgstr ""
 msgid "Added %1 sources."
 msgstr ""
 
+msgid "Additional Notes"
+msgstr ""
+
 msgid ""
 "Additional information (full date, original title, translators, credits, "
 "etc)."
@@ -201,8 +208,8 @@ msgstr ""
 msgid "Additional nginx configuration"
 msgstr ""
 
-#. (c.uri_for_action('/console/unpublished')
 #. (c.uri_for_action("/console/unpublished").path)
+#. (c.uri_for_action('/console/unpublished')
 msgid ""
 "After the approval of the\n"
 "  change, it will appear under %1. There is a big red\n"
@@ -278,20 +285,8 @@ msgstr ""
 msgid "Alternate Text"
 msgstr ""
 
-msgid ""
-"An URI is a string which uniquely identifies the text\n"
-"      in the archive. In theory, it could be anything, but if you want\n"
-"      to set it yourself, please stick with the convention: author\n"
-"      name, title, language, eventual number for disambiguation, e.g.\n"
-"      errico-malatesta-anarchy-2. Please note that this is normally\n"
-"      not needed"
+msgid "Annotation"
 msgstr ""
-"Een URI is een tekenreeks die een unieke identificatie is voor de tekst\n"
-"      in het archief. Theoretisch gezien, zou het van alles kunnen zijn,\n"
-"      maar als je het zelf wil bepalen, houd je dan alsjeblieft aan de\n"
-"      conventie: auteur, naam, titel, taal, eventueel een nummer om\n"
-"      om dubbelzinnigheid te voorkomen, bijvoorbeeld \n"
-"      errico-malatesta-anarchy-2. Let op dat dit meestal niet nodig is"
 
 msgid "Annotations"
 msgstr ""
@@ -300,10 +295,6 @@ msgid ""
 "Annotations are text metadata which are not included in the muse file. "
 "Examples could be: prices, catalog numbers, shelf location, working copies "
 "of large binary files, internal comments."
-msgstr ""
-
-#. ($site->canonical)
-msgid "Annotations for %1"
 msgstr ""
 
 msgid "Annotations, collections, aggregations"
@@ -351,11 +342,17 @@ msgstr ""
 msgid "Attached images"
 msgstr "Bijgevoegde afbeeldingen"
 
+msgid "Attachment"
+msgstr ""
+
 msgid "Attachments"
 msgstr "Bijlages"
 
 msgid "Author"
 msgstr "Auteur"
+
+msgid "Author (as displayed)"
+msgstr ""
 
 msgid "Author and title. If one side document: title."
 msgstr "Auteur en titel. Indien eenzijdig document: titel."
@@ -411,6 +408,9 @@ msgid "Beamer theme"
 msgstr "Beamer thema"
 
 msgid "Beside topics and authors you can add more categories here"
+msgstr ""
+
+msgid "Bibliographical entry only, no text"
 msgstr ""
 
 msgid "Binding correction in millimeters (additional inner margin)"
@@ -500,15 +500,19 @@ msgstr "Annuleren"
 msgid "Canonical name"
 msgstr "Kanonieke naam"
 
+msgid "Catalog Spreadsheets"
+msgstr ""
+
 msgid "Categories"
 msgstr "Categorieen"
 
-msgid "Category editing is disabled (autoimport file present)"
+msgid "Categories compose the headers of the muse file."
 msgstr ""
 
-#. ($site->canonical)
-#. (site.canonical)
-msgid "Category types for %1"
+msgid "Category"
+msgstr ""
+
+msgid "Category editing is disabled (autoimport file present)"
 msgstr ""
 
 msgid "Center all the sectioning titles."
@@ -652,6 +656,9 @@ msgstr "Kon de URI niet automatisch genereren!"
 msgid "Couldn't build that"
 msgstr "Kon dat niet maken"
 
+msgid "Cover"
+msgstr ""
+
 msgid "Cover Height (mm)"
 msgstr ""
 
@@ -676,7 +683,7 @@ msgstr ""
 msgid "Create a new annotation."
 msgstr ""
 
-msgid "Create a new category type. Please use only lowercase ASCII letters"
+msgid "Create a new category"
 msgstr ""
 
 msgid "Create a new child collection"
@@ -732,10 +739,8 @@ msgstr "Nieuwe tekst gemaakt"
 msgid "Current time"
 msgstr "Huidige tijd"
 
-#. ($c->stash->{site}->canonical)
-#. (site.canonical)
-msgid "Custom formats for %1"
-msgstr "Aangepaste formaten voor %1"
+msgid "Custom formats"
+msgstr ""
 
 msgid "Custom home page"
 msgstr ""
@@ -797,9 +802,6 @@ msgstr ""
 "         om het begrip en de beschrijving van elkaar te \n"
 "         scheiden."
 
-msgid "Desired URI"
-msgstr "Gewenste URL"
-
 msgid "Destination"
 msgstr "Bestemming"
 
@@ -825,6 +827,9 @@ msgstr ""
 "        weer wat je doet"
 
 msgid "Disable /mirror/ URL for anonymous users"
+msgstr ""
+
+msgid "Display only, this goes into the title page"
 msgstr ""
 
 msgid "Display the latest entries on special pages"
@@ -864,6 +869,12 @@ msgid "Double bars"
 msgstr "Dubbele strepen"
 
 msgid "Download"
+msgstr ""
+
+msgid "Download Backup"
+msgstr ""
+
+msgid "Download Current Catalog CSV"
 msgstr ""
 
 msgid "Downloads"
@@ -931,9 +942,6 @@ msgstr "Bewerk gebruiker %1"
 
 msgid "Editing"
 msgstr "Bewerken"
-
-msgid "Effect"
-msgstr ""
 
 msgid "Email"
 msgstr "E-mail"
@@ -1025,12 +1033,6 @@ msgstr "Bestaande verwijzingen"
 msgid "Expected pages"
 msgstr ""
 
-msgid "Exposed to OAI-PMH as shelf location code"
-msgstr ""
-
-msgid "Exposed to OAI-PMH as trade price"
-msgstr ""
-
 msgid "Failed"
 msgstr "Mislukt"
 
@@ -1042,6 +1044,9 @@ msgstr "Niet gelukt om externe repository %1 toe te voegen"
 msgid "Failed to remove Remote repository %1"
 msgstr "Niet gelukt om externe repository %1 te verwijderen"
 
+msgid "Failure parsing your file"
+msgstr ""
+
 msgid "Federation"
 msgstr ""
 
@@ -1049,6 +1054,9 @@ msgid "Feed enclosure method (OPDS and RSS)"
 msgstr ""
 
 msgid "Fetch"
+msgstr ""
+
+msgid "Field separator for multiple values"
 msgstr ""
 
 msgid "File"
@@ -1100,6 +1108,9 @@ msgstr "Eerste auteur en tweede auteur"
 
 msgid "First Author, Second Author"
 msgstr "Eerste auteur, tweede auteur"
+
+msgid "First Edition Date"
+msgstr ""
 
 msgid "First slide"
 msgstr "Eerste slide"
@@ -1168,8 +1179,8 @@ msgstr ""
 "Voetnoten komen niet overeen: gevonden %1 voetnoten (%2) and gevonden %3 "
 "voetnootreferenties in de hoofdteskt, wijzigingen negerend."
 
-msgid "For texts from the internet use"
-msgstr "Voor teksten van het internet gebruik"
+msgid "For texts from the internet use: Retrieved on DATE from URL"
+msgstr ""
 
 msgid "For texts without a table of content, start text on the very first page"
 msgstr ""
@@ -1215,14 +1226,11 @@ msgstr ""
 msgid "General configuration"
 msgstr "Algemene instellingen"
 
-msgid "Generate Index"
+msgid "Generate Index Page"
 msgstr ""
 
 msgid "Generic (fits in A4 and Letter)"
 msgstr "Generiek (past in A4 en US-Letter)"
-
-msgid "Get generated URI"
-msgstr ""
 
 msgid ""
 "Get the repository HTTPS URL, e.g. https://example.com/git/test and add it "
@@ -1301,6 +1309,12 @@ msgstr ""
 msgid "Here you can find a preview of the Beamer themes and color themes"
 msgstr ""
 "Hier kun je een voorbeeldweergave vinden van de Beamerthemas en kleurenthemas"
+
+msgid ""
+"Here you can provide a spreadsheet with your bibliographical entries. We are "
+"going to create an entry for each record. First you need to set the field "
+"names. Empty fields will be ignored."
+msgstr ""
 
 msgid ""
 "Here you can save or load your templates. The text list\n"
@@ -1397,16 +1411,19 @@ msgid ""
 "melmothx/amusewiki/issues"
 msgstr ""
 
-#. ('ssl/' _ esite.canonical _ '/key.pem')
-#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
-#. ('ssl/' _ esite.canonical _ '/cert.pem')
-#. ('ssl/' _ esite.canonical _ '/chain.pem')
 #. ("ssl/' _ esite.canonical _ '/key.pem")
 #. ("ssl/' _ esite.canonical _ '/fullchain.pem")
 #. ("ssl/' _ esite.canonical _ '/cert.pem")
 #. ("ssl/' _ esite.canonical _ '/chain.pem")
+#. ('ssl/' _ esite.canonical _ '/key.pem')
+#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
+#. ('ssl/' _ esite.canonical _ '/cert.pem')
+#. ('ssl/' _ esite.canonical _ '/chain.pem')
 msgid "If not set %1 will be looked up from the application directory."
 msgstr "Als %1 niet is ingesteld wordt het opgezocht in de programma index."
+
+msgid "If not set, the author display is used instead."
+msgstr ""
 
 msgid ""
 "If present, hide the\n"
@@ -1499,12 +1516,11 @@ msgid ""
 "this link (click on it or copy and paste it in your browser):"
 msgstr ""
 
-msgid ""
-"If you have a file in .doc or .odt, you can easily convert it saving it as "
-"HTML"
+msgid "If you leave it blank, it will be automatically populated"
 msgstr ""
-"Als je een bestand in .doc of .odt hebt, kun je het makkelijk omzetten door "
-"het op te slaan als HTML"
+
+msgid "If you need more fields, please see this page."
+msgstr ""
 
 msgid ""
 "If you request a rebuild when one is ongoing, you will\n"
@@ -1550,12 +1566,9 @@ msgid "Image dimensions %1 x %2 exceed limit of %3 x %4 pixels"
 msgstr ""
 
 msgid ""
-"Image uploading may be done on the next step, when you can\n"
-"        review and preview the upload."
+"Image uploading and table formatting may be done on the next step, when you "
+"can review and preview the upload."
 msgstr ""
-"Uploaden van de afbeelding kan in de volgende stap worden gedaan,\n"
-"        waar je de upload kunt beoordelen en een voorbeeldweergave\n"
-"        kunt zien."
 
 msgid "Image url"
 msgstr "Afbeeldings URL"
@@ -1566,8 +1579,14 @@ msgstr ""
 msgid "Import session"
 msgstr ""
 
+msgid "Import this sheet"
+msgstr ""
+
 msgid "Imposition schemas"
 msgstr "Oplegschemas"
+
+msgid "In Creation Form"
+msgstr ""
 
 msgid "In both case you will get a reverse indentation."
 msgstr "In beide gevallen zul je een omgekeerde inspringing krijgen."
@@ -1579,8 +1598,8 @@ msgstr ""
 "In de tekst wordt een getal binnen vierkante haakjes geinterpreteerd\n"
 "          een referentie naar een voetnoet, voorzover zo'n voetnoot bestaat."
 
-#. (c.uri_for_action('/opds/start')
 #. (c.uri_for_action("/opds/start"))
+#. (c.uri_for_action('/opds/start')
 msgid ""
 "In this example, we use FBreader, but the procedure is\n"
 "  pretty much the same for all applications. All you have to do is to\n"
@@ -1598,6 +1617,9 @@ msgstr "Elementen in de lopende tekst"
 
 msgid "Insert the file into the body at the cursor position"
 msgstr "Voeg het bestand in de hoofdtekst in bij de cursorpositie"
+
+msgid "Internal"
+msgstr ""
 
 msgid "Internal list of translations"
 msgstr "Interne lijst van vertalingen"
@@ -1693,39 +1715,16 @@ msgstr "Taken in de wachtrij voor die van jou:"
 msgid "Just packs 2 consecutives logical pages on a physical one."
 msgstr "Stopt gewoon twee achtereenvolgende logische paginas op een fysieke."
 
-msgid ""
-"Keep in mind that I’m cleaning the text and give it\n"
-"        back to you in the markup used on this site. It’s up to you to\n"
-"        check it and finally upload it. Some rarely used markup will\n"
-"        be lost in the process. Please check the preview on the next\n"
-"        step, where you can also insert images."
-msgstr ""
-"Houd in gedachten dat ik de tekst aan het opruimen\n"
-"        ben en aan je teruggeef in de opmaak die op deze site wordt\n"
-"        gebruikt. Het is aan jou om een laatste controle te doen en de\n"
-"        tekst uiteindelijk te uploaden. Bepaalde weinig gebruikte opmaak\n"
-"        zal verloren gaan in het proces. Controloreer de voorbeeldweergave\n"
-"        in de volgende stap, waar je ook afbeeldingen kunt invoegen."
-
 msgid "Keep in mind that some character may be missing in the required font."
 msgstr ""
 "Houd in gedachten dat sommige karakters niet aanwezig zouden kunnen zijn in "
 "het benodigde lettertype."
 
-msgid ""
-"Keep in mind that unusually\n"
-"        complex formatting will be stripped. Is it possible to add\n"
-"        tables and images only on the next step."
-msgstr ""
-"Houd in gedachten dat ongebruikelijk\n"
-"        complexe opmaak verwijderd wordt. Het is alleen mogelijk \n"
-"        om tabellen en afbeeldingen in te voegen, in de volgende stap."
-
-msgid "Label"
-msgstr ""
-
 msgid "Language"
 msgstr "Taal"
+
+msgid "Language ISO code (two letters)"
+msgstr ""
 
 msgid "Language code of the document (2 or 3 letters). "
 msgstr "Taalcode van het document (twee of drie letters). "
@@ -1836,9 +1835,6 @@ msgstr "Belangrijkste kanonieke hostnaam, zonder protocol"
 msgid "Main font"
 msgstr "Hoofdlettertype"
 
-msgid "Main text"
-msgstr "Hoofdtekst"
-
 msgid "Maintainer's FAQ"
 msgstr "FAQ voor beheerders"
 
@@ -1857,9 +1853,6 @@ msgstr ""
 msgid "Manage categories"
 msgstr ""
 
-msgid "Manage category types"
-msgstr ""
-
 msgid "Margins: please choose a division factor or set width and height"
 msgstr ""
 
@@ -1874,6 +1867,12 @@ msgstr ""
 
 msgid "Message"
 msgstr "Bericht"
+
+msgid "Metadata definitions"
+msgstr ""
+
+msgid "Metadata only"
+msgstr ""
 
 #. (8)
 msgid "Minimum %1 characters"
@@ -2023,6 +2022,9 @@ msgstr "Geen"
 msgid "Not a periodical"
 msgstr ""
 
+msgid "Not exposed"
+msgstr ""
+
 #. ($c->loc('Save')
 msgid ""
 "Not finished yet! Please have a look at the text and then click on \"%1\" to "
@@ -2067,6 +2069,9 @@ msgstr "Aantal paginas"
 msgid "Number of results to show on paginated pages (an integer)"
 msgstr ""
 "Aantal resultaten om weer te geven op gepagineerde paginas (een integer)"
+
+msgid "OAI-PMH Field"
+msgstr ""
 
 msgid "OPDS"
 msgstr "OPDS"
@@ -2135,8 +2140,8 @@ msgstr "PDF logo"
 msgid "PDFs cannot be used in the body."
 msgstr "PDFs kunnen niet in de hoofdtekst worden gebruikt."
 
-#. ('#ATTACH')
 #. ("#ATTACH")
+#. ('#ATTACH')
 msgid "PDFs not listed in the %1 directive will be stored but ignored."
 msgstr ""
 "PDFs niet niet vermeld staan in de %1 instructie worden wel opgeslagen maar "
@@ -2248,6 +2253,10 @@ msgstr ""
 msgid "Plain PDF"
 msgstr "Gewone PDF"
 
+#. (pending_url)
+msgid "Please approve, discard or edit it at %1"
+msgstr ""
+
 msgid ""
 "Please check your inbox, we tried to deliver a mail to the address you "
 "specified with a password reset link"
@@ -2340,12 +2349,6 @@ msgid "Please note that wrapping tags must be placed on a line by themselves."
 msgstr ""
 "Let op dat omhullende tags alleen en op een aparte regel moeten worden "
 "geplaatst."
-
-msgid ""
-"Please note that you may want to paste from a\n"
-"        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
-"        from word” button. This is supposed to preserve the markup."
-msgstr "Let op dat je tekst uit een Word/OpenOffice/LibreOffice/HTML document."
 
 msgid ""
 "Please note: without any prefix, protocol or hostname, just\n"
@@ -2574,6 +2577,9 @@ msgstr "Controleer opnieuw"
 msgid "Record deleted!"
 msgstr ""
 
+msgid "Records trying to overwrite entries with a text body will be ignored."
+msgstr ""
+
 msgid "Redirections"
 msgstr "Verwijzingen"
 
@@ -2660,9 +2666,6 @@ msgstr "Resultaten per pagina:"
 
 msgid "Resume session"
 msgstr ""
-
-msgid "Retrieved on DATE from URL"
-msgstr "Verkregen op DATUM van URL"
 
 msgid "Retrieved on March 8, 2012 from"
 msgstr "Verkregen op 8 maart 2012 van"
@@ -2901,11 +2904,6 @@ msgstr ""
 "Zodat we er zeker van kunnen zijn dat we geen wachtwoorden naar willekeurige "
 "mensen e-mailen"
 
-msgid ""
-"Some annotation codes are special and have side effects if you create them "
-"with these codes."
-msgstr ""
-
 msgid "Some fields are missing, all are required"
 msgstr "Sommige velden missen, alle zijn vereist"
 
@@ -2952,6 +2950,15 @@ msgid "Specify a whitespace-separated list of languages to activate it."
 msgstr "Specificeer een spatie-gescheiden lijst van talen om het te activeren."
 
 msgid "Spine Width (mm)"
+msgstr ""
+
+msgid "Spreadsheet"
+msgstr ""
+
+msgid "Spreadsheet Import"
+msgstr ""
+
+msgid "Spreadsheet field"
 msgstr ""
 
 msgid "Stale editing"
@@ -3058,6 +3065,9 @@ msgstr "Geteste toepassing, in deze volgorde van voorkeur"
 msgid "Text"
 msgstr ""
 
+msgid "Text body"
+msgstr ""
+
 msgid "Text body only (no title, no final pages)"
 msgstr ""
 
@@ -3109,12 +3119,22 @@ msgstr ""
 msgid "The changes will propagate automatically once you push."
 msgstr ""
 
+msgid ""
+"The default settings reflect the CSV we provide above, so you can do local "
+"changes on the CSV leaving the headers intact and upload it again to have "
+"the changes applied."
+msgstr ""
+
 #. ($uri)
 msgid "The description for %1 has been updated"
 msgstr "De beschrijving voor %1 is geupdated"
 
 msgid ""
 "The differences between the list of footnotes and references is shown below."
+msgstr ""
+
+msgid ""
+"The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX"
 msgstr ""
 
 msgid "The file uploaded is not an HTML file!"
@@ -3287,7 +3307,11 @@ msgstr "Deze herizening wordt bewerkt door iemand anders!"
 msgid "This section will not produce a slide"
 msgstr "Deze sectie zal geen slide creeeren"
 
-msgid "This setting affects only the text creation form."
+#. (                            active_default => $self->multilanguage ? 1 : 0,                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string)
+msgid ""
+"This should be set if you want to generate translation relationships between "
+"texts. If you set the same ID (an arbitrary string) on two different texts, "
+"they will appear as the same text in different languages."
 msgstr ""
 
 msgid ""
@@ -3376,8 +3400,8 @@ msgstr "Om snel toneelstukken op te maken gebruik je"
 msgid "To resume the editing you can visit the following URL"
 msgstr "Om verder te gaan met bewerken ga je naar de volgende URL"
 
-#. (loc('Update')
 #. (loc("Update"))
+#. (loc('Update')
 msgid ""
 "To save or update the templates, you need first to save\n"
 "    the options with the \"%1\" button"
@@ -3491,11 +3515,11 @@ msgid ""
 "Unfortunately, the shared repository located at %1 appeared out of sync."
 msgstr ""
 
-msgid "Unique ID for the text"
-msgstr "Unieke ID voor de tekst"
+msgid "Unique ID"
+msgstr ""
 
-#. ('my-uri-1')
 #. ("my-uri-1")
+#. ('my-uri-1')
 msgid ""
 "Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase "
 "characters and digits, optionally separated by a hyphen, e.g. %1"
@@ -3649,6 +3673,9 @@ msgstr ""
 msgid "Verbatim block"
 msgstr "Letterlijk blok"
 
+msgid "View all the details"
+msgstr ""
+
 msgid "View history"
 msgstr "Toon geschiedenis"
 
@@ -3657,6 +3684,9 @@ msgstr "Virtuele hosts"
 
 msgid "Virtual hosts, one per line"
 msgstr "Virtuele hosts, een per regel"
+
+msgid "We accept only CSV, XLS or XLSX files"
+msgstr ""
 
 msgid "What links here"
 msgstr "Wat hiernaartoe linkt"
@@ -3813,8 +3843,19 @@ msgstr "Je kunt een peer toevoegen bij %1"
 msgid "You can do so answering a simple question."
 msgstr "Je kunt het doen door een eenvoudige vraag te beantwoorden."
 
+msgid ""
+"You can paste from a Word/OpenOffice/LibreOffice/HTML document and the most "
+"relevant formatting will be preserved (bold, italics, headers)"
+msgstr ""
+
 msgid "You can tune them editing them here."
 msgstr "Je kun ze bijwerken door ze hier aan te passen."
+
+msgid ""
+"You can upload only an HTML file. Any other format (.doc, .odt, .docx, etc.) "
+"needs to be converted to HTML first. You can do that easily with e.g. "
+"LibreOffice and upload the resulting .html file."
+msgstr ""
 
 msgid ""
 "You can use the following prefixes to search a word in a specific field, "
@@ -3933,12 +3974,11 @@ msgstr "elk"
 msgid "article"
 msgstr "artikel"
 
-msgid "automatically generated if not present, using author and title"
-msgstr ""
-"automatisch gegenereerd indien niet aanwezig, op basis van auteur en titel"
-
 msgid "book"
 msgstr "boek"
+
+msgid "catalog_upload"
+msgstr ""
 
 msgid "code and monospace"
 msgstr "code en niet-proportioneel (monospace)"
@@ -3979,9 +4019,6 @@ msgstr ""
 msgid "for code, monospaced"
 msgstr "voor code, niet-proportioneel (monospace)"
 
-msgid "for display"
-msgstr "voor weergave"
-
 msgid "for poetry"
 msgstr "voor poezie"
 
@@ -4009,7 +4046,13 @@ msgstr "opmaak *niet* geinterpreteerd"
 msgid "max %1 Mb"
 msgstr ""
 
+msgid "metadata_only"
+msgstr ""
+
 msgid "minutes"
+msgstr ""
+
+msgid "mirror"
 msgstr ""
 
 msgid "new-example-uri"
@@ -4041,6 +4084,12 @@ msgstr "verwerkend"
 
 msgid "published"
 msgstr "gepubliceerd"
+
+msgid "rebuild"
+msgstr ""
+
+msgid "reindex"
+msgstr ""
 
 msgid "revision"
 msgstr "herziening"
@@ -4108,6 +4157,92 @@ msgstr ""
 "\"Oude bewerking\" betekent dat de herziening was verlaten\n"
 "    tijdens het bewerken, maar hij is er nog steeds voor het geval dat\n"
 "    iemand er verder mee wil gaan bij het bewerken van een tekst."
+
+#~ msgid ""
+#~ "An URI is a string which uniquely identifies the text\n"
+#~ "      in the archive. In theory, it could be anything, but if you want\n"
+#~ "      to set it yourself, please stick with the convention: author\n"
+#~ "      name, title, language, eventual number for disambiguation, e.g.\n"
+#~ "      errico-malatesta-anarchy-2. Please note that this is normally\n"
+#~ "      not needed"
+#~ msgstr ""
+#~ "Een URI is een tekenreeks die een unieke identificatie is voor de tekst\n"
+#~ "      in het archief. Theoretisch gezien, zou het van alles kunnen zijn,\n"
+#~ "      maar als je het zelf wil bepalen, houd je dan alsjeblieft aan de\n"
+#~ "      conventie: auteur, naam, titel, taal, eventueel een nummer om\n"
+#~ "      om dubbelzinnigheid te voorkomen, bijvoorbeeld \n"
+#~ "      errico-malatesta-anarchy-2. Let op dat dit meestal niet nodig is"
+
+#~ msgid "Custom formats for %1"
+#~ msgstr "Aangepaste formaten voor %1"
+
+#~ msgid "Desired URI"
+#~ msgstr "Gewenste URL"
+
+#~ msgid "For texts from the internet use"
+#~ msgstr "Voor teksten van het internet gebruik"
+
+#~ msgid ""
+#~ "If you have a file in .doc or .odt, you can easily convert it saving it "
+#~ "as HTML"
+#~ msgstr ""
+#~ "Als je een bestand in .doc of .odt hebt, kun je het makkelijk omzetten "
+#~ "door het op te slaan als HTML"
+
+#~ msgid ""
+#~ "Image uploading may be done on the next step, when you can\n"
+#~ "        review and preview the upload."
+#~ msgstr ""
+#~ "Uploaden van de afbeelding kan in de volgende stap worden gedaan,\n"
+#~ "        waar je de upload kunt beoordelen en een voorbeeldweergave\n"
+#~ "        kunt zien."
+
+#~ msgid ""
+#~ "Keep in mind that I’m cleaning the text and give it\n"
+#~ "        back to you in the markup used on this site. It’s up to you to\n"
+#~ "        check it and finally upload it. Some rarely used markup will\n"
+#~ "        be lost in the process. Please check the preview on the next\n"
+#~ "        step, where you can also insert images."
+#~ msgstr ""
+#~ "Houd in gedachten dat ik de tekst aan het opruimen\n"
+#~ "        ben en aan je teruggeef in de opmaak die op deze site wordt\n"
+#~ "        gebruikt. Het is aan jou om een laatste controle te doen en de\n"
+#~ "        tekst uiteindelijk te uploaden. Bepaalde weinig gebruikte opmaak\n"
+#~ "        zal verloren gaan in het proces. Controloreer de "
+#~ "voorbeeldweergave\n"
+#~ "        in de volgende stap, waar je ook afbeeldingen kunt invoegen."
+
+#~ msgid ""
+#~ "Keep in mind that unusually\n"
+#~ "        complex formatting will be stripped. Is it possible to add\n"
+#~ "        tables and images only on the next step."
+#~ msgstr ""
+#~ "Houd in gedachten dat ongebruikelijk\n"
+#~ "        complexe opmaak verwijderd wordt. Het is alleen mogelijk \n"
+#~ "        om tabellen en afbeeldingen in te voegen, in de volgende stap."
+
+#~ msgid "Main text"
+#~ msgstr "Hoofdtekst"
+
+#~ msgid ""
+#~ "Please note that you may want to paste from a\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
+#~ "        from word” button. This is supposed to preserve the markup."
+#~ msgstr ""
+#~ "Let op dat je tekst uit een Word/OpenOffice/LibreOffice/HTML document."
+
+#~ msgid "Retrieved on DATE from URL"
+#~ msgstr "Verkregen op DATUM van URL"
+
+#~ msgid "Unique ID for the text"
+#~ msgstr "Unieke ID voor de tekst"
+
+#~ msgid "automatically generated if not present, using author and title"
+#~ msgstr ""
+#~ "automatisch gegenereerd indien niet aanwezig, op basis van auteur en titel"
+
+#~ msgid "for display"
+#~ msgstr "voor weergave"
 
 #~ msgid "Sources"
 #~ msgstr "Bronnen"

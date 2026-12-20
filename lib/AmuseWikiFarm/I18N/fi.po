@@ -87,6 +87,10 @@ msgid ""
 msgstr ""
 
 #. (location)
+msgid "A new bibliographical entry has been created at %1"
+msgstr ""
+
+#. (location)
 msgid "A new text has been created at %1"
 msgstr ""
 
@@ -179,6 +183,9 @@ msgstr ""
 msgid "Added %1 sources."
 msgstr ""
 
+msgid "Additional Notes"
+msgstr ""
+
 msgid ""
 "Additional information (full date, original title, translators, credits, "
 "etc)."
@@ -187,8 +194,8 @@ msgstr "Lisätietoja (päivämäärä, alkuperäinen otsikko, kääntäjät jne.
 msgid "Additional nginx configuration"
 msgstr ""
 
-#. (c.uri_for_action('/console/unpublished')
 #. (c.uri_for_action("/console/unpublished").path)
+#. (c.uri_for_action('/console/unpublished')
 msgid ""
 "After the approval of the\n"
 "  change, it will appear under %1. There is a big red\n"
@@ -252,19 +259,8 @@ msgstr ""
 msgid "Alternate Text"
 msgstr ""
 
-msgid ""
-"An URI is a string which uniquely identifies the text\n"
-"      in the archive. In theory, it could be anything, but if you want\n"
-"      to set it yourself, please stick with the convention: author\n"
-"      name, title, language, eventual number for disambiguation, e.g.\n"
-"      errico-malatesta-anarchy-2. Please note that this is normally\n"
-"      not needed"
+msgid "Annotation"
 msgstr ""
-"URI on arkistossa olevan tekstin yksilöllisesti tunnistava\n"
-"      merkkijono. Teoriassa se voi olla mitä vaan, mutta jos haluat\n"
-"      asettaa sen itse, kannattaa noudattaa kaavaa: kirjoittaja\n"
-"      nimi, otsikko, kieli, versionumero. Esim. \n"
-"      bob-black-eroon-tyosta-2. Yleensä tätä ei tarvitse erikseen tehdä"
 
 msgid "Annotations"
 msgstr ""
@@ -273,10 +269,6 @@ msgid ""
 "Annotations are text metadata which are not included in the muse file. "
 "Examples could be: prices, catalog numbers, shelf location, working copies "
 "of large binary files, internal comments."
-msgstr ""
-
-#. ($site->canonical)
-msgid "Annotations for %1"
 msgstr ""
 
 msgid "Annotations, collections, aggregations"
@@ -324,11 +316,17 @@ msgstr ""
 msgid "Attached images"
 msgstr "Liitetyt kuvat"
 
+msgid "Attachment"
+msgstr ""
+
 msgid "Attachments"
 msgstr ""
 
 msgid "Author"
 msgstr "Kirjoittaja"
+
+msgid "Author (as displayed)"
+msgstr ""
 
 msgid "Author and title. If one side document: title."
 msgstr ""
@@ -384,6 +382,9 @@ msgid "Beamer theme"
 msgstr ""
 
 msgid "Beside topics and authors you can add more categories here"
+msgstr ""
+
+msgid "Bibliographical entry only, no text"
 msgstr ""
 
 msgid "Binding correction in millimeters (additional inner margin)"
@@ -468,15 +469,19 @@ msgstr ""
 msgid "Canonical name"
 msgstr "Kanoninen nimi"
 
+msgid "Catalog Spreadsheets"
+msgstr ""
+
 msgid "Categories"
 msgstr "Kategoriat"
 
-msgid "Category editing is disabled (autoimport file present)"
+msgid "Categories compose the headers of the muse file."
 msgstr ""
 
-#. ($site->canonical)
-#. (site.canonical)
-msgid "Category types for %1"
+msgid "Category"
+msgstr ""
+
+msgid "Category editing is disabled (autoimport file present)"
 msgstr ""
 
 msgid "Center all the sectioning titles."
@@ -613,6 +618,9 @@ msgstr "Osoitetta ei pystytty luomaan automaattisesti!"
 msgid "Couldn't build that"
 msgstr "Ei onnistunut"
 
+msgid "Cover"
+msgstr ""
+
 msgid "Cover Height (mm)"
 msgstr ""
 
@@ -637,7 +645,7 @@ msgstr ""
 msgid "Create a new annotation."
 msgstr ""
 
-msgid "Create a new category type. Please use only lowercase ASCII letters"
+msgid "Create a new category"
 msgstr ""
 
 msgid "Create a new child collection"
@@ -693,9 +701,7 @@ msgstr "Uusi teksti luotu"
 msgid "Current time"
 msgstr ""
 
-#. ($c->stash->{site}->canonical)
-#. (site.canonical)
-msgid "Custom formats for %1"
+msgid "Custom formats"
 msgstr ""
 
 msgid "Custom home page"
@@ -753,9 +759,6 @@ msgid ""
 "        term and the description."
 msgstr ""
 
-msgid "Desired URI"
-msgstr "Haluttu osoite"
-
 msgid "Destination"
 msgstr "Kohde"
 
@@ -778,6 +781,9 @@ msgid ""
 msgstr ""
 
 msgid "Disable /mirror/ URL for anonymous users"
+msgstr ""
+
+msgid "Display only, this goes into the title page"
 msgstr ""
 
 msgid "Display the latest entries on special pages"
@@ -817,6 +823,12 @@ msgid "Double bars"
 msgstr "Kaksi putkea"
 
 msgid "Download"
+msgstr ""
+
+msgid "Download Backup"
+msgstr ""
+
+msgid "Download Current Catalog CSV"
 msgstr ""
 
 msgid "Downloads"
@@ -881,9 +893,6 @@ msgstr "Muokkaa käyttäjää %1"
 
 msgid "Editing"
 msgstr "Muokataan"
-
-msgid "Effect"
-msgstr ""
 
 msgid "Email"
 msgstr "Sähköpostiosoite"
@@ -966,12 +975,6 @@ msgstr "Nykyiset uudelleenohjaukset"
 msgid "Expected pages"
 msgstr ""
 
-msgid "Exposed to OAI-PMH as shelf location code"
-msgstr ""
-
-msgid "Exposed to OAI-PMH as trade price"
-msgstr ""
-
 msgid "Failed"
 msgstr ""
 
@@ -983,6 +986,9 @@ msgstr ""
 msgid "Failed to remove Remote repository %1"
 msgstr ""
 
+msgid "Failure parsing your file"
+msgstr ""
+
 msgid "Federation"
 msgstr ""
 
@@ -990,6 +996,9 @@ msgid "Feed enclosure method (OPDS and RSS)"
 msgstr ""
 
 msgid "Fetch"
+msgstr ""
+
+msgid "Field separator for multiple values"
 msgstr ""
 
 msgid "File"
@@ -1041,6 +1050,9 @@ msgstr "Ensimmäinen ja toinen kirjoittaja"
 
 msgid "First Author, Second Author"
 msgstr "Ensimmäinen kirjoittaja, toinen kirjoittaja"
+
+msgid "First Edition Date"
+msgstr ""
 
 msgid "First slide"
 msgstr ""
@@ -1105,8 +1117,8 @@ msgid ""
 "in the body (%4), ignoring changes."
 msgstr ""
 
-msgid "For texts from the internet use"
-msgstr "Netistä otetuille teksteille"
+msgid "For texts from the internet use: Retrieved on DATE from URL"
+msgstr ""
 
 msgid "For texts without a table of content, start text on the very first page"
 msgstr "Aloita sisällysluettelottomat tekstit ensimmäiseltä sivulta"
@@ -1149,14 +1161,11 @@ msgstr ""
 msgid "General configuration"
 msgstr ""
 
-msgid "Generate Index"
+msgid "Generate Index Page"
 msgstr ""
 
 msgid "Generic (fits in A4 and Letter)"
 msgstr "Yleinen (sopii kokoihin A4 ja Letter)"
-
-msgid "Get generated URI"
-msgstr ""
 
 msgid ""
 "Get the repository HTTPS URL, e.g. https://example.com/git/test and add it "
@@ -1225,6 +1234,12 @@ msgid "Help Text"
 msgstr ""
 
 msgid "Here you can find a preview of the Beamer themes and color themes"
+msgstr ""
+
+msgid ""
+"Here you can provide a spreadsheet with your bibliographical entries. We are "
+"going to create an entry for each record. First you need to set the field "
+"names. Empty fields will be ignored."
 msgstr ""
 
 msgid ""
@@ -1315,15 +1330,18 @@ msgid ""
 "melmothx/amusewiki/issues"
 msgstr ""
 
-#. ('ssl/' _ esite.canonical _ '/key.pem')
-#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
-#. ('ssl/' _ esite.canonical _ '/cert.pem')
-#. ('ssl/' _ esite.canonical _ '/chain.pem')
 #. ("ssl/' _ esite.canonical _ '/key.pem")
 #. ("ssl/' _ esite.canonical _ '/fullchain.pem")
 #. ("ssl/' _ esite.canonical _ '/cert.pem")
 #. ("ssl/' _ esite.canonical _ '/chain.pem")
+#. ('ssl/' _ esite.canonical _ '/key.pem')
+#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
+#. ('ssl/' _ esite.canonical _ '/cert.pem')
+#. ('ssl/' _ esite.canonical _ '/chain.pem')
 msgid "If not set %1 will be looked up from the application directory."
+msgstr ""
+
+msgid "If not set, the author display is used instead."
 msgstr ""
 
 msgid ""
@@ -1392,9 +1410,10 @@ msgid ""
 "this link (click on it or copy and paste it in your browser):"
 msgstr ""
 
-msgid ""
-"If you have a file in .doc or .odt, you can easily convert it saving it as "
-"HTML"
+msgid "If you leave it blank, it will be automatically populated"
+msgstr ""
+
+msgid "If you need more fields, please see this page."
 msgstr ""
 
 msgid ""
@@ -1429,9 +1448,9 @@ msgid "Image dimensions %1 x %2 exceed limit of %3 x %4 pixels"
 msgstr ""
 
 msgid ""
-"Image uploading may be done on the next step, when you can\n"
-"        review and preview the upload."
-msgstr "Kuvien lisäämisen voi tehdä seuraavassa vaiheessa."
+"Image uploading and table formatting may be done on the next step, when you "
+"can review and preview the upload."
+msgstr ""
 
 msgid "Image url"
 msgstr "Kuvan osoite"
@@ -1442,8 +1461,14 @@ msgstr ""
 msgid "Import session"
 msgstr ""
 
+msgid "Import this sheet"
+msgstr ""
+
 msgid "Imposition schemas"
 msgstr "Taittomallit"
+
+msgid "In Creation Form"
+msgstr ""
 
 msgid "In both case you will get a reverse indentation."
 msgstr "Molemmissa tapauksissa tuloksena on käänteinen sisennys"
@@ -1455,8 +1480,8 @@ msgstr ""
 "Tekstin sisällä hakasulkeissa oleva numero tulkitaan\n"
 "         loppuviitteeksi, mikäli lopussa on vastaava viite."
 
-#. (c.uri_for_action('/opds/start')
 #. (c.uri_for_action("/opds/start"))
+#. (c.uri_for_action('/opds/start')
 msgid ""
 "In this example, we use FBreader, but the procedure is\n"
 "  pretty much the same for all applications. All you have to do is to\n"
@@ -1470,6 +1495,9 @@ msgid "Inline elements"
 msgstr "Sisäiset elementit"
 
 msgid "Insert the file into the body at the cursor position"
+msgstr ""
+
+msgid "Internal"
 msgstr ""
 
 msgid "Internal list of translations"
@@ -1553,37 +1581,14 @@ msgstr ""
 "Laittaa vain kaksi toisiaan seuraavaa loogista sivua samalle fyysiselle "
 "sivulle."
 
-msgid ""
-"Keep in mind that I’m cleaning the text and give it\n"
-"        back to you in the markup used on this site. It’s up to you to\n"
-"        check it and finally upload it. Some rarely used markup will\n"
-"        be lost in the process. Please check the preview on the next\n"
-"        step, where you can also insert images."
-msgstr ""
-"Kannattaa huomata, että ohjelma siivoaa tekstin \n"
-"        ja palauttaa sen sivuston käyttämässä merkintämuodossa. \n"
-"        Sinun tulee tarkistaa se vielä ja tehdä lopullinen lähetys.\n"
-"        Jotkut harvinaiset merkkausmuodot tulevat katoamaan.\n"
-"        Tarkista esikatselu seuraavassa vaiheessa, jossa voit myös\n"
-"        lisätä mahdolliset kuvat. "
-
 msgid "Keep in mind that some character may be missing in the required font."
 msgstr "Haluttu fontti ei välttämättä näytä kaikkia merkkejä."
 
-msgid ""
-"Keep in mind that unusually\n"
-"        complex formatting will be stripped. Is it possible to add\n"
-"        tables and images only on the next step."
-msgstr ""
-"Poikkeuksellisen monimutkaiset\n"
-"        muotoilut tullaan riisumaan. Taulukoita ja kuvia voi lisätä\n"
-"        vasta seuraavassa vaiheessa."
-
-msgid "Label"
-msgstr ""
-
 msgid "Language"
 msgstr "Kieli"
+
+msgid "Language ISO code (two letters)"
+msgstr ""
 
 msgid "Language code of the document (2 or 3 letters). "
 msgstr "Kielikoodi (2 tai 3 kirjainta)."
@@ -1694,9 +1699,6 @@ msgstr ""
 msgid "Main font"
 msgstr "Pääfontti"
 
-msgid "Main text"
-msgstr "Pääteksti"
-
 msgid "Maintainer's FAQ"
 msgstr ""
 
@@ -1715,9 +1717,6 @@ msgstr ""
 msgid "Manage categories"
 msgstr ""
 
-msgid "Manage category types"
-msgstr ""
-
 msgid "Margins: please choose a division factor or set width and height"
 msgstr ""
 
@@ -1732,6 +1731,12 @@ msgstr ""
 
 msgid "Message"
 msgstr "Viesti"
+
+msgid "Metadata definitions"
+msgstr ""
+
+msgid "Metadata only"
+msgstr ""
 
 #. (8)
 msgid "Minimum %1 characters"
@@ -1879,6 +1884,9 @@ msgstr ""
 msgid "Not a periodical"
 msgstr ""
 
+msgid "Not exposed"
+msgstr ""
+
 #. ($c->loc('Save')
 msgid ""
 "Not finished yet! Please have a look at the text and then click on \"%1\" to "
@@ -1921,6 +1929,9 @@ msgid "Number of pages"
 msgstr ""
 
 msgid "Number of results to show on paginated pages (an integer)"
+msgstr ""
+
+msgid "OAI-PMH Field"
 msgstr ""
 
 msgid "OPDS"
@@ -1989,8 +2000,8 @@ msgstr ""
 msgid "PDFs cannot be used in the body."
 msgstr ""
 
-#. ('#ATTACH')
 #. ("#ATTACH")
+#. ('#ATTACH')
 msgid "PDFs not listed in the %1 directive will be stored but ignored."
 msgstr ""
 
@@ -2099,6 +2110,10 @@ msgstr ""
 msgid "Plain PDF"
 msgstr "Puhdas PDF"
 
+#. (pending_url)
+msgid "Please approve, discard or edit it at %1"
+msgstr ""
+
 msgid ""
 "Please check your inbox, we tried to deliver a mail to the address you "
 "specified with a password reset link"
@@ -2177,15 +2192,6 @@ msgstr ""
 
 msgid "Please note that wrapping tags must be placed on a line by themselves."
 msgstr "Huomaa, että tällaiset tagit täytyy laittaa omalle rivilleen."
-
-msgid ""
-"Please note that you may want to paste from a\n"
-"        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
-"        from word” button. This is supposed to preserve the markup."
-msgstr ""
-"Huomaa, että saatat haluta liittää tekstin suoraan\n"
-"        tekstinkäsittelyohjelmasta käyttämällä \"paste from word\" -nappia.\n"
-"        näin muotoilujen pitäisi säilyä. "
 
 msgid ""
 "Please note: without any prefix, protocol or hostname, just\n"
@@ -2391,6 +2397,9 @@ msgstr "Tarkista uudelleen"
 msgid "Record deleted!"
 msgstr ""
 
+msgid "Records trying to overwrite entries with a text body will be ignored."
+msgstr ""
+
 msgid "Redirections"
 msgstr "Uudelleenohjaukset"
 
@@ -2477,9 +2486,6 @@ msgstr ""
 
 msgid "Resume session"
 msgstr ""
-
-msgid "Retrieved on DATE from URL"
-msgstr "Haettu PVM osoitteesta URL"
 
 msgid "Retrieved on March 8, 2012 from"
 msgstr "Haettu 8. maaliskuuta 2012 osoitteesta"
@@ -2716,11 +2722,6 @@ msgstr ""
 msgid "So we can be sure we are not mailing passwords to random people"
 msgstr "Jotta voimme varmistua siitä ettemme lähetä salasanoja summatyypeille"
 
-msgid ""
-"Some annotation codes are special and have side effects if you create them "
-"with these codes."
-msgstr ""
-
 msgid "Some fields are missing, all are required"
 msgstr "Jotkut kentät puuttuvat, kaikki vaaditaan"
 
@@ -2767,6 +2768,15 @@ msgid "Specify a whitespace-separated list of languages to activate it."
 msgstr ""
 
 msgid "Spine Width (mm)"
+msgstr ""
+
+msgid "Spreadsheet"
+msgstr ""
+
+msgid "Spreadsheet Import"
+msgstr ""
+
+msgid "Spreadsheet field"
 msgstr ""
 
 msgid "Stale editing"
@@ -2872,6 +2882,9 @@ msgstr ""
 msgid "Text"
 msgstr ""
 
+msgid "Text body"
+msgstr ""
+
 msgid "Text body only (no title, no final pages)"
 msgstr ""
 
@@ -2915,12 +2928,22 @@ msgstr ""
 msgid "The changes will propagate automatically once you push."
 msgstr ""
 
+msgid ""
+"The default settings reflect the CSV we provide above, so you can do local "
+"changes on the CSV leaving the headers intact and upload it again to have "
+"the changes applied."
+msgstr ""
+
 #. ($uri)
 msgid "The description for %1 has been updated"
 msgstr ""
 
 msgid ""
 "The differences between the list of footnotes and references is shown below."
+msgstr ""
+
+msgid ""
+"The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX"
 msgstr ""
 
 msgid "The file uploaded is not an HTML file!"
@@ -3071,7 +3094,11 @@ msgstr ""
 msgid "This section will not produce a slide"
 msgstr ""
 
-msgid "This setting affects only the text creation form."
+#. (                            active_default => $self->multilanguage ? 1 : 0,                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string)
+msgid ""
+"This should be set if you want to generate translation relationships between "
+"texts. If you set the same ID (an arbitrary string) on two different texts, "
+"they will appear as the same text in different languages."
 msgstr ""
 
 msgid ""
@@ -3156,8 +3183,8 @@ msgstr "Näytelmät saa muotoiltua nopeasti laittamalla ympärille tagit"
 msgid "To resume the editing you can visit the following URL"
 msgstr ""
 
-#. (loc('Update')
 #. (loc("Update"))
+#. (loc('Update')
 msgid ""
 "To save or update the templates, you need first to save\n"
 "    the options with the \"%1\" button"
@@ -3262,11 +3289,11 @@ msgid ""
 "Unfortunately, the shared repository located at %1 appeared out of sync."
 msgstr ""
 
-msgid "Unique ID for the text"
-msgstr "Yksilöllinen tunniste"
+msgid "Unique ID"
+msgstr ""
 
-#. ('my-uri-1')
 #. ("my-uri-1")
+#. ('my-uri-1')
 msgid ""
 "Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase "
 "characters and digits, optionally separated by a hyphen, e.g. %1"
@@ -3412,6 +3439,9 @@ msgstr ""
 msgid "Verbatim block"
 msgstr ""
 
+msgid "View all the details"
+msgstr ""
+
 msgid "View history"
 msgstr "Näytä historia"
 
@@ -3419,6 +3449,9 @@ msgid "Virtual hosts"
 msgstr ""
 
 msgid "Virtual hosts, one per line"
+msgstr ""
+
+msgid "We accept only CSV, XLS or XLSX files"
 msgstr ""
 
 msgid "What links here"
@@ -3552,7 +3585,18 @@ msgstr ""
 msgid "You can do so answering a simple question."
 msgstr "Sen voi tehdä vastaamalla helppoon kysymykseen."
 
+msgid ""
+"You can paste from a Word/OpenOffice/LibreOffice/HTML document and the most "
+"relevant formatting will be preserved (bold, italics, headers)"
+msgstr ""
+
 msgid "You can tune them editing them here."
+msgstr ""
+
+msgid ""
+"You can upload only an HTML file. Any other format (.doc, .odt, .docx, etc.) "
+"needs to be converted to HTML first. You can do that easily with e.g. "
+"LibreOffice and upload the resulting .html file."
 msgstr ""
 
 msgid ""
@@ -3664,10 +3708,10 @@ msgstr ""
 msgid "article"
 msgstr ""
 
-msgid "automatically generated if not present, using author and title"
-msgstr "luodaan automaattisesti kirjoittajan ja otsikon pohjalta"
-
 msgid "book"
+msgstr ""
+
+msgid "catalog_upload"
 msgstr ""
 
 msgid "code and monospace"
@@ -3709,9 +3753,6 @@ msgstr ""
 msgid "for code, monospaced"
 msgstr "koodille, tasaväliselle tekstille"
 
-msgid "for display"
-msgstr "näytölle"
-
 msgid "for poetry"
 msgstr "runoille"
 
@@ -3737,7 +3778,13 @@ msgstr ""
 msgid "max %1 Mb"
 msgstr ""
 
+msgid "metadata_only"
+msgstr ""
+
 msgid "minutes"
+msgstr ""
+
+msgid "mirror"
 msgstr ""
 
 msgid "new-example-uri"
@@ -3769,6 +3816,12 @@ msgstr "käsittelee"
 
 msgid "published"
 msgstr "julkaistu"
+
+msgid "rebuild"
+msgstr ""
+
+msgid "reindex"
+msgstr ""
 
 msgid "revision"
 msgstr "versio"
@@ -3835,6 +3888,79 @@ msgid ""
 msgstr ""
 "\"Vanha muokkaus\" tarkoittaa sitä, että versio hylättiin\n"
 "    kesken muokkauksen, mutta se on yhä odottamassa jatkajaansa"
+
+#~ msgid ""
+#~ "An URI is a string which uniquely identifies the text\n"
+#~ "      in the archive. In theory, it could be anything, but if you want\n"
+#~ "      to set it yourself, please stick with the convention: author\n"
+#~ "      name, title, language, eventual number for disambiguation, e.g.\n"
+#~ "      errico-malatesta-anarchy-2. Please note that this is normally\n"
+#~ "      not needed"
+#~ msgstr ""
+#~ "URI on arkistossa olevan tekstin yksilöllisesti tunnistava\n"
+#~ "      merkkijono. Teoriassa se voi olla mitä vaan, mutta jos haluat\n"
+#~ "      asettaa sen itse, kannattaa noudattaa kaavaa: kirjoittaja\n"
+#~ "      nimi, otsikko, kieli, versionumero. Esim. \n"
+#~ "      bob-black-eroon-tyosta-2. Yleensä tätä ei tarvitse erikseen tehdä"
+
+#~ msgid "Desired URI"
+#~ msgstr "Haluttu osoite"
+
+#~ msgid "For texts from the internet use"
+#~ msgstr "Netistä otetuille teksteille"
+
+#~ msgid ""
+#~ "Image uploading may be done on the next step, when you can\n"
+#~ "        review and preview the upload."
+#~ msgstr "Kuvien lisäämisen voi tehdä seuraavassa vaiheessa."
+
+#~ msgid ""
+#~ "Keep in mind that I’m cleaning the text and give it\n"
+#~ "        back to you in the markup used on this site. It’s up to you to\n"
+#~ "        check it and finally upload it. Some rarely used markup will\n"
+#~ "        be lost in the process. Please check the preview on the next\n"
+#~ "        step, where you can also insert images."
+#~ msgstr ""
+#~ "Kannattaa huomata, että ohjelma siivoaa tekstin \n"
+#~ "        ja palauttaa sen sivuston käyttämässä merkintämuodossa. \n"
+#~ "        Sinun tulee tarkistaa se vielä ja tehdä lopullinen lähetys.\n"
+#~ "        Jotkut harvinaiset merkkausmuodot tulevat katoamaan.\n"
+#~ "        Tarkista esikatselu seuraavassa vaiheessa, jossa voit myös\n"
+#~ "        lisätä mahdolliset kuvat. "
+
+#~ msgid ""
+#~ "Keep in mind that unusually\n"
+#~ "        complex formatting will be stripped. Is it possible to add\n"
+#~ "        tables and images only on the next step."
+#~ msgstr ""
+#~ "Poikkeuksellisen monimutkaiset\n"
+#~ "        muotoilut tullaan riisumaan. Taulukoita ja kuvia voi lisätä\n"
+#~ "        vasta seuraavassa vaiheessa."
+
+#~ msgid "Main text"
+#~ msgstr "Pääteksti"
+
+#~ msgid ""
+#~ "Please note that you may want to paste from a\n"
+#~ "        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
+#~ "        from word” button. This is supposed to preserve the markup."
+#~ msgstr ""
+#~ "Huomaa, että saatat haluta liittää tekstin suoraan\n"
+#~ "        tekstinkäsittelyohjelmasta käyttämällä \"paste from word\" "
+#~ "-nappia.\n"
+#~ "        näin muotoilujen pitäisi säilyä. "
+
+#~ msgid "Retrieved on DATE from URL"
+#~ msgstr "Haettu PVM osoitteesta URL"
+
+#~ msgid "Unique ID for the text"
+#~ msgstr "Yksilöllinen tunniste"
+
+#~ msgid "automatically generated if not present, using author and title"
+#~ msgstr "luodaan automaattisesti kirjoittajan ja otsikon pohjalta"
+
+#~ msgid "for display"
+#~ msgstr "näytölle"
 
 #~ msgid "Sources"
 #~ msgstr "Lähdetiedostot"

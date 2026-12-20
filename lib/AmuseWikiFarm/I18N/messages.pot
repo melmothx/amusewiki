@@ -36,7 +36,7 @@ msgid "%1 on mobile"
 msgstr ""
 
 #. (text.pages_estimated)
-#: root/src/include/show_type_and_number_of_pages.tt:45
+#: root/src/include/show_type_and_number_of_pages.tt:51
 msgid "%1 pp."
 msgstr ""
 
@@ -48,11 +48,11 @@ msgstr ""
 msgid "(narrowest)"
 msgstr ""
 
-#: root/src/edit/edit.tt:227
+#: root/src/edit/edit.tt:224
 msgid "(smart quotes, links, footnotes, etc.)"
 msgstr ""
 
-#: root/src/admin/edit.tt:673
+#: root/src/admin/edit.tt:671
 msgid "(use that as main link in static mirror as well)"
 msgstr ""
 
@@ -60,7 +60,7 @@ msgstr ""
 msgid "(widest)"
 msgstr ""
 
-#: root/src/edit/edit.tt:426
+#: root/src/edit/edit.tt:423
 msgid "A blank line (or more blank lines) starts a new paragraph."
 msgstr ""
 
@@ -74,25 +74,25 @@ msgid ""
 "              a new one."
 msgstr ""
 
-#: root/src/edit/edit.tt:544
+#: root/src/edit/edit.tt:541
 msgid ""
 "A footnote is a line which starts with a number between square\n"
 "          brackets, with no leading whitespace."
 msgstr ""
 
-#: root/src/edit/edit.tt:429
+#: root/src/edit/edit.tt:426
 msgid "A line which starts with 2 or more whitespaces is a quotation."
 msgstr ""
 
-#: root/src/edit/edit.tt:436
+#: root/src/edit/edit.tt:433
 msgid "A line which starts with 20 or more whitespaces is right-aligned."
 msgstr ""
 
-#: root/src/edit/edit.tt:432
+#: root/src/edit/edit.tt:429
 msgid "A line which starts with 6 or more whitespaces is centered."
 msgstr ""
 
-#: root/src/admin/edit.tt:696
+#: root/src/admin/edit.tt:694
 msgid ""
 "A list of links and labels to insert into the top\n"
 "            bar. One per line, first the url, then the label,\n"
@@ -100,15 +100,20 @@ msgid ""
 msgstr ""
 
 #. (location)
-#: mkits/newtext/body.txt:1
+#: mkits/newtext/body.txt:2
+msgid "A new bibliographical entry has been created at %1"
+msgstr ""
+
+#. (location)
+#: mkits/newtext/body.txt:6
 msgid "A new text has been created at %1"
 msgstr ""
 
-#: root/src/edit/edit.tt:689
+#: root/src/edit/edit.tt:686
 msgid "A nice title"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1399
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1401
 msgid "A4 imposed PDF"
 msgstr ""
 
@@ -132,19 +137,19 @@ msgstr ""
 msgid "Access token"
 msgstr ""
 
-#: root/src/bookbuilder/index.tt:19 root/src/console/alias_display.tt:154 root/src/console/git_display.tt:16 root/src/include/preamble.tt:140 root/src/include/preamble.tt:193 root/src/publish/pending.tt:17
+#: root/src/bookbuilder/index.tt:19 root/src/console/alias_display.tt:154 root/src/console/git_display.tt:16 root/src/include/preamble.tt:127 root/src/include/preamble.tt:73 root/src/publish/pending.tt:17
 msgid "Action"
 msgstr ""
 
-#: root/src/admin/edit.tt:264
+#: root/src/admin/edit.tt:272
 msgid "Activate the blog-style look and feel"
 msgstr ""
 
-#: root/src/admin/edit.tt:111 root/src/admin/list.tt:13 root/src/admin/show_user_details.tt:38 root/src/admin/show_users.tt:11 root/src/console/list_categories.tt:13 root/src/federation/show.tt:32 root/src/settings/annotations.tt:45 root/src/settings/categories.tt:12 root/src/settings/formats.tt:11 root/src/siteadmin/show_users.tt:11
+#: root/src/admin/edit.tt:119 root/src/admin/list.tt:13 root/src/admin/show_user_details.tt:38 root/src/admin/show_users.tt:11 root/src/console/list_categories.tt:13 root/src/federation/show.tt:32 root/src/settings/categories.tt:12 root/src/settings/formats.tt:11 root/src/siteadmin/show_users.tt:11
 msgid "Active"
 msgstr ""
 
-#: root/src/federation/show.tt:106 root/src/include/preamble.tt:162 root/src/include/preamble.tt:215
+#: root/src/federation/show.tt:106 root/src/include/preamble.tt:149 root/src/include/preamble.tt:95
 msgid "Add"
 msgstr ""
 
@@ -152,11 +157,11 @@ msgstr ""
 msgid "Add a cover image (PNG or JPG)"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:66 root/src/layout.tt:326 root/src/layout.tt:660 root/src/layout.tt:663 root/src/layout.tt:818
+#: lib/AmuseWikiFarm/Controller/Edit.pm:66 root/src/layout.tt:326 root/src/layout.tt:665 root/src/layout.tt:668 root/src/layout.tt:823
 msgid "Add a new text"
 msgstr ""
 
-#: root/src/edit/edit.tt:185
+#: root/src/edit/edit.tt:182
 msgid "Add an attachment"
 msgstr ""
 
@@ -168,11 +173,11 @@ msgstr ""
 msgid "Add new remote repository"
 msgstr ""
 
-#: root/src/edit/edit.tt:288
+#: root/src/edit/edit.tt:285
 msgid "Add non-breaking spaces where appropriate for the language"
 msgstr ""
 
-#: root/src/admin/edit.tt:821
+#: root/src/admin/edit.tt:819
 msgid "Add paginator for text listing when the number of texts is greater than (integer)"
 msgstr ""
 
@@ -196,11 +201,11 @@ msgstr ""
 msgid "Add the whole text"
 msgstr ""
 
-#: root/src/include/preamble.tt:316 root/src/include/preamble.tt:317
+#: root/src/include/preamble.tt:249 root/src/include/preamble.tt:250
 msgid "Add this text to the bookbuilder"
 msgstr ""
 
-#: root/src/settings/categories.tt:15
+#: root/src/settings/categories.tt:16
 msgid "Add to colophon"
 msgstr ""
 
@@ -217,16 +222,20 @@ msgstr ""
 msgid "Added %1 sources."
 msgstr ""
 
-#: root/src/edit/edit.tt:725
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1880
+msgid "Additional Notes"
+msgstr ""
+
+#: root/src/edit/edit.tt:722
 msgid "Additional information (full date, original title, translators, credits, etc)."
 msgstr ""
 
-#: root/src/admin/edit.tt:129
+#: root/src/admin/edit.tt:137
 msgid "Additional nginx configuration"
 msgstr ""
 
-#. (c.uri_for_action('/console/unpublished')
 #. (c.uri_for_action("/console/unpublished").path)
+#. (c.uri_for_action('/console/unpublished')
 #: root/src/help/faq.tt:76 root/src/help/faq.tt:77
 msgid ""
 "After the approval of the\n"
@@ -238,7 +247,7 @@ msgstr ""
 msgid "Age:"
 msgstr ""
 
-#: root/src/include/preamble.tt:194
+#: root/src/include/preamble.tt:128
 msgid "Aggregation"
 msgstr ""
 
@@ -246,7 +255,7 @@ msgstr ""
 msgid "Aggregation editing is disabled (autoimport file present)"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Aggregation.pm:27 root/src/aggregation/manage.tt:54 root/src/include/preamble.tt:189 root/src/layout.tt:486
+#: lib/AmuseWikiFarm/Controller/Aggregation.pm:27 root/src/aggregation/manage.tt:54 root/src/include/preamble.tt:123 root/src/layout.tt:499
 msgid "Aggregations"
 msgstr ""
 
@@ -254,11 +263,11 @@ msgstr ""
 msgid "Alias"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:250
+#: lib/AmuseWikiFarm/Controller/Console.pm:254
 msgid "Alias can't point to itself"
 msgstr ""
 
-#: root/src/edit/edit.tt:621
+#: root/src/edit/edit.tt:618
 msgid ""
 "All kind of lists start with one or more leading\n"
 "        whitespace."
@@ -268,7 +277,7 @@ msgstr ""
 msgid "All languages"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Publish.pm:82 root/src/layout.tt:462
+#: lib/AmuseWikiFarm/Controller/Publish.pm:82 root/src/layout.tt:469
 msgid "All revisions"
 msgstr ""
 
@@ -280,15 +289,15 @@ msgstr ""
 msgid "All users"
 msgstr ""
 
-#: root/src/admin/edit.tt:651
+#: root/src/admin/edit.tt:649
 msgid "Allow Unicode URIs for categories (author, topics). Recommended for non-latin scripts."
 msgstr ""
 
-#: root/src/admin/edit.tt:440
+#: root/src/admin/edit.tt:448
 msgid "Allow binary uploads to logged in users: list of whitespace separate file extensions"
 msgstr ""
 
-#: root/src/edit/edit.tt:798
+#: root/src/edit/edit.tt:795
 msgid ""
 "Also produce slides\n"
 "          from the document. Each section, no matter how deep, will\n"
@@ -302,30 +311,19 @@ msgstr ""
 msgid "Alternate Text"
 msgstr ""
 
-#: root/src/edit/newtext.tt:295
-msgid ""
-"An URI is a string which uniquely identifies the text\n"
-"      in the archive. In theory, it could be anything, but if you want\n"
-"      to set it yourself, please stick with the convention: author\n"
-"      name, title, language, eventual number for disambiguation, e.g.\n"
-"      errico-malatesta-anarchy-2. Please note that this is normally\n"
-"      not needed"
+#: root/src/settings/categories.tt:133
+msgid "Annotation"
 msgstr ""
 
-#: root/src/include/annotation-editor.tt:5 root/src/layout.tt:493
+#: root/src/include/annotation-editor.tt:5
 msgid "Annotations"
 msgstr ""
 
-#: root/src/settings/annotations.tt:8
+#: root/src/settings/categories.tt:208
 msgid "Annotations are text metadata which are not included in the muse file. Examples could be: prices, catalog numbers, shelf location, working copies of large binary files, internal comments."
 msgstr ""
 
-#. ($site->canonical)
-#: lib/AmuseWikiFarm/Controller/Settings.pm:264
-msgid "Annotations for %1"
-msgstr ""
-
-#: root/src/include/preamble.tt:303 root/src/include/preamble.tt:304
+#: root/src/include/preamble.tt:236 root/src/include/preamble.tt:237
 msgid "Annotations, collections, aggregations"
 msgstr ""
 
@@ -341,7 +339,7 @@ msgstr ""
 msgid "Anthology Name"
 msgstr ""
 
-#: root/src/admin/edit.tt:1368
+#: root/src/admin/edit.tt:1366
 msgid "Apache is not currently supported"
 msgstr ""
 
@@ -349,7 +347,7 @@ msgstr ""
 msgid "Archive"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Monthly.pm:35 lib/AmuseWikiFarm/Controller/Monthly.pm:39 root/src/admin/edit.tt:776 root/src/layout.tt:307 root/src/layout.tt:308
+#: lib/AmuseWikiFarm/Controller/Monthly.pm:35 lib/AmuseWikiFarm/Controller/Monthly.pm:39 root/src/admin/edit.tt:774 root/src/layout.tt:307 root/src/layout.tt:308
 msgid "Archive by month"
 msgstr ""
 
@@ -369,11 +367,11 @@ msgstr ""
 msgid "As regular image in the body"
 msgstr ""
 
-#: root/src/edit/newtext.tt:329
+#: root/src/edit/newtext.tt:227
 msgid "Assign text to aggregations"
 msgstr ""
 
-#: root/src/edit/newtext.tt:319
+#: root/src/edit/newtext.tt:214
 msgid "Assign text to collections"
 msgstr ""
 
@@ -385,12 +383,20 @@ msgstr ""
 msgid "Attached images"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Attachments.pm:33 mkits/commit/body.txt:28 root/src/layout.tt:500 root/src/publish/pending.tt:15
+#: root/src/edit/newtext.tt:266
+msgid "Attachment"
+msgstr ""
+
+#: lib/AmuseWikiFarm/Controller/Attachments.pm:33 mkits/commit/body.txt:28 root/src/layout.tt:505 root/src/publish/pending.tt:15
 msgid "Attachments"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Title.pm:1905 root/src/bookbuilder/index.tt:121 root/src/console/unpublished.tt:9 root/src/edit/newtext.tt:78
+#: lib/AmuseWikiFarm/Schema/Result/Title.pm:1987 root/src/bookbuilder/index.tt:121 root/src/console/unpublished.tt:9 root/src/edit/newtext.tt:42
 msgid "Author"
+msgstr ""
+
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1869
+msgid "Author (as displayed)"
 msgstr ""
 
 #: root/src/include/bbform.tt:615
@@ -405,15 +411,15 @@ msgstr ""
 msgid "Authorize your IP, if needed"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Title.pm:1905
+#: lib/AmuseWikiFarm/Schema/Result/Title.pm:1987
 msgid "Authors"
 msgstr ""
 
-#: root/src/admin/edit.tt:798
+#: root/src/admin/edit.tt:796
 msgid "Authors and topics listing"
 msgstr ""
 
-#: root/src/edit/edit.tt:700
+#: root/src/edit/edit.tt:697
 msgid "Authors for indexing"
 msgstr ""
 
@@ -421,15 +427,15 @@ msgstr ""
 msgid "Auto"
 msgstr ""
 
-#: root/src/edit/preview.tt:83
+#: root/src/edit/preview.tt:21
 msgid "Automatically generated"
 msgstr ""
 
-#: root/src/admin/edit.tt:1359
+#: root/src/admin/edit.tt:1357
 msgid "Automatically request and renew SSL certificates from Let's Encrypt"
 msgstr ""
 
-#: root/src/admin/edit.tt:446
+#: root/src/admin/edit.tt:454
 msgid "Available"
 msgstr ""
 
@@ -445,7 +451,7 @@ msgstr ""
 msgid "Back to the text"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:266
+#: lib/AmuseWikiFarm/Controller/Console.pm:270
 msgid "Bad request"
 msgstr ""
 
@@ -453,19 +459,23 @@ msgstr ""
 msgid "Bad type. This is a bug"
 msgstr ""
 
-#: root/src/admin/edit.tt:1068
+#: root/src/admin/edit.tt:1066
 msgid "Beamer color theme"
 msgstr ""
 
-#: root/src/admin/edit.tt:1051
+#: root/src/admin/edit.tt:1049
 msgid "Beamer theme"
 msgstr ""
 
-#: root/src/admin/edit.tt:487
+#: root/src/admin/edit.tt:495
 msgid "Beside topics and authors you can add more categories here"
 msgstr ""
 
-#: root/src/admin/edit.tt:950 root/src/include/bbform.tt:266
+#: root/src/edit/newtext.tt:244
+msgid "Bibliographical entry only, no text"
+msgstr ""
+
+#: root/src/admin/edit.tt:948 root/src/include/bbform.tt:266
 msgid "Binding correction in millimeters (additional inner margin)"
 msgstr ""
 
@@ -485,7 +495,7 @@ msgid ""
 "                together."
 msgstr ""
 
-#: root/src/admin/edit.tt:249
+#: root/src/admin/edit.tt:257
 msgid "Blog"
 msgstr ""
 
@@ -497,15 +507,15 @@ msgstr ""
 msgid "Bold"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/BookCovers.pm:17 root/src/layout.tt:524
+#: lib/AmuseWikiFarm/Controller/BookCovers.pm:17 root/src/layout.tt:529
 msgid "Book Covers"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/BookBuilder.pm:72 root/src/layout.tt:623 root/src/layout.tt:627
+#: lib/AmuseWikiFarm/Controller/BookBuilder.pm:72 root/src/layout.tt:628 root/src/layout.tt:632
 msgid "Bookbuilder"
 msgstr ""
 
-#: root/src/admin/edit.tt:528
+#: root/src/admin/edit.tt:526
 msgid "Bookbuilder page limit (integer)"
 msgstr ""
 
@@ -513,11 +523,11 @@ msgstr ""
 msgid "Build it"
 msgstr ""
 
-#: root/src/settings/categories.tt:69 root/src/settings/categories.tt:98
+#: root/src/settings/categories.tt:100 root/src/settings/categories.tt:109 root/src/settings/categories.tt:71
 msgid "Built-in"
 msgstr ""
 
-#: root/src/edit/edit.tt:150
+#: root/src/edit/edit.tt:147
 msgid "Bump Publication Date"
 msgstr ""
 
@@ -556,15 +566,15 @@ msgstr ""
 msgid "By title Z-A"
 msgstr ""
 
-#: root/src/admin/edit.tt:391
+#: root/src/admin/edit.tt:399
 msgid "CSS Alternate Theme (Dark mode, optional)"
 msgstr ""
 
-#: root/src/admin/edit.tt:375
+#: root/src/admin/edit.tt:383
 msgid "CSS Theme"
 msgstr ""
 
-#: root/src/aggregation/edit.tt:228 root/src/include/bulk_job.tt:37
+#: root/src/aggregation/edit.tt:228 root/src/console/upload_spreadsheet.tt:17 root/src/include/bulk_job.tt:39
 msgid "Cancel"
 msgstr ""
 
@@ -572,25 +582,31 @@ msgstr ""
 msgid "Canonical name"
 msgstr ""
 
-#: root/src/edit/newtext.tt:118
+#: lib/AmuseWikiFarm/Controller/Console.pm:445 root/src/layout.tt:443 root/src/tasks/show_bulk_job.tt:21
+msgid "Catalog Spreadsheets"
+msgstr ""
+
+#: root/src/edit/newtext.tt:104
 msgid "Categories"
+msgstr ""
+
+#: root/src/settings/categories.tt:195
+msgid "Categories compose the headers of the muse file."
+msgstr ""
+
+#: root/src/settings/categories.tt:34
+msgid "Category"
 msgstr ""
 
 #: lib/AmuseWikiFarm/Controller/Category.pm:294
 msgid "Category editing is disabled (autoimport file present)"
 msgstr ""
 
-#. ($site->canonical)
-#. (site.canonical)
-#: lib/AmuseWikiFarm/Controller/Settings.pm:223 root/src/layout.tt:544
-msgid "Category types for %1"
-msgstr ""
-
-#: root/src/edit/edit.tt:771 root/src/include/bbform.tt:644
+#: root/src/edit/edit.tt:768 root/src/include/bbform.tt:644
 msgid "Center all the sectioning titles."
 msgstr ""
 
-#: root/src/edit/edit.tt:767 root/src/include/bbform.tt:637
+#: root/src/edit/edit.tt:764 root/src/include/bbform.tt:637
 msgid "Center the chapter titles."
 msgstr ""
 
@@ -602,18 +618,18 @@ msgstr ""
 msgid "Changes applied"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Settings.pm:239 lib/AmuseWikiFarm/Controller/Settings.pm:280
+#: lib/AmuseWikiFarm/Controller/Settings.pm:240
 msgid "Changes applied."
 msgstr ""
 
 #. ($c->stash->{revision}->title->uri)
 #. (revision.title.uri)
 #. (author_title)
-#: lib/AmuseWikiFarm/Controller/Edit.pm:714 mkits/commit/body.txt:1 root/src/edit/diff.tt:4
+#: lib/AmuseWikiFarm/Controller/Edit.pm:769 mkits/commit/body.txt:1 root/src/edit/diff.tt:4
 msgid "Changes for %1"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:631
+#: lib/AmuseWikiFarm/Controller/Edit.pm:163 lib/AmuseWikiFarm/Controller/Edit.pm:686
 msgid "Changes saved, thanks! They are now waiting to be published"
 msgstr ""
 
@@ -624,7 +640,7 @@ msgid ""
 "#DELETED directive in the text header with a special syntax:"
 msgstr ""
 
-#: root/src/edit/edit.tt:408
+#: root/src/edit/edit.tt:405
 msgid "Chapter"
 msgstr ""
 
@@ -636,7 +652,7 @@ msgstr ""
 msgid "Chapter, only for chapter divisions in books"
 msgstr ""
 
-#: root/src/edit/edit.tt:160 root/src/edit/edit.tt:368
+#: root/src/edit/edit.tt:157 root/src/edit/edit.tt:365
 msgid "Cheatsheet for the markup"
 msgstr ""
 
@@ -648,7 +664,7 @@ msgstr ""
 msgid "Check mail sending and send mail to:"
 msgstr ""
 
-#: root/src/admin/edit.tt:913 root/src/include/bbform.tt:170
+#: root/src/admin/edit.tt:911 root/src/include/bbform.tt:170
 msgid "Choose a paper format"
 msgstr ""
 
@@ -672,15 +688,15 @@ msgstr ""
 msgid "Clone"
 msgstr ""
 
-#: root/src/text.tt:15 root/src/text.tt:237 root/src/text.tt:255 root/src/text.tt:7
+#: root/src/text.tt:15 root/src/text.tt:247 root/src/text.tt:265 root/src/text.tt:7
 msgid "Close"
 msgstr ""
 
-#: root/src/settings/annotations.tt:16 root/src/settings/annotations.tt:41 root/src/settings/categories.tt:9 root/src/settings/formats.tt:8
+#: root/src/settings/categories.tt:9 root/src/settings/formats.tt:8
 msgid "Code"
 msgstr ""
 
-#: root/src/include/preamble.tt:141
+#: root/src/include/preamble.tt:74
 msgid "Collection"
 msgstr ""
 
@@ -696,11 +712,11 @@ msgstr ""
 msgid "Collection has been updated"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Nodes.pm:30 root/src/include/preamble.tt:136 root/src/layout.tt:265 root/src/layout.tt:480 root/src/nodes/node_root.tt:5
+#: lib/AmuseWikiFarm/Controller/Nodes.pm:30 root/src/include/preamble.tt:69 root/src/layout.tt:265 root/src/layout.tt:493 root/src/nodes/node_root.tt:5
 msgid "Collections"
 msgstr ""
 
-#: root/src/edit/preview.tt:95
+#: root/src/edit/preview.tt:33
 msgid "Colophon (displayed in the generated files):"
 msgstr ""
 
@@ -708,7 +724,7 @@ msgstr ""
 msgid "Columns for the left side of the editing page, with the editing box (out of 12)"
 msgstr ""
 
-#: root/src/edit/edit.tt:701 root/src/edit/edit.tt:716 root/src/edit/newtext.tt:108
+#: root/src/edit/edit.tt:698 root/src/edit/edit.tt:713 root/src/edit/newtext.tt:174
 msgid "Comma or semicolon separated list"
 msgstr ""
 
@@ -720,7 +736,7 @@ msgstr ""
 msgid "Commit ID"
 msgstr ""
 
-#: root/src/admin/jobs.tt:64 root/src/include/bulk_job.tt:15
+#: root/src/admin/jobs.tt:64 root/src/include/bulk_job.tt:17
 msgid "Completed"
 msgstr ""
 
@@ -736,7 +752,7 @@ msgstr ""
 msgid "Conflict"
 msgstr ""
 
-#: root/src/edit/edit.tt:763 root/src/include/bbform.tt:567
+#: root/src/edit/edit.tt:760 root/src/include/bbform.tt:567
 msgid "Continuous footnote numbering across the whole document."
 msgstr ""
 
@@ -744,7 +760,7 @@ msgstr ""
 msgid "Convert to archive markup"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4648
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4890
 msgid "Copyright notice"
 msgstr ""
 
@@ -752,12 +768,16 @@ msgstr ""
 msgid "Couldn't add the text"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1777
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1800
 msgid "Couldn't automatically generate the URI!"
 msgstr ""
 
 #: lib/AmuseWikiFarm/Controller/BookBuilder.pm:139
 msgid "Couldn't build that"
+msgstr ""
+
+#: root/src/edit/newtext.tt:274
+msgid "Cover"
 msgstr ""
 
 #: root/src/bookcovers/edit.tt:34
@@ -772,7 +792,7 @@ msgstr ""
 msgid "Cover removed"
 msgstr ""
 
-#: root/src/bookcovers/listing.tt:93 root/src/console/alias_display.tt:105 root/src/console/alias_display.tt:137 root/src/edit/newtext.tt:350 root/src/nodes/node_root.tt:12 root/src/nodes/node_root.tt:76
+#: root/src/bookcovers/listing.tt:93 root/src/console/alias_display.tt:105 root/src/console/alias_display.tt:137 root/src/edit/newtext.tt:373 root/src/nodes/node_root.tt:12 root/src/nodes/node_root.tt:76
 msgid "Create"
 msgstr ""
 
@@ -788,12 +808,12 @@ msgstr ""
 msgid "Create a new aggregation for this series"
 msgstr ""
 
-#: root/src/settings/annotations.tt:96
+#: root/src/settings/categories.tt:206
 msgid "Create a new annotation."
 msgstr ""
 
-#: root/src/settings/categories.tt:107
-msgid "Create a new category type. Please use only lowercase ASCII letters"
+#: root/src/settings/categories.tt:193
+msgid "Create a new category"
 msgstr ""
 
 #: root/src/nodes/display.tt:26 root/src/nodes/display.tt:30
@@ -804,7 +824,7 @@ msgstr ""
 msgid "Create a new format"
 msgstr ""
 
-#: root/src/layout.tt:518 root/src/user/create.tt:3
+#: root/src/layout.tt:523 root/src/user/create.tt:3
 msgid "Create a new librarian"
 msgstr ""
 
@@ -856,7 +876,7 @@ msgstr ""
 msgid "Created by"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:113 root/src/publish/pending.tt:98
+#: lib/AmuseWikiFarm/Controller/Edit.pm:171 root/src/publish/pending.tt:98
 msgid "Created new text"
 msgstr ""
 
@@ -864,21 +884,19 @@ msgstr ""
 msgid "Current time"
 msgstr ""
 
-#. ($c->stash->{site}->canonical)
-#. (site.canonical)
-#: lib/AmuseWikiFarm/Controller/Settings.pm:48 lib/AmuseWikiFarm/Controller/Settings.pm:78 root/src/layout.tt:538
-msgid "Custom formats for %1"
+#: lib/AmuseWikiFarm/Controller/Settings.pm:47 lib/AmuseWikiFarm/Controller/Settings.pm:77 root/src/layout.tt:543
+msgid "Custom formats"
 msgstr ""
 
-#: root/src/admin/edit.tt:362
+#: root/src/admin/edit.tt:370
 msgid "Custom home page"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:144 root/src/bookbuilder/index.tt:132 root/src/edit/preview.tt:39 root/src/include/preamble.tt:56 root/src/publish/pending.tt:26
+#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:145 lib/AmuseWikiFarm/Schema/Result/Site.pm:4926 root/src/bookbuilder/index.tt:132 root/src/publish/pending.tt:26
 msgid "Date"
 msgstr ""
 
-#: root/src/edit/edit.tt:720 root/src/edit/newtext.tt:134
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4925 root/src/edit/edit.tt:717
 msgid "Date of the original publication"
 msgstr ""
 
@@ -890,15 +908,15 @@ msgstr ""
 msgid "Default"
 msgstr ""
 
-#: root/src/admin/edit.tt:347
+#: root/src/admin/edit.tt:355
 msgid "Default sorting for the category text list"
 msgstr ""
 
-#: root/src/admin/edit.tt:841
+#: root/src/admin/edit.tt:839
 msgid "Default value if blank:"
 msgstr ""
 
-#: root/src/layout.tt:468
+#: root/src/layout.tt:475
 msgid "Deferred/Deleted texts"
 msgstr ""
 
@@ -925,22 +943,18 @@ msgid ""
 "    published. Otherwise deleting it you'll lose the unpublished changes"
 msgstr ""
 
-#: root/src/aggregation/edit.tt:136 root/src/aggregation/edit_series.tt:68 root/src/attachments/edit.tt:32 root/src/attachments/list.tt:24 root/src/settings/edit_format.tt:25 root/src/settings/formats.tt:10
+#: root/src/aggregation/edit.tt:136 root/src/aggregation/edit_series.tt:68 root/src/attachments/edit.tt:32 root/src/attachments/list.tt:24 root/src/console/upload_spreadsheet.tt:56 root/src/settings/edit_format.tt:25 root/src/settings/formats.tt:10
 msgid "Description"
 msgstr ""
 
-#: root/src/edit/edit.tt:631 root/src/edit/edit.tt:632
+#: root/src/edit/edit.tt:628 root/src/edit/edit.tt:629
 msgid "Description item"
 msgstr ""
 
-#: root/src/edit/edit.tt:635
+#: root/src/edit/edit.tt:632
 msgid ""
 "Description lists use a double colon to separate the\n"
 "        term and the description."
-msgstr ""
-
-#: root/src/edit/newtext.tt:13 root/src/edit/newtext.tt:283
-msgid "Desired URI"
 msgstr ""
 
 #: root/src/console/alias_display.tt:151 root/src/include/mirror-infos.tt:25
@@ -963,18 +977,22 @@ msgstr ""
 msgid "Differences"
 msgstr ""
 
-#: root/src/admin/edit.tt:153
+#: root/src/admin/edit.tt:161
 msgid ""
 "Directory with templates in the site repository, e.g.\n"
 "        \"templates\" (ASCII only). Do not set it unless you know\n"
 "        exactly what you are doing"
 msgstr ""
 
-#: root/src/admin/edit.tt:555
+#: root/src/admin/edit.tt:553
 msgid "Disable /mirror/ URL for anonymous users"
 msgstr ""
 
-#: root/src/admin/edit.tt:628
+#: root/src/edit/newtext.tt:50
+msgid "Display only, this goes into the title page"
+msgstr ""
+
+#: root/src/admin/edit.tt:626
 msgid "Display the latest entries on special pages"
 msgstr ""
 
@@ -982,7 +1000,7 @@ msgstr ""
 msgid "Display url as"
 msgstr ""
 
-#: root/src/admin/edit.tt:930 root/src/include/bbform.tt:247
+#: root/src/admin/edit.tt:928 root/src/include/bbform.tt:247
 msgid "Division factor"
 msgstr ""
 
@@ -990,11 +1008,11 @@ msgstr ""
 msgid "Do not create a cover page and start the text on the first page"
 msgstr ""
 
-#: root/src/admin/edit.tt:604
+#: root/src/admin/edit.tt:602
 msgid "Do not enforce save message"
 msgstr ""
 
-#: root/src/admin/edit.tt:123
+#: root/src/admin/edit.tt:131
 msgid "Do not redirect aliases to canonical"
 msgstr ""
 
@@ -1006,7 +1024,7 @@ msgstr ""
 msgid "Do you also need a cover?"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:142
+#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:143
 msgid "Document type"
 msgstr ""
 
@@ -1018,15 +1036,23 @@ msgstr ""
 msgid "Done"
 msgstr ""
 
-#: root/src/edit/edit.tt:682
+#: root/src/edit/edit.tt:679
 msgid "Double bars"
 msgstr ""
 
-#: root/src/aggregation/edit.tt:158 root/src/bookcovers/edit.tt:12 root/src/bookcovers/edit.tt:235 root/src/bookcovers/edit.tt:247 root/src/bookcovers/listing.tt:23 root/src/include/annotation-display.tt:13
+#: root/src/aggregation/edit.tt:158 root/src/bookcovers/edit.tt:12 root/src/bookcovers/edit.tt:235 root/src/bookcovers/edit.tt:247 root/src/bookcovers/listing.tt:23 root/src/include/annotation-display.tt:13 root/src/include/text-metadata.tt:55
 msgid "Download"
 msgstr ""
 
-#: root/src/include/preamble.tt:246
+#: root/src/layout.tt:481
+msgid "Download Backup"
+msgstr ""
+
+#: root/src/console/upload_spreadsheet.tt:28
+msgid "Download Current Catalog CSV"
+msgstr ""
+
+#: root/src/include/preamble.tt:180
 msgid "Downloads"
 msgstr ""
 
@@ -1038,11 +1064,11 @@ msgstr ""
 msgid "E.g. some word AND title:\"My Title\" AND author:Author OR year:2017"
 msgstr ""
 
-#: root/src/admin/edit.tt:664
+#: root/src/admin/edit.tt:662
 msgid "EPUB"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1237
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1239
 msgid "EPUB (for mobile devices)"
 msgstr ""
 
@@ -1050,7 +1076,7 @@ msgstr ""
 msgid "EPUB + HTML"
 msgstr ""
 
-#: root/src/include/bulk_job.tt:19
+#: root/src/include/bulk_job.tt:21
 msgid "ETA"
 msgstr ""
 
@@ -1071,15 +1097,15 @@ msgid "Edit attachment description"
 msgstr ""
 
 #. ($format->format_name)
-#: lib/AmuseWikiFarm/Controller/Settings.pm:149
+#: lib/AmuseWikiFarm/Controller/Settings.pm:148
 msgid "Edit format %1"
 msgstr ""
 
-#: root/src/layout.tt:589
+#: root/src/layout.tt:594
 msgid "Edit full site configuration"
 msgstr ""
 
-#: root/src/admin/edit.tt:1313 root/src/user/edit.tt:17 root/src/user/edit_options.tt:16
+#: root/src/admin/edit.tt:1311 root/src/user/edit.tt:17 root/src/user/edit_options.tt:16
 msgid "Edit screen layout options"
 msgstr ""
 
@@ -1088,7 +1114,7 @@ msgstr ""
 msgid "Edit site %1"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Settings.pm:33 root/src/layout.tt:532
+#: lib/AmuseWikiFarm/Controller/Settings.pm:33 root/src/layout.tt:537
 msgid "Edit site configuration"
 msgstr ""
 
@@ -1096,7 +1122,7 @@ msgstr ""
 msgid "Edit the text you want to unpublish and add this line to the header:"
 msgstr ""
 
-#: root/src/include/preamble.tt:284 root/src/include/preamble.tt:285
+#: root/src/include/preamble.tt:218 root/src/include/preamble.tt:219
 msgid "Edit this text"
 msgstr ""
 
@@ -1105,12 +1131,8 @@ msgstr ""
 msgid "Edit user %1"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:224 root/src/edit/edit.tt:114 root/src/edit/edit.tt:19 root/src/edit/revs.tt:3
+#: lib/AmuseWikiFarm/Controller/Edit.pm:279 root/src/edit/edit.tt:114 root/src/edit/edit.tt:19 root/src/edit/revs.tt:3
 msgid "Editing"
-msgstr ""
-
-#: root/src/settings/annotations.tt:17
-msgid "Effect"
 msgstr ""
 
 #: root/src/admin/show_user_details.tt:27 root/src/admin/show_users.tt:10 root/src/siteadmin/show_users.tt:10 root/src/user/create.tt:37 root/src/user/edit.tt:46
@@ -1137,19 +1159,19 @@ msgstr ""
 msgid "Embed fonts in the EPUB file"
 msgstr ""
 
-#: root/src/admin/edit.tt:324
+#: root/src/admin/edit.tt:332
 msgid "Enable \"What links here\" feature"
 msgstr ""
 
-#: root/src/admin/edit.tt:340
+#: root/src/admin/edit.tt:348
 msgid "Enable search suggestions (did you mean...)"
 msgstr ""
 
-#: root/src/admin/edit.tt:316
+#: root/src/admin/edit.tt:324
 msgid "Enable title ordering by SKU"
 msgstr ""
 
-#: root/src/admin/edit.tt:615
+#: root/src/admin/edit.tt:613
 msgid "Enforce e-mail on submission"
 msgstr ""
 
@@ -1157,7 +1179,7 @@ msgstr ""
 msgid "Erase this revision"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1835
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:2009
 msgid "Error converting the upload file. Is it an HTML file?"
 msgstr ""
 
@@ -1165,7 +1187,7 @@ msgstr ""
 msgid "Error sending mail!"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1851
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:2025
 msgid "Error while converting the HTML. Sorry."
 msgstr ""
 
@@ -1188,7 +1210,7 @@ msgid ""
 "  it does not provide a dedicated mobile application."
 msgstr ""
 
-#: root/src/edit/newtext.tt:199
+#: root/src/edit/newtext.tt:256
 msgid ""
 "Every\n"
 "        section will generate a slide. You need to do proper\n"
@@ -1202,7 +1224,7 @@ msgid ""
 "        can print, for example, A6 booklets on A4."
 msgstr ""
 
-#: root/src/edit/edit.tt:541 root/src/edit/edit.tt:547 root/src/edit/edit.tt:560 root/src/edit/edit.tt:562 root/src/include/edit_node.tt:87 root/src/include/edit_node.tt:96
+#: root/src/edit/edit.tt:538 root/src/edit/edit.tt:544 root/src/edit/edit.tt:557 root/src/edit/edit.tt:559 root/src/include/edit_node.tt:87 root/src/include/edit_node.tt:96
 msgid "Example"
 msgstr ""
 
@@ -1218,33 +1240,29 @@ msgstr ""
 msgid "Expected pages"
 msgstr ""
 
-#: root/src/settings/annotations.tt:23
-msgid "Exposed to OAI-PMH as shelf location code"
-msgstr ""
-
-#: root/src/settings/annotations.tt:29
-msgid "Exposed to OAI-PMH as trade price"
-msgstr ""
-
-#: root/src/include/bulk_job.tt:12
+#: root/src/include/bulk_job.tt:14
 msgid "Failed"
 msgstr ""
 
 #. ("$name $url")
-#: lib/AmuseWikiFarm/Controller/Console.pm:93
+#: lib/AmuseWikiFarm/Controller/Console.pm:97
 msgid "Failed to add remote repository %1"
 msgstr ""
 
 #. ($name)
-#: lib/AmuseWikiFarm/Controller/Console.pm:107
+#: lib/AmuseWikiFarm/Controller/Console.pm:111
 msgid "Failed to remove Remote repository %1"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Federation.pm:40 root/src/federation/details.tt:4 root/src/federation/show.tt:14 root/src/federation/show.tt:4 root/src/layout.tt:568 root/src/tasks/show_bulk_job.tt:15
+#: lib/AmuseWikiFarm/Controller/Console.pm:424
+msgid "Failure parsing your file"
+msgstr ""
+
+#: lib/AmuseWikiFarm/Controller/Federation.pm:40 root/src/federation/details.tt:4 root/src/federation/show.tt:14 root/src/federation/show.tt:4 root/src/layout.tt:573 root/src/tasks/show_bulk_job.tt:15
 msgid "Federation"
 msgstr ""
 
-#: root/src/admin/edit.tt:657
+#: root/src/admin/edit.tt:655
 msgid "Feed enclosure method (OPDS and RSS)"
 msgstr ""
 
@@ -1252,7 +1270,11 @@ msgstr ""
 msgid "Fetch"
 msgstr ""
 
-#: root/src/settings/annotations.tt:74
+#: root/src/console/upload_spreadsheet.tt:58
+msgid "Field separator for multiple values"
+msgstr ""
+
+#: root/src/settings/categories.tt:138
 msgid "File"
 msgstr ""
 
@@ -1272,7 +1294,7 @@ msgstr ""
 msgid "File too big"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:557
+#: lib/AmuseWikiFarm/Controller/Edit.pm:612
 msgid "File uploaded!"
 msgstr ""
 
@@ -1288,7 +1310,7 @@ msgstr ""
 msgid "Fill with blank pages before the last page if the signature is not full."
 msgstr ""
 
-#: root/src/edit/edit.tt:226
+#: root/src/edit/edit.tt:223
 msgid "Filters"
 msgstr ""
 
@@ -1308,19 +1330,23 @@ msgstr ""
 msgid "First"
 msgstr ""
 
-#: root/src/edit/edit.tt:693
+#: root/src/edit/edit.tt:690
 msgid "First Author and Second Author"
 msgstr ""
 
-#: root/src/edit/edit.tt:698
+#: root/src/edit/edit.tt:695
 msgid "First Author, Second Author"
 msgstr ""
 
-#: root/src/edit/edit.tt:807
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4920
+msgid "First Edition Date"
+msgstr ""
+
+#: root/src/edit/edit.tt:804
 msgid "First slide"
 msgstr ""
 
-#: root/src/admin/edit.tt:672
+#: root/src/admin/edit.tt:670
 msgid "First text attachment or EPUB"
 msgstr ""
 
@@ -1328,7 +1354,7 @@ msgstr ""
 msgid "First you have to unpublish it via #DELETED."
 msgstr ""
 
-#: root/src/edit/edit.tt:245
+#: root/src/edit/edit.tt:242
 msgid "Fix typography (smart quotes)"
 msgstr ""
 
@@ -1344,7 +1370,7 @@ msgstr ""
 msgid "Fixed signatures of 8 pages, to be cut horizontally, folded individually, and bound together."
 msgstr ""
 
-#: root/src/admin/edit.tt:480
+#: root/src/admin/edit.tt:488
 msgid "Fixed topic list"
 msgstr ""
 
@@ -1364,7 +1390,7 @@ msgstr ""
 msgid "Font preview"
 msgstr ""
 
-#: root/src/admin/edit.tt:970
+#: root/src/admin/edit.tt:968
 msgid "Font size"
 msgstr ""
 
@@ -1373,7 +1399,7 @@ msgid "Footnote"
 msgstr ""
 
 #. ($rev->title->uri)
-#: lib/AmuseWikiFarm/Controller/Edit.pm:720
+#: lib/AmuseWikiFarm/Controller/Edit.pm:775
 msgid "Footnote report for %1"
 msgstr ""
 
@@ -1381,7 +1407,7 @@ msgstr ""
 msgid "Footnote report in other tab"
 msgstr ""
 
-#: root/src/edit/edit.tt:384 root/src/edit/edit.tt:49 root/src/edit/edit.tt:536
+#: root/src/edit/edit.tt:381 root/src/edit/edit.tt:49 root/src/edit/edit.tt:533
 msgid "Footnotes"
 msgstr ""
 
@@ -1390,15 +1416,15 @@ msgid "Footnotes Report"
 msgstr ""
 
 #. ($error->{footnotes},                                      $error->{footnotes_found},                                      $error->{references},                                      $error->{references_found})
-#: lib/AmuseWikiFarm/Controller/Edit.pm:457
+#: lib/AmuseWikiFarm/Controller/Edit.pm:512
 msgid "Footnotes mismatch: found %1 footnotes (%2) and found %3 footnote references in the body (%4), ignoring changes."
 msgstr ""
 
-#: root/src/edit/newtext.tt:164
-msgid "For texts from the internet use"
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4944
+msgid "For texts from the internet use: Retrieved on DATE from URL"
 msgstr ""
 
-#: root/src/admin/edit.tt:1101 root/src/include/bbform.tt:574
+#: root/src/admin/edit.tt:1099 root/src/include/bbform.tt:574
 msgid "For texts without a table of content, start text on the very first page"
 msgstr ""
 
@@ -1408,7 +1434,7 @@ msgid ""
 "  here"
 msgstr ""
 
-#: root/src/edit/edit.tt:500
+#: root/src/edit/edit.tt:497
 msgid "Force a line break."
 msgstr ""
 
@@ -1420,23 +1446,23 @@ msgstr ""
 msgid "Format name"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Settings.pm:100
+#: lib/AmuseWikiFarm/Controller/Settings.pm:99
 msgid "Format successfully created"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Settings.pm:142
+#: lib/AmuseWikiFarm/Controller/Settings.pm:141
 msgid "Format successfully updated"
 msgstr ""
 
-#: root/src/admin/edit.tt:871
+#: root/src/admin/edit.tt:869
 msgid "Formats"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Listing.pm:41 lib/AmuseWikiFarm/Role/Controller/RegularListing.pm:31 lib/AmuseWikiFarm/Schema/Result/Site.pm:5007
+#: lib/AmuseWikiFarm/Controller/Listing.pm:41 lib/AmuseWikiFarm/Role/Controller/RegularListing.pm:31 lib/AmuseWikiFarm/Schema/Result/Site.pm:5401
 msgid "Full list of texts"
 msgstr ""
 
-#: root/src/admin/edit.tt:1239
+#: root/src/admin/edit.tt:1237
 msgid "Full tag cloud"
 msgstr ""
 
@@ -1444,24 +1470,20 @@ msgstr ""
 msgid "Full text search"
 msgstr ""
 
-#: root/src/admin/edit.tt:1125
+#: root/src/admin/edit.tt:1123
 msgid "Full width, fluid layout"
 msgstr ""
 
-#: root/src/admin/edit.tt:219
+#: root/src/admin/edit.tt:227
 msgid "General configuration"
 msgstr ""
 
-#: root/src/settings/categories.tt:14
-msgid "Generate Index"
+#: root/src/settings/categories.tt:15
+msgid "Generate Index Page"
 msgstr ""
 
 #: root/src/admin/edit.tt:8
 msgid "Generic (fits in A4 and Letter)"
-msgstr ""
-
-#: root/src/edit/newtext.tt:291
-msgid "Get generated URI"
 msgstr ""
 
 #: root/src/console/git_display.tt:144
@@ -1472,48 +1494,48 @@ msgstr ""
 msgid "Git"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:78 root/src/tasks/show_bulk_job.tt:10
+#: lib/AmuseWikiFarm/Controller/Console.pm:82 root/src/tasks/show_bulk_job.tt:10
 msgid "Git console"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:50
+#: lib/AmuseWikiFarm/Controller/Console.pm:54
 msgid "Git is not enabled on this site"
 msgstr ""
 
-#: root/src/admin/edit.tt:1151
+#: root/src/admin/edit.tt:1149
 msgid ""
 "HTML code to append to each regular page, inserted\n"
 "            verbatim, so be careful"
 msgstr ""
 
-#: root/src/admin/edit.tt:1135
+#: root/src/admin/edit.tt:1133
 msgid ""
 "HTML to append to each special page, inserted\n"
 "            verbatim, now you have a chance to screw up everything, so\n"
 "            be careful"
 msgstr ""
 
-#: root/src/admin/edit.tt:1195
+#: root/src/admin/edit.tt:1193
 msgid "HTML to insert in the footer of the layout, below the links"
 msgstr ""
 
-#: root/src/admin/edit.tt:1210
+#: root/src/admin/edit.tt:1208
 msgid "HTML to insert into the left sidebar"
 msgstr ""
 
-#: root/src/admin/edit.tt:1224
+#: root/src/admin/edit.tt:1222
 msgid "HTML to insert into the right sidebar"
 msgstr ""
 
-#: root/src/admin/edit.tt:1181
+#: root/src/admin/edit.tt:1179
 msgid "HTML to insert on the bottom of the layout, above the footer"
 msgstr ""
 
-#: root/src/admin/edit.tt:1167
+#: root/src/admin/edit.tt:1165
 msgid "HTML to insert on the top of the layout, behind the navigation bar and below the banner"
 msgstr ""
 
-#: root/src/edit/edit.tt:166 root/src/utils/import.tt:8
+#: root/src/edit/edit.tt:163 root/src/utils/import.tt:8
 msgid "HTML/Word Importer"
 msgstr ""
 
@@ -1521,7 +1543,7 @@ msgstr ""
 msgid "Half Letter paper"
 msgstr ""
 
-#: root/src/settings/categories.tt:10
+#: root/src/settings/categories.tt:11
 msgid "Headers"
 msgstr ""
 
@@ -1529,7 +1551,7 @@ msgstr ""
 msgid "Heading"
 msgstr ""
 
-#: root/src/edit/edit.tt:377 root/src/edit/edit.tt:402
+#: root/src/edit/edit.tt:374 root/src/edit/edit.tt:399
 msgid "Headings"
 msgstr ""
 
@@ -1541,12 +1563,16 @@ msgstr ""
 msgid "Help"
 msgstr ""
 
-#: root/src/settings/categories.tt:20
+#: root/src/settings/categories.tt:22
 msgid "Help Text"
 msgstr ""
 
 #: root/src/include/bbform.tt:126
 msgid "Here you can find a preview of the Beamer themes and color themes"
+msgstr ""
+
+#: root/src/console/upload_spreadsheet.tt:35
+msgid "Here you can provide a spreadsheet with your bibliographical entries. We are going to create an entry for each record. First you need to set the field names. Empty fields will be ignored."
 msgstr ""
 
 #: root/src/bookbuilder/index.tt:270
@@ -1556,11 +1582,11 @@ msgid ""
 "      use this to save paper/fonts/imposition and other options."
 msgstr ""
 
-#: root/src/admin/edit.tt:931
+#: root/src/admin/edit.tt:929
 msgid "Higher division factor means narrower margins"
 msgstr ""
 
-#: root/src/admin/edit.tt:668
+#: root/src/admin/edit.tt:666
 msgid "Highest priority format"
 msgstr ""
 
@@ -1627,7 +1653,7 @@ msgstr ""
 msgid "ID"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4648 root/src/aggregation/aggregation.tt:55 root/src/aggregation/edit.tt:127 root/src/aggregation/manage.tt:72
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4895 root/src/aggregation/aggregation.tt:55 root/src/aggregation/edit.tt:127 root/src/aggregation/manage.tt:72
 msgid "ISBN"
 msgstr ""
 
@@ -1635,11 +1661,11 @@ msgstr ""
 msgid "Id"
 msgstr ""
 
-#: root/src/settings/annotations.tt:77
+#: root/src/settings/categories.tt:141
 msgid "Identifier"
 msgstr ""
 
-#: root/src/edit/newtext.tt:49
+#: root/src/edit/newtext.tt:21
 msgid "If by chance another text with the same author and title exists, choose the desired URI using the field below inserting author, title and a number, e.g. my-author-my-title-1"
 msgstr ""
 
@@ -1653,19 +1679,23 @@ msgstr ""
 msgid "If it's not the case, please open a bug report at https://github.com/melmothx/amusewiki/issues"
 msgstr ""
 
-#. ('ssl/' _ esite.canonical _ '/key.pem')
-#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
-#. ('ssl/' _ esite.canonical _ '/cert.pem')
-#. ('ssl/' _ esite.canonical _ '/chain.pem')
 #. ("ssl/' _ esite.canonical _ '/key.pem")
 #. ("ssl/' _ esite.canonical _ '/fullchain.pem")
 #. ("ssl/' _ esite.canonical _ '/cert.pem")
 #. ("ssl/' _ esite.canonical _ '/chain.pem")
-#: root/src/admin/edit.tt:1382 root/src/admin/edit.tt:1396 root/src/admin/edit.tt:1410 root/src/admin/edit.tt:1424
+#. ('ssl/' _ esite.canonical _ '/key.pem')
+#. ('ssl/' _ esite.canonical _ '/fullchain.pem')
+#. ('ssl/' _ esite.canonical _ '/cert.pem')
+#. ('ssl/' _ esite.canonical _ '/chain.pem')
+#: root/src/admin/edit.tt:1380 root/src/admin/edit.tt:1394 root/src/admin/edit.tt:1408 root/src/admin/edit.tt:1422
 msgid "If not set %1 will be looked up from the application directory."
 msgstr ""
 
-#: root/src/edit/edit.tt:782
+#: root/src/edit/newtext.tt:166
+msgid "If not set, the author display is used instead."
+msgstr ""
+
+#: root/src/edit/edit.tt:779
 msgid ""
 "If present, hide the\n"
 "          generated formats and the information box. This makes sense\n"
@@ -1674,18 +1704,18 @@ msgid ""
 "          files."
 msgstr ""
 
-#: root/src/admin/edit.tt:744
+#: root/src/admin/edit.tt:742
 msgid "If set to a number greater than 0, automatically generate a teaser, with roughly this length"
 msgstr ""
 
-#: root/src/admin/edit.tt:298
+#: root/src/admin/edit.tt:306
 msgid ""
 "If the publication of a text is deferred, list it\n"
 "            with the teaser and the cover without providing access to\n"
 "            the body"
 msgstr ""
 
-#: root/src/admin/edit.tt:567
+#: root/src/admin/edit.tt:565
 msgid "If the user is allowed to publish, speed up the process skipping the revision page if there are no conflicts and automatically redirect to the published text once it is done."
 msgstr ""
 
@@ -1693,7 +1723,7 @@ msgstr ""
 msgid "If the user provided a mail, it's listed in the mail's CC field"
 msgstr ""
 
-#: root/src/edit/edit.tt:737
+#: root/src/edit/edit.tt:734
 msgid ""
 "If this line\n"
 "          is present, set the publication date (on this site) to the\n"
@@ -1703,14 +1733,14 @@ msgid ""
 "          on RSS and special pages at each editing."
 msgstr ""
 
-#: root/src/edit/edit.tt:753
+#: root/src/edit/edit.tt:750
 msgid ""
 "If this line is\n"
 "          present and the reason is set to something, the text will be\n"
 "          stored in the archive, but will not be published."
 msgstr ""
 
-#: root/src/edit/edit.tt:790
+#: root/src/edit/edit.tt:787
 msgid ""
 "If this line is present, do not create a title page,\n"
 "          but instead start the text on the very first page and\n"
@@ -1718,7 +1748,7 @@ msgid ""
 "          will not start on a new page)."
 msgstr ""
 
-#: root/src/edit/edit.tt:759
+#: root/src/edit/edit.tt:756
 msgid "If this line is present, do not display the table of contents."
 msgstr ""
 
@@ -1726,7 +1756,7 @@ msgstr ""
 msgid "If you asked for imposition, select an imposition schema"
 msgstr ""
 
-#: root/src/admin/edit.tt:1449 root/src/tasks/rebuild.tt:3
+#: root/src/admin/edit.tt:1447 root/src/tasks/rebuild.tt:3
 msgid ""
 "If you edit some format options, like fonts or paper\n"
 "      dimensions, you may want to rebuild the generated files"
@@ -1738,8 +1768,12 @@ msgid ""
 "this link (click on it or copy and paste it in your browser):"
 msgstr ""
 
-#: root/src/edit/newtext.tt:238
-msgid "If you have a file in .doc or .odt, you can easily convert it saving it as HTML"
+#: root/src/edit/newtext.tt:95
+msgid "If you leave it blank, it will be automatically populated"
+msgstr ""
+
+#: root/src/console/upload_spreadsheet.tt:47
+msgid "If you need more fields, please see this page."
 msgstr ""
 
 #: root/src/tasks/rebuild.tt:7
@@ -1748,7 +1782,7 @@ msgid ""
 "    abort the current one."
 msgstr ""
 
-#: root/src/edit/edit.tt:671
+#: root/src/edit/edit.tt:668
 msgid ""
 "If you use it as a teaser image, the image will also\n"
 "      be placed on the first page of the PDF. You can set its width\n"
@@ -1775,21 +1809,19 @@ msgid "Image already set as cover"
 msgstr ""
 
 #. ($w, $h, $limit, $limit)
-#: lib/AmuseWikiFarm/Controller/Edit.pm:396
+#: lib/AmuseWikiFarm/Controller/Edit.pm:451
 msgid "Image dimensions %1 x %2 exceed limit of %3 x %4 pixels"
 msgstr ""
 
-#: root/src/edit/newtext.tt:219
-msgid ""
-"Image uploading may be done on the next step, when you can\n"
-"        review and preview the upload."
+#: root/src/edit/newtext.tt:310
+msgid "Image uploading and table formatting may be done on the next step, when you can review and preview the upload."
 msgstr ""
 
 #: root/src/include/markitup.tt:60
 msgid "Image url"
 msgstr ""
 
-#: root/src/edit/edit.tt:393 root/src/edit/edit.tt:656
+#: root/src/edit/edit.tt:390 root/src/edit/edit.tt:653
 msgid "Images"
 msgstr ""
 
@@ -1797,22 +1829,30 @@ msgstr ""
 msgid "Import session"
 msgstr ""
 
+#: root/src/console/upload_spreadsheet.tt:14
+msgid "Import this sheet"
+msgstr ""
+
 #: lib/AmuseWikiFarm/Controller/BookBuilder.pm:407 root/src/bookbuilder/schemas.tt:3 root/src/include/bbform.tt:649
 msgid "Imposition schemas"
 msgstr ""
 
-#: root/src/edit/edit.tt:576
+#: root/src/settings/categories.tt:14
+msgid "In Creation Form"
+msgstr ""
+
+#: root/src/edit/edit.tt:573
 msgid "In both case you will get a reverse indentation."
 msgstr ""
 
-#: root/src/edit/edit.tt:539
+#: root/src/edit/edit.tt:536
 msgid ""
 "In the text, a number within square brackets is interpreted as a\n"
 "          footnote reference, if such footnote exists."
 msgstr ""
 
-#. (c.uri_for_action('/opds/start')
 #. (c.uri_for_action("/opds/start"))
+#. (c.uri_for_action('/opds/start')
 #: root/src/help/opds.tt:59
 msgid ""
 "In this example, we use FBreader, but the procedure is\n"
@@ -1824,15 +1864,19 @@ msgstr ""
 msgid "Inherited from the series"
 msgstr ""
 
-#: root/src/edit/edit.tt:472
+#: root/src/edit/edit.tt:469
 msgid "Inline elements"
 msgstr ""
 
-#: root/src/edit/edit.tt:207 root/static/js/amw-batch-upload.js:86
+#: root/src/edit/edit.tt:204 root/static/js/amw-batch-upload.js:86
 msgid "Insert the file into the body at the cursor position"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:302 root/src/layout.tt:444
+#: root/src/settings/categories.tt:13
+msgid "Internal"
+msgstr ""
+
+#: lib/AmuseWikiFarm/Controller/Console.pm:306 root/src/layout.tt:451
 msgid "Internal list of translations"
 msgstr ""
 
@@ -1876,7 +1920,7 @@ msgstr ""
 msgid "Issue"
 msgstr ""
 
-#: root/src/edit/edit.tt:553
+#: root/src/edit/edit.tt:550
 msgid ""
 "It is possible to have an additional set of\n"
 "          footnotes which you use to annote the text (e.g. critical\n"
@@ -1886,7 +1930,7 @@ msgid ""
 "          inside a regular footnote is permitted."
 msgstr ""
 
-#: root/src/edit/edit.tt:745
+#: root/src/edit/edit.tt:742
 msgid ""
 "It is recommended to always set a publication\n"
 "                    date, so the system does not need to rely on the\n"
@@ -1905,15 +1949,15 @@ msgstr ""
 msgid "Italic"
 msgstr ""
 
-#: root/src/edit/edit.tt:381
+#: root/src/edit/edit.tt:378
 msgid "Italics, bold, monospace and code, linebreaks..."
 msgstr ""
 
-#: root/src/admin/edit.tt:449
+#: root/src/admin/edit.tt:457
 msgid "JPG, PNG and PDF are always allowed."
 msgstr ""
 
-#: root/src/layout.tt:556
+#: root/src/layout.tt:561
 msgid "Job status"
 msgstr ""
 
@@ -1921,7 +1965,7 @@ msgstr ""
 msgid "Jobs"
 msgstr ""
 
-#: root/src/layout.tt:601
+#: root/src/layout.tt:606
 msgid "Jobs (all sites)"
 msgstr ""
 
@@ -1933,35 +1977,19 @@ msgstr ""
 msgid "Just packs 2 consecutives logical pages on a physical one."
 msgstr ""
 
-#: root/src/edit/newtext.tt:341
-msgid ""
-"Keep in mind that I’m cleaning the text and give it\n"
-"        back to you in the markup used on this site. It’s up to you to\n"
-"        check it and finally upload it. Some rarely used markup will\n"
-"        be lost in the process. Please check the preview on the next\n"
-"        step, where you can also insert images."
-msgstr ""
-
 #: root/src/include/bbform.tt:34
 msgid "Keep in mind that some character may be missing in the required font."
 msgstr ""
 
-#: root/src/edit/newtext.tt:223
-msgid ""
-"Keep in mind that unusually\n"
-"        complex formatting will be stripped. Is it possible to add\n"
-"        tables and images only on the next step."
-msgstr ""
-
-#: root/src/settings/annotations.tt:42
-msgid "Label"
-msgstr ""
-
-#: root/src/admin/edit.tt:409 root/src/admin/list.tt:16 root/src/bookcovers/edit.tt:176 root/src/edit/newtext.tt:180
+#: root/src/admin/edit.tt:417 root/src/admin/list.tt:16 root/src/bookcovers/edit.tt:176 root/src/edit/newtext.tt:59
 msgid "Language"
 msgstr ""
 
-#: root/src/edit/edit.tt:733
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1875
+msgid "Language ISO code (two letters)"
+msgstr ""
+
+#: root/src/edit/edit.tt:730
 msgid "Language code of the document (2 or 3 letters). "
 msgstr ""
 
@@ -1969,7 +1997,7 @@ msgstr ""
 msgid "Language selection"
 msgstr ""
 
-#: root/src/admin/edit.tt:689
+#: root/src/admin/edit.tt:687
 msgid "Languages supported"
 msgstr ""
 
@@ -1985,23 +2013,23 @@ msgstr ""
 msgid "Last updated"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Latest.pm:58 lib/AmuseWikiFarm/Controller/OPDS.pm:57 lib/AmuseWikiFarm/Schema/Result/Site.pm:5020 root/src/admin/edit.tt:787 root/src/layout.tt:298 root/src/layout.tt:299 root/src/layout.tt:809 root/src/text.tt:178
+#: lib/AmuseWikiFarm/Controller/Latest.pm:58 lib/AmuseWikiFarm/Controller/OPDS.pm:57 lib/AmuseWikiFarm/Schema/Result/Site.pm:5414 root/src/admin/edit.tt:785 root/src/layout.tt:298 root/src/layout.tt:299 root/src/layout.tt:814 root/src/text.tt:188
 msgid "Latest entries"
 msgstr ""
 
-#: root/src/admin/edit.tt:1113
+#: root/src/admin/edit.tt:1111
 msgid "Layout"
 msgstr ""
 
-#: root/src/edit/newtext.tt:312
+#: root/src/edit/newtext.tt:292
 msgid "Leave it blank if you want it published right away."
 msgstr ""
 
-#: root/src/edit/newtext.tt:268
+#: root/src/edit/newtext.tt:353
 msgid "Leave this empty to have it automatically generated"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1415
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1417
 msgid "Letter imposed PDF"
 msgstr ""
 
@@ -2017,7 +2045,7 @@ msgstr ""
 msgid "Link"
 msgstr ""
 
-#: root/src/edit/edit.tt:392 root/src/edit/edit.tt:642
+#: root/src/edit/edit.tt:389 root/src/edit/edit.tt:639
 msgid "Links"
 msgstr ""
 
@@ -2029,7 +2057,7 @@ msgstr ""
 msgid "List of texts on hold"
 msgstr ""
 
-#: root/src/edit/edit.tt:391 root/src/edit/edit.tt:619
+#: root/src/edit/edit.tt:388 root/src/edit/edit.tt:616
 msgid "Lists"
 msgstr ""
 
@@ -2062,7 +2090,7 @@ msgstr ""
 msgid "Locale updated"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:362
+#: lib/AmuseWikiFarm/Controller/Edit.pm:417
 msgid "Locked editing, no upload possible"
 msgstr ""
 
@@ -2074,7 +2102,7 @@ msgstr ""
 msgid "Login"
 msgstr ""
 
-#: root/src/layout.tt:614
+#: root/src/layout.tt:619
 msgid "Logout"
 msgstr ""
 
@@ -2086,11 +2114,11 @@ msgstr ""
 msgid "Lost your password?"
 msgstr ""
 
-#: root/src/admin/edit.tt:470
+#: root/src/admin/edit.tt:478
 msgid "Magic answer"
 msgstr ""
 
-#: root/src/admin/edit.tt:460
+#: root/src/admin/edit.tt:468
 msgid "Magic question"
 msgstr ""
 
@@ -2102,27 +2130,23 @@ msgstr ""
 msgid "Main canonical hostname, without protocol"
 msgstr ""
 
-#: root/src/admin/edit.tt:1003
+#: root/src/admin/edit.tt:1001
 msgid "Main font"
 msgstr ""
 
-#: root/src/edit/newtext.tt:206
-msgid "Main text"
-msgstr ""
-
-#: lib/AmuseWikiFarm/Controller/Help.pm:40 root/src/help/faq.tt:2 root/src/layout.tt:608
+#: lib/AmuseWikiFarm/Controller/Help.pm:40 root/src/help/faq.tt:2 root/src/layout.tt:613
 msgid "Maintainer's FAQ"
 msgstr ""
 
-#: root/src/edit/edit.tt:644
+#: root/src/edit/edit.tt:641
 msgid "Make a link clickable"
 msgstr ""
 
-#: root/src/edit/edit.tt:254
+#: root/src/edit/edit.tt:251
 msgid "Make all links active"
 msgstr ""
 
-#: root/src/edit/edit.tt:276
+#: root/src/edit/edit.tt:273
 msgid "Make all non-breaking spaces explicit and visible as ~~"
 msgstr ""
 
@@ -2130,12 +2154,8 @@ msgstr ""
 msgid "Manage aggregations"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:320 root/src/layout.tt:474
+#: lib/AmuseWikiFarm/Controller/Console.pm:324 root/src/layout.tt:487
 msgid "Manage categories"
-msgstr ""
-
-#: root/src/console/list_categories.tt:40
-msgid "Manage category types"
 msgstr ""
 
 #: root/src/include/bbform.tt:240
@@ -2146,16 +2166,24 @@ msgstr ""
 msgid "Mark Length (mm)"
 msgstr ""
 
-#: root/src/admin/edit.tt:538
+#: root/src/admin/edit.tt:536
 msgid "Max image dimension in pixels, applies to both width and height"
 msgstr ""
 
-#: root/src/admin/edit.tt:66
+#: root/src/admin/edit.tt:74
 msgid "Max size for uploads in Mb"
 msgstr ""
 
 #: root/src/publish/pending.tt:25
 msgid "Message"
+msgstr ""
+
+#: lib/AmuseWikiFarm/Controller/Settings.pm:222 root/src/console/list_categories.tt:40 root/src/layout.tt:549
+msgid "Metadata definitions"
+msgstr ""
+
+#: root/src/include/show_type_and_number_of_pages.tt:36
+msgid "Metadata only"
 msgstr ""
 
 #. (8)
@@ -2167,15 +2195,15 @@ msgstr ""
 msgid "Mirror"
 msgstr ""
 
-#: root/src/include/preamble.tt:112
+#: root/src/include/preamble.tt:45
 msgid "Mirror of:"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:652
+#: lib/AmuseWikiFarm/Controller/Edit.pm:707
 msgid "Missing #title header in the text!"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:244
+#: lib/AmuseWikiFarm/Controller/Console.pm:248
 msgid "Missing alias"
 msgstr ""
 
@@ -2183,19 +2211,19 @@ msgstr ""
 msgid "Missing character will be reported"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:247
+#: lib/AmuseWikiFarm/Controller/Console.pm:251
 msgid "Missing redirection"
 msgstr ""
 
-#: root/src/aggregation/edit.tt:30 root/src/include/preamble.tt:168 root/src/include/preamble.tt:221
+#: root/src/aggregation/edit.tt:30 root/src/include/preamble.tt:101 root/src/include/preamble.tt:155
 msgid "Missing? Create one"
 msgstr ""
 
-#: root/src/layout.tt:635 root/src/layout.tt:813
+#: root/src/layout.tt:640 root/src/layout.tt:818
 msgid "Mobile"
 msgstr ""
 
-#: root/src/layout.tt:638
+#: root/src/layout.tt:643
 msgid "Mobile applications"
 msgstr ""
 
@@ -2203,11 +2231,11 @@ msgstr ""
 msgid "Mode"
 msgstr ""
 
-#: root/src/admin/edit.tt:245
+#: root/src/admin/edit.tt:253
 msgid "Moderated wiki"
 msgstr ""
 
-#: root/src/admin/edit.tt:1035
+#: root/src/admin/edit.tt:1033
 msgid "Mono font"
 msgstr ""
 
@@ -2227,7 +2255,7 @@ msgstr ""
 msgid "Move up"
 msgstr ""
 
-#: root/src/admin/edit.tt:427
+#: root/src/admin/edit.tt:435
 msgid "Multilanguage: list of whitespace separated language codes"
 msgstr ""
 
@@ -2235,11 +2263,11 @@ msgstr ""
 msgid "My book covers"
 msgstr ""
 
-#: root/src/edit/edit.tt:666
+#: root/src/edit/edit.tt:663
 msgid "My description"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Tasks.pm:190 root/src/include/bulk_job.tt:20
+#: lib/AmuseWikiFarm/Controller/Tasks.pm:190 root/src/include/bulk_job.tt:22
 msgid "N/A"
 msgstr ""
 
@@ -2247,11 +2275,11 @@ msgstr ""
 msgid "Name"
 msgstr ""
 
-#: root/src/settings/categories.tt:18
+#: root/src/settings/categories.tt:19
 msgid "Name plural"
 msgstr ""
 
-#: root/src/settings/categories.tt:17
+#: root/src/settings/categories.tt:18
 msgid "Name singular"
 msgstr ""
 
@@ -2271,11 +2299,11 @@ msgstr ""
 msgid "Never generate the standard final page with title/author/notes/logo/site name"
 msgstr ""
 
-#: root/src/admin/edit.tt:308
+#: root/src/admin/edit.tt:316
 msgid "Never show teaser and/or cover in text lists"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:5019 root/src/publish/pending.tt:34
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:5413 root/src/publish/pending.tt:34
 msgid "New"
 msgstr ""
 
@@ -2295,19 +2323,19 @@ msgstr ""
 msgid "Newer first"
 msgstr ""
 
-#: root/src/text.tt:224
+#: root/src/text.tt:234
 msgid "Newer texts"
 msgstr ""
 
-#: root/src/static-indexes.tt:98 root/src/text.tt:222
+#: root/src/static-indexes.tt:98 root/src/text.tt:232
 msgid "Next"
 msgstr ""
 
-#: root/src/edit/edit.tt:705
+#: root/src/edit/edit.tt:702
 msgid "Nice title"
 msgstr ""
 
-#: root/src/admin/show_users.tt:42 root/src/federation/show.tt:57 root/src/settings/categories.tt:102 root/src/settings/categories.tt:34 root/src/settings/categories.tt:40 root/src/settings/categories.tt:46 root/src/settings/categories.tt:93 root/src/settings/categories.tt:97 root/src/siteadmin/show_users.tt:41
+#: root/src/admin/show_users.tt:42 root/src/federation/show.tt:57 root/src/settings/categories.tt:104 root/src/settings/categories.tt:108 root/src/settings/categories.tt:118 root/src/settings/categories.tt:156 root/src/settings/categories.tt:157 root/src/settings/categories.tt:158 root/src/settings/categories.tt:177 root/src/settings/categories.tt:44 root/src/settings/categories.tt:45 root/src/siteadmin/show_users.tt:41
 msgid "No"
 msgstr ""
 
@@ -2335,7 +2363,7 @@ msgstr ""
 msgid "No revisions to show"
 msgstr ""
 
-#: root/src/include/posts.tt:95 root/src/library.tt:76
+#: root/src/include/posts.tt:104 root/src/library.tt:76
 msgid "No text found!"
 msgstr ""
 
@@ -2343,7 +2371,7 @@ msgstr ""
 msgid "No text was added yet"
 msgstr ""
 
-#: root/src/admin/edit.tt:395 root/src/bookbuilder/index.tt:203 root/src/include/bbform.tt:612 root/src/include/mirror-infos.tt:2 root/src/include/mirror-infos.tt:9
+#: root/src/admin/edit.tt:403 root/src/bookbuilder/index.tt:203 root/src/include/bbform.tt:612 root/src/include/mirror-infos.tt:2 root/src/include/mirror-infos.tt:9
 msgid "None"
 msgstr ""
 
@@ -2351,8 +2379,12 @@ msgstr ""
 msgid "Not a periodical"
 msgstr ""
 
+#: root/src/include/oai_pmh_fields.tt:1
+msgid "Not exposed"
+msgstr ""
+
 #. ($c->loc('Save')
-#: lib/AmuseWikiFarm/Controller/Edit.pm:114
+#: lib/AmuseWikiFarm/Controller/Edit.pm:172
 msgid "Not finished yet! Please have a look at the text and then click on \"%1\" to finalize your submission!"
 msgstr ""
 
@@ -2360,7 +2392,7 @@ msgstr ""
 msgid "Not logged in"
 msgstr ""
 
-#: root/src/bookbuilder/index.tt:152 root/src/edit/newtext.tt:244 root/src/edit/preview.tt:57 root/src/edit/revs.tt:17 root/src/include/preamble.tt:91
+#: root/src/bookbuilder/index.tt:152 root/src/edit/newtext.tt:329 root/src/edit/revs.tt:17 root/src/include/text-metadata.tt:69
 msgid "Notes"
 msgstr ""
 
@@ -2368,11 +2400,11 @@ msgstr ""
 msgid "Nothing to see here, so far"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:430
+#: lib/AmuseWikiFarm/Controller/Edit.pm:485
 msgid "Nothing uploaded"
 msgstr ""
 
-#: root/src/admin/edit.tt:506
+#: root/src/admin/edit.tt:514
 msgid "Notify mail: blank field will disable them"
 msgstr ""
 
@@ -2388,20 +2420,24 @@ msgstr ""
 msgid "Now we are going to populate it and get it ready"
 msgstr ""
 
-#: root/src/include/bulk_job.tt:9
+#: root/src/include/bulk_job.tt:11
 msgid "Number of jobs"
 msgstr ""
 
-#: root/src/admin/edit.tt:809
+#: root/src/admin/edit.tt:807
 msgid "Number of latest entries to display on the RSS (an integer)"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:143
+#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:144
 msgid "Number of pages"
 msgstr ""
 
-#: root/src/admin/edit.tt:754 root/src/admin/edit.tt:764 root/src/admin/edit.tt:775 root/src/admin/edit.tt:786 root/src/admin/edit.tt:797
+#: root/src/admin/edit.tt:752 root/src/admin/edit.tt:762 root/src/admin/edit.tt:773 root/src/admin/edit.tt:784 root/src/admin/edit.tt:795
 msgid "Number of results to show on paginated pages (an integer)"
+msgstr ""
+
+#: root/src/settings/categories.tt:21
+msgid "OAI-PMH Field"
 msgstr ""
 
 #: root/src/layout.tt:32
@@ -2412,11 +2448,11 @@ msgstr ""
 msgid "Older first"
 msgstr ""
 
-#: root/src/text.tt:210
+#: root/src/text.tt:220
 msgid "Older texts"
 msgstr ""
 
-#: root/src/admin/edit.tt:639
+#: root/src/admin/edit.tt:637
 msgid "On text creation, enforce user to choose the URI"
 msgstr ""
 
@@ -2424,7 +2460,7 @@ msgstr ""
 msgid "One page per sheet. This is useful only if you want to add the cropmarks"
 msgstr ""
 
-#: root/src/admin/edit.tt:253
+#: root/src/admin/edit.tt:261
 msgid "Open wiki"
 msgstr ""
 
@@ -2432,7 +2468,7 @@ msgstr ""
 msgid "Option templates"
 msgstr ""
 
-#: root/src/edit/edit.tt:702
+#: root/src/edit/edit.tt:699
 msgid "Optional, defaults to the author directive"
 msgstr ""
 
@@ -2449,11 +2485,11 @@ msgstr ""
 msgid "Or log in, if you have an account."
 msgstr ""
 
-#: root/src/edit/newtext.tt:235
+#: root/src/edit/newtext.tt:318
 msgid "Or provide an HTML file to upload"
 msgstr ""
 
-#: root/src/edit/edit.tt:430 root/src/edit/edit.tt:433 root/src/edit/edit.tt:437
+#: root/src/edit/edit.tt:427 root/src/edit/edit.tt:430 root/src/edit/edit.tt:434
 msgid "Or wrap it in"
 msgstr ""
 
@@ -2473,17 +2509,17 @@ msgstr ""
 msgid "PDF"
 msgstr ""
 
-#: root/src/admin/edit.tt:188
+#: root/src/admin/edit.tt:196
 msgid "PDF logo"
 msgstr ""
 
-#: root/src/edit/edit.tt:777
+#: root/src/edit/edit.tt:774
 msgid "PDFs cannot be used in the body."
 msgstr ""
 
-#. ('#ATTACH')
 #. ("#ATTACH")
-#: root/src/edit/edit.tt:776
+#. ('#ATTACH')
+#: root/src/edit/edit.tt:773
 msgid "PDFs not listed in the %1 directive will be stored but ignored."
 msgstr ""
 
@@ -2491,7 +2527,7 @@ msgstr ""
 msgid "Page not found!"
 msgstr ""
 
-#: root/src/admin/edit.tt:986 root/src/include/bbform.tt:588
+#: root/src/admin/edit.tt:984 root/src/include/bbform.tt:588
 msgid "Page where to start a chapter"
 msgstr ""
 
@@ -2521,7 +2557,7 @@ msgstr ""
 msgid "Paragraph indentation in points (pt)"
 msgstr ""
 
-#: root/src/edit/edit.tt:378 root/src/edit/edit.tt:424
+#: root/src/edit/edit.tt:375 root/src/edit/edit.tt:421
 msgid "Paragraphs"
 msgstr ""
 
@@ -2529,7 +2565,7 @@ msgstr ""
 msgid "Parent collection"
 msgstr ""
 
-#: root/src/edit/edit.tt:405
+#: root/src/edit/edit.tt:402
 msgid "Part"
 msgstr ""
 
@@ -2537,11 +2573,11 @@ msgstr ""
 msgid "Part and chapter. If one side document: part."
 msgstr ""
 
-#: root/src/include/preamble.tt:47
+#: root/src/include/preamble.tt:20
 msgid "Part of"
 msgstr ""
 
-#: root/src/include/preamble.tt:119
+#: root/src/include/preamble.tt:52
 msgid "Part of:"
 msgstr ""
 
@@ -2581,7 +2617,7 @@ msgstr ""
 msgid "Payload"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Publish.pm:71 root/src/layout.tt:451
+#: lib/AmuseWikiFarm/Controller/Publish.pm:71 root/src/layout.tt:458
 msgid "Pending revisions"
 msgstr ""
 
@@ -2593,11 +2629,11 @@ msgstr ""
 msgid "Picture"
 msgstr ""
 
-#: root/src/edit/edit.tt:665
+#: root/src/edit/edit.tt:662
 msgid "Place it in the body with a description:"
 msgstr ""
 
-#: root/src/edit/edit.tt:662
+#: root/src/edit/edit.tt:659
 msgid "Place it in the body without description:"
 msgstr ""
 
@@ -2605,8 +2641,13 @@ msgstr ""
 msgid "Place the notes on the back of the first page, impressum-style"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1386
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1388
 msgid "Plain PDF"
+msgstr ""
+
+#. (pending_url)
+#: mkits/newtext/body.txt:4
+msgid "Please approve, discard or edit it at %1"
 msgstr ""
 
 #: root/src/user/reset_password.tt:5
@@ -2641,7 +2682,7 @@ msgstr ""
 msgid "Please choose the sans font"
 msgstr ""
 
-#: root/src/edit/edit.tt:316
+#: root/src/edit/edit.tt:313
 msgid "Please describe shortly what you did"
 msgstr ""
 
@@ -2649,7 +2690,7 @@ msgstr ""
 msgid "Please do not use a valuable password."
 msgstr ""
 
-#: root/src/edit/edit.tt:421
+#: root/src/edit/edit.tt:418
 msgid "Please do not use higher levels (part or chapter) for short articles with sections."
 msgstr ""
 
@@ -2658,7 +2699,7 @@ msgstr ""
 msgid "Please ensure that your system user is member of the \"%1\" group"
 msgstr ""
 
-#: root/src/edit/edit.tt:341
+#: root/src/edit/edit.tt:338
 msgid ""
 "Please give us a username. It should *not* be a mail address.\n"
 "        Just a fancy name, so we can know that multiple uploads come\n"
@@ -2669,7 +2710,7 @@ msgstr ""
 msgid "Please initialized it empty, without any README,license, .gitignore or similar."
 msgstr ""
 
-#: root/src/edit/edit.tt:234
+#: root/src/edit/edit.tt:231
 msgid ""
 "Please keep in mind that filters are language-specific\n"
 "              and may or may not be available for the language of the\n"
@@ -2686,19 +2727,12 @@ msgid ""
 "    doing."
 msgstr ""
 
-#: root/src/edit/edit.tt:325
+#: root/src/edit/edit.tt:322
 msgid "Please leave a mail if you want to be contacted about this change"
 msgstr ""
 
-#: root/src/edit/edit.tt:442 root/src/edit/edit.tt:580
+#: root/src/edit/edit.tt:439 root/src/edit/edit.tt:577
 msgid "Please note that wrapping tags must be placed on a line by themselves."
-msgstr ""
-
-#: root/src/edit/newtext.tt:209
-msgid ""
-"Please note that you may want to paste from a\n"
-"        Word/OpenOffice/LibreOffice/HTML document using the “paste\n"
-"        from word” button. This is supposed to preserve the markup."
 msgstr ""
 
 #: root/src/help/faq.tt:97
@@ -2712,7 +2746,7 @@ msgstr ""
 msgid "Please prove you are a human"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Settings.pm:241
+#: lib/AmuseWikiFarm/Controller/Settings.pm:242
 msgid "Please reindex the site."
 msgstr ""
 
@@ -2748,7 +2782,7 @@ msgstr ""
 msgid "Please set"
 msgstr ""
 
-#: root/src/edit/newtext.tt:14
+#: root/src/edit/newtext.tt:89
 msgid ""
 "Please set the URI you desire. Author (if present),\n"
 "        title and eventually a number if the URI already exists is\n"
@@ -2759,15 +2793,15 @@ msgstr ""
 msgid "Please setup the Beamer layout"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:147
+#: lib/AmuseWikiFarm/Controller/Edit.pm:200
 msgid "Please upload your file again!"
 msgstr ""
 
-#: root/src/settings/annotations.tt:97
+#: root/src/settings/categories.tt:197 root/src/settings/categories.tt:210
 msgid "Please use only lowercase ASCII letters."
 msgstr ""
 
-#: root/src/edit/edit.tt:388
+#: root/src/edit/edit.tt:385
 msgid "Poetry, bibliographies, plays, code blocks"
 msgstr ""
 
@@ -2783,13 +2817,13 @@ msgstr ""
 msgid "Preferred language"
 msgstr ""
 
-#: root/src/edit/edit.tt:639
+#: root/src/edit/edit.tt:636
 msgid ""
 "Prefix for ordered lists may be “1.”, “a.”, “A.”,\n"
 "        “i.”, “I.”, depending on the list type you need."
 msgstr ""
 
-#: mkits/commit/body.txt:20 root/src/admin/edit.tt:889 root/src/edit/edit.tt:147 root/src/edit/edit.tt:41 root/src/edit/preview.tt:3
+#: mkits/commit/body.txt:20 root/src/admin/edit.tt:887 root/src/console/upload_spreadsheet.tt:8 root/src/edit/edit.tt:144 root/src/edit/edit.tt:41 root/src/edit/preview.tt:3
 msgid "Preview"
 msgstr ""
 
@@ -2797,15 +2831,15 @@ msgstr ""
 msgid "Preview box height in pixel"
 msgstr ""
 
-#: root/src/static-indexes.tt:99 root/src/text.tt:208
+#: root/src/static-indexes.tt:99 root/src/text.tt:218
 msgid "Previous"
 msgstr ""
 
-#: root/src/admin/jobs.tt:67 root/src/settings/annotations.tt:43 root/src/settings/categories.tt:16 root/src/settings/formats.tt:13
+#: root/src/admin/jobs.tt:67 root/src/settings/categories.tt:17 root/src/settings/formats.tt:13
 msgid "Priority"
 msgstr ""
 
-#: root/src/admin/edit.tt:241 root/src/include/annotation-display.tt:6 root/src/settings/annotations.tt:46
+#: root/src/admin/edit.tt:249 root/src/include/annotation-display.tt:6 root/src/include/text-metadata.tt:48
 msgid "Private"
 msgstr ""
 
@@ -2817,7 +2851,7 @@ msgstr ""
 msgid "Processing"
 msgstr ""
 
-#: root/src/edit/newtext.tt:199
+#: root/src/edit/newtext.tt:256
 msgid "Produce slides."
 msgstr ""
 
@@ -2833,11 +2867,11 @@ msgstr ""
 msgid "Publication Place"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:145 mkits/publish/body.txt:3 root/src/console/unpublished.tt:13 root/src/include/preamble.tt:69 root/src/include/preamble.tt:7
+#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:146 mkits/publish/body.txt:3 root/src/console/unpublished.tt:13 root/src/include/preamble.tt:32 root/src/include/preamble.tt:7
 msgid "Publication date"
 msgstr ""
 
-#: root/src/edit/newtext.tt:306
+#: root/src/edit/newtext.tt:285
 msgid "Publication date on this site"
 msgstr ""
 
@@ -2845,11 +2879,11 @@ msgstr ""
 msgid "Publish"
 msgstr ""
 
-#: root/src/edit/edit.tt:723
+#: root/src/edit/edit.tt:720
 msgid "Published in *A nice book*, published by My House, 2014"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4649 root/src/aggregation/aggregation.tt:50 root/src/aggregation/edit.tt:118 root/src/aggregation/edit_series.tt:59 root/src/aggregation/manage.tt:15 root/src/aggregation/manage.tt:71 root/src/aggregation/series.tt:32
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4910 root/src/aggregation/aggregation.tt:50 root/src/aggregation/edit.tt:118 root/src/aggregation/edit_series.tt:59 root/src/aggregation/manage.tt:15 root/src/aggregation/manage.tt:71 root/src/aggregation/series.tt:32
 msgid "Publisher"
 msgstr ""
 
@@ -2861,7 +2895,7 @@ msgstr ""
 msgid "Purging means removing it completely from the archive, not just hiding it."
 msgstr ""
 
-#: root/src/edit/newtext.tt:246
+#: root/src/edit/newtext.tt:332
 msgid ""
 "Put additional information here (original\n"
 "\t  title, translators, credits, etc). Footnotes go in the\n"
@@ -2884,15 +2918,15 @@ msgstr ""
 msgid "Quotes"
 msgstr ""
 
-#: root/src/admin/edit.tt:1289
+#: root/src/admin/edit.tt:1287
 msgid "RSS aggregator"
 msgstr ""
 
-#: root/src/layout.tt:643 root/src/layout.tt:646 root/src/layout.tt:791
+#: root/src/layout.tt:648 root/src/layout.tt:651 root/src/layout.tt:796
 msgid "RSS feed"
 msgstr ""
 
-#: root/src/layout.tt:651 root/src/layout.tt:654 root/src/layout.tt:787
+#: root/src/layout.tt:656 root/src/layout.tt:659 root/src/layout.tt:792
 msgid "Random"
 msgstr ""
 
@@ -2900,7 +2934,7 @@ msgstr ""
 msgid "Read about the file naming scheme if you need to add files to the tree."
 msgstr ""
 
-#: root/src/include/posts.tt:65
+#: root/src/include/posts.tt:73
 msgid "Read the whole text..."
 msgstr ""
 
@@ -2908,7 +2942,7 @@ msgstr ""
 msgid "Real time help"
 msgstr ""
 
-#: root/src/edit/edit.tt:299
+#: root/src/edit/edit.tt:296
 msgid ""
 "Rearrange the footnotes, fixing the numbering,\n"
 "              considering only the order in which they were inserted.\n"
@@ -2920,7 +2954,7 @@ msgid ""
 "              the change if footnotes are missing or are too many."
 msgstr ""
 
-#: root/src/console/unpublished.tt:12 root/src/edit/edit.tt:753
+#: root/src/console/unpublished.tt:12 root/src/edit/edit.tt:750
 msgid "Reason"
 msgstr ""
 
@@ -2928,11 +2962,11 @@ msgstr ""
 msgid "Reason for deletion"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4883
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:5277
 msgid "Rebuild"
 msgstr ""
 
-#: root/src/layout.tt:550
+#: root/src/layout.tt:555
 msgid "Rebuild all generated files"
 msgstr ""
 
@@ -2940,7 +2974,7 @@ msgstr ""
 msgid "Rebuild formats"
 msgstr ""
 
-#: root/src/include/preamble.tt:336 root/src/include/preamble.tt:337
+#: root/src/include/preamble.tt:269 root/src/include/preamble.tt:270
 msgid "Rebuild the generated formats"
 msgstr ""
 
@@ -2956,11 +2990,15 @@ msgstr ""
 msgid "Record deleted!"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:217 root/src/console/alias_display.tt:3 root/src/layout.tt:512
+#: root/src/console/upload_spreadsheet.tt:41
+msgid "Records trying to overwrite entries with a text body will be ignored."
+msgstr ""
+
+#: lib/AmuseWikiFarm/Controller/Console.pm:221 root/src/console/alias_display.tt:3 root/src/layout.tt:517
 msgid "Redirections"
 msgstr ""
 
-#: root/src/edit/edit.tt:147
+#: root/src/edit/edit.tt:144
 msgid "Refresh and apply filters"
 msgstr ""
 
@@ -2968,7 +3006,7 @@ msgstr ""
 msgid "Refresh the token"
 msgstr ""
 
-#: root/src/settings/categories.tt:124 root/src/tasks/rebuild.tt:29
+#: root/src/settings/categories.tt:230 root/src/tasks/rebuild.tt:29
 msgid "Reindex site"
 msgstr ""
 
@@ -2977,16 +3015,16 @@ msgid "Related projects"
 msgstr ""
 
 #. ("$name $url")
-#: lib/AmuseWikiFarm/Controller/Console.pm:90
+#: lib/AmuseWikiFarm/Controller/Console.pm:94
 msgid "Remote repository %1 added"
 msgstr ""
 
 #. ($name)
-#: lib/AmuseWikiFarm/Controller/Console.pm:104
+#: lib/AmuseWikiFarm/Controller/Console.pm:108
 msgid "Remote repository %1 removed"
 msgstr ""
 
-#: root/src/aggregation/edit.tt:163 root/src/aggregation/manage.tt:17 root/src/aggregation/manage.tt:73 root/src/bookcovers/edit.tt:249 root/src/bookcovers/listing.tt:26 root/src/bookcovers/listing.tt:72 root/src/console/git_display.tt:19 root/src/federation/show.tt:87 root/src/include/annotation-editor.tt:30 root/src/include/preamble.tt:149 root/src/include/preamble.tt:202 root/static/js/amw-batch-upload.js:123
+#: root/src/aggregation/edit.tt:163 root/src/aggregation/manage.tt:17 root/src/aggregation/manage.tt:73 root/src/bookcovers/edit.tt:249 root/src/bookcovers/listing.tt:26 root/src/bookcovers/listing.tt:72 root/src/console/git_display.tt:19 root/src/federation/show.tt:87 root/src/include/annotation-editor.tt:32 root/src/include/preamble.tt:136 root/src/include/preamble.tt:82 root/static/js/amw-batch-upload.js:123
 msgid "Remove"
 msgstr ""
 
@@ -3059,7 +3097,7 @@ msgstr ""
 msgid "Restricted configuration variables"
 msgstr ""
 
-#: root/src/admin/edit.tt:146
+#: root/src/admin/edit.tt:154
 msgid "Restricted format options"
 msgstr ""
 
@@ -3071,11 +3109,7 @@ msgstr ""
 msgid "Resume session"
 msgstr ""
 
-#: root/src/edit/newtext.tt:165
-msgid "Retrieved on DATE from URL"
-msgstr ""
-
-#: root/src/edit/edit.tt:728
+#: root/src/edit/edit.tt:725
 msgid "Retrieved on March 8, 2012 from"
 msgstr ""
 
@@ -3104,27 +3138,27 @@ msgstr ""
 msgid "Running headings"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4649
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4915
 msgid "SKU"
 msgstr ""
 
-#: root/src/admin/edit.tt:1416
+#: root/src/admin/edit.tt:1414
 msgid "SSL CA certificate path (Apache)"
 msgstr ""
 
-#: root/src/admin/edit.tt:1402
+#: root/src/admin/edit.tt:1400
 msgid "SSL certificate path (Apache)"
 msgstr ""
 
-#: root/src/admin/edit.tt:1388
+#: root/src/admin/edit.tt:1386
 msgid "SSL chained certificate path (Nginx)"
 msgstr ""
 
-#: root/src/admin/edit.tt:1330
+#: root/src/admin/edit.tt:1328
 msgid "SSL configuration"
 msgstr ""
 
-#: root/src/admin/edit.tt:1374
+#: root/src/admin/edit.tt:1372
 msgid "SSL key path"
 msgstr ""
 
@@ -3132,19 +3166,19 @@ msgstr ""
 msgid "Same as above, but for duplex printers"
 msgstr ""
 
-#: root/src/admin/edit.tt:722
+#: root/src/admin/edit.tt:720
 msgid "Same as above, for the Archive menu"
 msgstr ""
 
-#: root/src/admin/edit.tt:710
+#: root/src/admin/edit.tt:708
 msgid "Same as above, for the Related Projects menu"
 msgstr ""
 
-#: root/src/admin/edit.tt:1019 root/src/edit/edit.tt:526 root/src/edit/edit.tt:528
+#: root/src/admin/edit.tt:1017 root/src/edit/edit.tt:523 root/src/edit/edit.tt:525
 msgid "Sans font"
 msgstr ""
 
-#: root/src/edit/edit.tt:351
+#: root/src/edit/edit.tt:348
 msgid "Save"
 msgstr ""
 
@@ -3157,11 +3191,11 @@ msgstr ""
 msgid "Saved \"%1\" configuration"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Search.pm:103 lib/AmuseWikiFarm/Schema/Result/Site.pm:5026 root/src/admin/edit.tt:765 root/src/layout.tt:210 root/src/layout.tt:211 root/src/layout.tt:215 root/src/search/index.tt:24 root/src/search/index.tt:9 root/src/static-indexes.tt:93
+#: lib/AmuseWikiFarm/Controller/Search.pm:103 lib/AmuseWikiFarm/Schema/Result/Site.pm:5420 root/src/admin/edit.tt:763 root/src/layout.tt:210 root/src/layout.tt:211 root/src/layout.tt:215 root/src/search/index.tt:24 root/src/search/index.tt:9 root/src/static-indexes.tt:93
 msgid "Search"
 msgstr ""
 
-#: root/src/settings/categories.tt:19
+#: root/src/settings/categories.tt:20
 msgid "Search Engine Facets"
 msgstr ""
 
@@ -3173,15 +3207,15 @@ msgstr ""
 msgid "Search results"
 msgstr ""
 
-#: root/src/admin/jobs.tt:85 root/src/admin/jobs.tt:86 root/src/admin/jobs.tt:87 root/src/admin/jobs.tt:88 root/src/admin/jobs.tt:93 root/src/admin/jobs.tt:94
+#: root/src/admin/jobs.tt:86 root/src/admin/jobs.tt:87 root/src/admin/jobs.tt:88 root/src/admin/jobs.tt:89 root/src/admin/jobs.tt:94 root/src/admin/jobs.tt:95
 msgid "Search this column"
 msgstr ""
 
-#: root/src/edit/edit.tt:385 root/src/edit/edit.tt:551
+#: root/src/edit/edit.tt:382 root/src/edit/edit.tt:548
 msgid "Secondary footnotes"
 msgstr ""
 
-#: root/src/edit/edit.tt:411 root/src/edit/edit.tt:805 root/src/edit/edit.tt:809 root/src/library/bbselect.tt:48
+#: root/src/edit/edit.tt:408 root/src/edit/edit.tt:802 root/src/edit/edit.tt:806 root/src/library/bbselect.tt:48
 msgid "Section"
 msgstr ""
 
@@ -3205,7 +3239,7 @@ msgstr ""
 msgid "See the bookcover class for all the details"
 msgstr ""
 
-#: root/src/edit/edit.tt:819
+#: root/src/edit/edit.tt:816
 msgid "See the full manual for more details (english)"
 msgstr ""
 
@@ -3217,15 +3251,15 @@ msgstr ""
 msgid "Select all"
 msgstr ""
 
-#: root/src/admin/jobs.tt:108
+#: root/src/admin/jobs.tt:110
 msgid "Select all for deletion"
 msgstr ""
 
-#: root/src/admin/jobs.tt:109
+#: root/src/admin/jobs.tt:111
 msgid "Select all for rescheduling"
 msgstr ""
 
-#: root/src/include/preamble.tt:327 root/src/include/preamble.tt:328
+#: root/src/include/preamble.tt:260 root/src/include/preamble.tt:261
 msgid "Select individual parts for the bookbuilder"
 msgstr ""
 
@@ -3242,15 +3276,15 @@ msgstr ""
 msgid "Sending test mails from %1 to %2"
 msgstr ""
 
-#: root/src/edit/edit.tt:683
+#: root/src/edit/edit.tt:680
 msgid "Separate body fields"
 msgstr ""
 
-#: root/src/edit/edit.tt:681
+#: root/src/edit/edit.tt:678
 msgid "Separate footer fields"
 msgstr ""
 
-#: root/src/edit/edit.tt:682
+#: root/src/edit/edit.tt:679
 msgid "Separate header fields"
 msgstr ""
 
@@ -3258,11 +3292,11 @@ msgstr ""
 msgid "Series"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4649
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4905
 msgid "Series Name"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4648 root/src/aggregation/manage.tt:64
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4900 root/src/aggregation/manage.tt:64
 msgid "Series Number"
 msgstr ""
 
@@ -3274,7 +3308,7 @@ msgstr ""
 msgid "Session sharing"
 msgstr ""
 
-#: root/src/edit/newtext.tt:313
+#: root/src/edit/newtext.tt:293
 msgid "Set a date in the future if you want it deferred."
 msgstr ""
 
@@ -3306,11 +3340,11 @@ msgstr ""
 msgid "Show preview in other tab"
 msgstr ""
 
-#: root/src/admin/edit.tt:332
+#: root/src/admin/edit.tt:340
 msgid "Show text type and number of pages in the listing"
 msgstr ""
 
-#: root/src/admin/edit.tt:272
+#: root/src/admin/edit.tt:280
 msgid "Show the text infobox at the bottom of the texts"
 msgstr ""
 
@@ -3322,7 +3356,7 @@ msgstr ""
 msgid "Showing _START_ to _END_ of _TOTAL_ entries"
 msgstr ""
 
-#: root/src/edit/edit.tt:683
+#: root/src/edit/edit.tt:680
 msgid "Single bars"
 msgstr ""
 
@@ -3334,7 +3368,7 @@ msgstr ""
 msgid "Site already exists"
 msgstr ""
 
-#: root/src/admin/edit.tt:78 root/src/admin/list.tt:14
+#: root/src/admin/edit.tt:86 root/src/admin/list.tt:14
 msgid "Site group"
 msgstr ""
 
@@ -3342,27 +3376,27 @@ msgstr ""
 msgid "Site id"
 msgstr ""
 
-#: root/src/admin/edit.tt:518
+#: root/src/admin/edit.tt:65
 msgid "Site mail (From field)"
 msgstr ""
 
-#: root/src/admin/edit.tt:235
+#: root/src/admin/edit.tt:243
 msgid "Site mode"
 msgstr ""
 
-#: root/src/admin/edit.tt:225
+#: root/src/admin/edit.tt:233
 msgid "Site name"
 msgstr ""
 
-#: root/src/admin/edit.tt:496
+#: root/src/admin/edit.tt:504
 msgid "Site slogan"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/SiteAdmin.pm:58 root/src/layout.tt:580 root/src/siteadmin/show_users.tt:1
+#: lib/AmuseWikiFarm/Controller/SiteAdmin.pm:58 root/src/layout.tt:585 root/src/siteadmin/show_users.tt:1
 msgid "Site users"
 msgstr ""
 
-#: root/src/admin/show_user_details.tt:54 root/src/admin/show_users.tt:13 root/src/layout.tt:595
+#: root/src/admin/show_user_details.tt:54 root/src/admin/show_users.tt:13 root/src/layout.tt:600
 msgid "Sites"
 msgstr ""
 
@@ -3375,20 +3409,16 @@ msgstr ""
 msgid "Slides"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1431
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1433
 msgid "Slides (PDF)"
 msgstr ""
 
-#: root/src/edit/edit.tt:522 root/src/edit/edit.tt:523
+#: root/src/edit/edit.tt:519 root/src/edit/edit.tt:520
 msgid "Small Caps"
 msgstr ""
 
 #: root/src/user/create.tt:47
 msgid "So we can be sure we are not mailing passwords to random people"
-msgstr ""
-
-#: root/src/settings/annotations.tt:11
-msgid "Some annotation codes are special and have side effects if you create them with these codes."
 msgstr ""
 
 #: lib/AmuseWikiFarm/Controller/User.pm:254
@@ -3415,7 +3445,7 @@ msgstr ""
 msgid "Sorting:"
 msgstr ""
 
-#: root/src/bookbuilder/index.tt:143 root/src/edit/newtext.tt:158 root/src/edit/preview.tt:48 root/src/include/mirror-infos.tt:24 root/src/include/preamble.tt:82
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4943 root/src/bookbuilder/index.tt:143 root/src/include/mirror-infos.tt:24
 msgid "Source"
 msgstr ""
 
@@ -3427,7 +3457,7 @@ msgstr ""
 msgid "Source files with HTML"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1269
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1271
 msgid "Source files with attachments"
 msgstr ""
 
@@ -3439,7 +3469,7 @@ msgstr ""
 msgid "Source, notes..."
 msgstr ""
 
-#: root/src/edit/edit.tt:564
+#: root/src/edit/edit.tt:561
 msgid "Special blocks"
 msgstr ""
 
@@ -3447,7 +3477,7 @@ msgstr ""
 msgid "Special pages"
 msgstr ""
 
-#: root/src/admin/edit.tt:688
+#: root/src/admin/edit.tt:686
 msgid "Specify a whitespace-separated list of languages to activate it."
 msgstr ""
 
@@ -3455,11 +3485,23 @@ msgstr ""
 msgid "Spine Width (mm)"
 msgstr ""
 
+#: root/src/console/upload_spreadsheet.tt:64
+msgid "Spreadsheet"
+msgstr ""
+
+#: root/src/console/upload_spreadsheet.tt:32
+msgid "Spreadsheet Import"
+msgstr ""
+
+#: root/src/console/upload_spreadsheet.tt:57
+msgid "Spreadsheet field"
+msgstr ""
+
 #: root/src/publish/pending.tt:71
 msgid "Stale editing"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1245
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1247
 msgid "Standalone HTML (printer-friendly)"
 msgstr ""
 
@@ -3471,7 +3513,7 @@ msgstr ""
 msgid "Start the document with an empty page"
 msgstr ""
 
-#: root/src/admin/jobs.tt:61 root/src/include/bulk_job.tt:13
+#: root/src/admin/jobs.tt:61 root/src/include/bulk_job.tt:15
 msgid "Started"
 msgstr ""
 
@@ -3491,19 +3533,19 @@ msgstr ""
 msgid "Status changed"
 msgstr ""
 
-#: root/src/edit/edit.tt:414
+#: root/src/edit/edit.tt:411
 msgid "Subsection"
 msgstr ""
 
-#: root/src/edit/edit.tt:417
+#: root/src/edit/edit.tt:414
 msgid "Subsubsection or description item"
 msgstr ""
 
-#: root/src/bookbuilder/index.tt:111 root/src/edit/newtext.tt:57 root/src/edit/preview.tt:18 root/src/include/preamble.tt:24
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1864 root/src/bookbuilder/index.tt:111 root/src/edit/newtext.tt:30 root/src/include/text-metadata.tt:10
 msgid "Subtitle"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/API.pm:81 lib/AmuseWikiFarm/Controller/Aggregation.pm:104 lib/AmuseWikiFarm/Controller/Aggregation.pm:177 lib/AmuseWikiFarm/Schema/Result/Site.pm:1785
+#: lib/AmuseWikiFarm/Controller/API.pm:81 lib/AmuseWikiFarm/Controller/Aggregation.pm:104 lib/AmuseWikiFarm/Controller/Aggregation.pm:177 lib/AmuseWikiFarm/Schema/Result/Site.pm:1810
 msgid "Such URI already exists"
 msgstr ""
 
@@ -3521,35 +3563,35 @@ msgstr ""
 msgid "Such username already exists"
 msgstr ""
 
-#: root/src/admin/edit.tt:452
+#: root/src/admin/edit.tt:460
 msgid "Suggested values:"
 msgstr ""
 
-#: root/src/edit/edit.tt:375
+#: root/src/edit/edit.tt:372
 msgid "Summary"
 msgstr ""
 
-#: root/src/edit/edit.tt:397 root/src/edit/edit.tt:686
+#: root/src/edit/edit.tt:394 root/src/edit/edit.tt:683
 msgid "Supported directive in the header"
 msgstr ""
 
-#: root/src/layout.tt:670
+#: root/src/layout.tt:675
 msgid "Switch theme"
 msgstr ""
 
-#: root/src/include/show_text_type.tt:4 root/src/include/show_type_and_number_of_pages.tt:27 root/src/layout.tt:226 root/src/layout.tt:229 root/src/text.tt:9
+#: root/src/include/show_type_and_number_of_pages.tt:28 root/src/layout.tt:226 root/src/layout.tt:229 root/src/text.tt:9
 msgid "Table of Contents"
 msgstr ""
 
-#: root/src/edit/edit.tt:394 root/src/edit/edit.tt:679
+#: root/src/edit/edit.tt:391 root/src/edit/edit.tt:676
 msgid "Tables"
 msgstr ""
 
-#: root/src/admin/edit.tt:1252
+#: root/src/admin/edit.tt:1250
 msgid "Tag cloud with authors"
 msgstr ""
 
-#: root/src/admin/edit.tt:1264
+#: root/src/admin/edit.tt:1262
 msgid "Tag cloud with topics"
 msgstr ""
 
@@ -3561,11 +3603,11 @@ msgstr ""
 msgid "TeX options (advanced)"
 msgstr ""
 
-#: root/src/edit/newtext.tt:261 root/src/edit/preview.tt:77 root/src/edit/preview.tt:82
+#: root/src/edit/newtext.tt:347 root/src/edit/preview.tt:15 root/src/edit/preview.tt:20
 msgid "Teaser"
 msgstr ""
 
-#: root/src/edit/preview.tt:88
+#: root/src/edit/preview.tt:26
 msgid "Teaser image"
 msgstr ""
 
@@ -3573,7 +3615,7 @@ msgstr ""
 msgid "Template token"
 msgstr ""
 
-#: root/src/edit/edit.tt:631 root/src/edit/edit.tt:632
+#: root/src/edit/edit.tt:628 root/src/edit/edit.tt:629
 msgid "Term"
 msgstr ""
 
@@ -3585,15 +3627,19 @@ msgstr ""
 msgid "Tested applications, in this order of preference"
 msgstr ""
 
-#: root/src/settings/annotations.tt:80
+#: root/src/settings/categories.tt:144
 msgid "Text"
+msgstr ""
+
+#: root/src/edit/newtext.tt:301
+msgid "Text body"
 msgstr ""
 
 #: root/src/include/bbform.tt:497
 msgid "Text body only (no title, no final pages)"
 msgstr ""
 
-#: root/src/edit/edit.tt:449 root/src/edit/edit.tt:454 root/src/edit/edit.tt:457 root/src/edit/edit.tt:462 root/src/edit/edit.tt:465 root/src/edit/edit.tt:470 root/src/utils/import.tt:27
+#: root/src/edit/edit.tt:446 root/src/edit/edit.tt:451 root/src/edit/edit.tt:454 root/src/edit/edit.tt:459 root/src/edit/edit.tt:462 root/src/edit/edit.tt:467 root/src/utils/import.tt:27
 msgid "Text formatted with markup"
 msgstr ""
 
@@ -3619,7 +3665,7 @@ msgstr ""
 msgid "Thanks!"
 msgstr ""
 
-#: root/src/admin/edit.tt:886
+#: root/src/admin/edit.tt:884
 msgid ""
 "The Beamer selections are relevant only if you activate the\n"
 "  slides output."
@@ -3629,7 +3675,7 @@ msgstr ""
 msgid "The OPDS address for this site is:"
 msgstr ""
 
-#: root/src/admin/edit.tt:196
+#: root/src/admin/edit.tt:204
 msgid ""
 "The PDF logo value can be either an absolute path\n"
 "            or just a filename if you choose to install it in the\n"
@@ -3641,38 +3687,46 @@ msgstr ""
 msgid "The changes will propagate automatically once you push."
 msgstr ""
 
+#: root/src/console/upload_spreadsheet.tt:38
+msgid "The default settings reflect the CSV we provide above, so you can do local changes on the CSV leaving the headers intact and upload it again to have the changes applied."
+msgstr ""
+
 #. ($uri)
 #: lib/AmuseWikiFarm/Controller/Attachments.pm:136
 msgid "The description for %1 has been updated"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:459
+#: lib/AmuseWikiFarm/Controller/Edit.pm:514
 msgid "The differences between the list of footnotes and references is shown below."
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1841
+#: root/src/console/upload_spreadsheet.tt:70
+msgid "The file can be a CSV (encoding: UTF-8, line ending: LF), a XLS or a XLSX"
+msgstr ""
+
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:2015
 msgid "The file uploaded is not an HTML file!"
 msgstr ""
 
-#: root/src/admin/edit.tt:880
+#: root/src/admin/edit.tt:878
 msgid "The following settings provide the defaults for each format."
 msgstr ""
 
-#: root/src/admin/edit.tt:1366
+#: root/src/admin/edit.tt:1364
 msgid "The following values are used to generate the webserver configuration."
 msgstr ""
 
-#: root/src/admin/edit.tt:1350
+#: root/src/admin/edit.tt:1348
 msgid ""
 "The generate webserver configuration will redirect\n"
 "          all the HTTP requests to HTTPS"
 msgstr ""
 
-#: root/src/admin/edit.tt:181
+#: root/src/admin/edit.tt:189
 msgid "The logo has the site name on itself"
 msgstr ""
 
-#: root/src/edit/edit.tt:712
+#: root/src/edit/edit.tt:709
 msgid "The optional subtitle"
 msgstr ""
 
@@ -3694,11 +3748,11 @@ msgstr ""
 msgid "The revision has the following messages"
 msgstr ""
 
-#: root/src/admin/edit.tt:101
+#: root/src/admin/edit.tt:109
 msgid "The site is a pure mirror (see the Federation page) and will not allow local files"
 msgstr ""
 
-#: root/src/edit/edit.tt:778
+#: root/src/edit/edit.tt:775
 msgid ""
 "The site will display the PDFs with a thumbnail at the\n"
 "        end of the document."
@@ -3708,19 +3762,19 @@ msgstr ""
 msgid "The text structure is shown below."
 msgstr ""
 
-#: root/src/edit/newtext.tt:263
+#: root/src/edit/newtext.tt:350
 msgid "The text to show on the homepage preview"
 msgstr ""
 
-#: root/src/layout.tt:725
+#: root/src/layout.tt:730
 msgid "The text was added to the bookbuilder"
 msgstr ""
 
-#: root/src/layout.tt:729
+#: root/src/layout.tt:734
 msgid "The texts were added to the bookbuilder"
 msgstr ""
 
-#: root/src/edit/edit.tt:706
+#: root/src/edit/edit.tt:703
 msgid ""
 "The title of the document, for sorting purposes. Useful\n"
 "          if you want to strip the article, if any. A text titled “A\n"
@@ -3728,7 +3782,7 @@ msgid ""
 "          listed under N, not under A."
 msgstr ""
 
-#: root/src/edit/edit.tt:690
+#: root/src/edit/edit.tt:687
 msgid "The title of the document. The only mandatory directive."
 msgstr ""
 
@@ -3748,11 +3802,11 @@ msgstr ""
 msgid "Then fetch the updates from this page."
 msgstr ""
 
-#: root/src/layout.tt:558
+#: root/src/layout.tt:563
 msgid "There are failed jobs"
 msgstr ""
 
-#: root/src/layout.tt:453
+#: root/src/layout.tt:460
 msgid "There are pending revisions"
 msgstr ""
 
@@ -3764,34 +3818,34 @@ msgstr ""
 msgid "They can be texts, special pages, authors, topics, custom categories, aggregations and series."
 msgstr ""
 
-#: root/src/admin/edit.tt:1367
+#: root/src/admin/edit.tt:1365
 msgid "They should be paths relative to the webserver configuration root or absolute paths (recommended)."
 msgstr ""
 
-#: root/src/edit/edit.tt:775
+#: root/src/edit/edit.tt:772
 msgid "This directive wants a whitespace separated list of filenames."
 msgstr ""
 
-#: root/src/admin/edit.tt:160
+#: root/src/admin/edit.tt:168
 msgid "This has security implications and must be used only on trusted repositories"
 msgstr ""
 
-#: root/src/edit/newtext.tt:214
+#: root/src/edit/newtext.tt:304
 msgid ""
 "This is a WYSIWYG editor. If you prefer to use\n"
 "        the wiki-like syntax leave it as is, fill the required fields\n"
 "        above and postpone the editing to the next step."
 msgstr ""
 
-#: root/src/edit/edit.tt:530
+#: root/src/edit/edit.tt:527
 msgid "This is relevant only for the generated files, where you may need to have an alternate set of fonts. It has no effect in the web application if already using a sans font."
 msgstr ""
 
-#: root/src/edit/edit.tt:684
+#: root/src/edit/edit.tt:681
 msgid "This is the caption"
 msgstr ""
 
-#: mkits/newtext/body.txt:3
+#: mkits/newtext/body.txt:8
 msgid ""
 "This mail has been sent to notify you about a new text\n"
 "creation, even if the uploading is not completed yet and the user\n"
@@ -3800,7 +3854,7 @@ msgid ""
 "and you may want to check it out."
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:350
+#: lib/AmuseWikiFarm/Controller/Edit.pm:405
 msgid "This revision is already published, ignoring changes"
 msgstr ""
 
@@ -3812,16 +3866,17 @@ msgstr ""
 msgid "This revision is being actively edited by you"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:345
+#: lib/AmuseWikiFarm/Controller/Edit.pm:400
 msgid "This revision is being edited by someone else!"
 msgstr ""
 
-#: root/src/edit/edit.tt:813
+#: root/src/edit/edit.tt:810
 msgid "This section will not produce a slide"
 msgstr ""
 
-#: root/src/settings/categories.tt:130
-msgid "This setting affects only the text creation form."
+#. (                            active_default => $self->multilanguage ? 1 : 0,                            help => 'This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string)
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4954
+msgid "This should be set if you want to generate translation relationships between texts. If you set the same ID (an arbitrary string) on two different texts, they will appear as the same text in different languages."
 msgstr ""
 
 #: root/src/federation/show.tt:120
@@ -3834,15 +3889,15 @@ msgid ""
 "  password to access the OPDS."
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Edit.pm:230
+#: lib/AmuseWikiFarm/Controller/Edit.pm:285
 msgid "This text does not exist"
 msgstr ""
 
-#: root/src/include/show_text_type.tt:8 root/src/include/show_type_and_number_of_pages.tt:31
+#: root/src/include/show_type_and_number_of_pages.tt:34
 msgid "This text is a book"
 msgstr ""
 
-#: root/src/include/show_text_type.tt:10 root/src/include/show_type_and_number_of_pages.tt:33
+#: root/src/include/show_type_and_number_of_pages.tt:39
 msgid "This text is an article"
 msgstr ""
 
@@ -3850,11 +3905,11 @@ msgstr ""
 msgid "This text is new"
 msgstr ""
 
-#: root/src/text.tt:62
+#: root/src/text.tt:64
 msgid "This text is not available"
 msgstr ""
 
-#: root/src/text.tt:75
+#: root/src/text.tt:85
 msgid "This text is not public yet"
 msgstr ""
 
@@ -3875,7 +3930,7 @@ msgstr ""
 msgid "Thumbnail"
 msgstr ""
 
-#: root/src/attachments/edit.tt:17 root/src/attachments/list.tt:18 root/src/bookbuilder/index.tt:101 root/src/bookcovers/edit.tt:141 root/src/bookcovers/listing.tt:21 root/src/console/unpublished.tt:10 root/src/edit/newtext.tt:39 root/src/edit/preview.tt:12 root/src/include/edit_node.tt:127 root/src/include/edit_node.tt:13 root/src/include/preamble.tt:17 root/src/nodes/node_root.tt:38
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1857 root/src/attachments/edit.tt:17 root/src/attachments/list.tt:18 root/src/bookbuilder/index.tt:101 root/src/bookcovers/edit.tt:141 root/src/bookcovers/listing.tt:21 root/src/console/unpublished.tt:10 root/src/edit/newtext.tt:10 root/src/include/edit_node.tt:127 root/src/include/edit_node.tt:13 root/src/include/text-metadata.tt:3 root/src/nodes/node_root.tt:38
 msgid "Title"
 msgstr ""
 
@@ -3891,7 +3946,7 @@ msgstr ""
 msgid "Title and subtitle. If one side document: title."
 msgstr ""
 
-#: root/src/edit/newtext.tt:67
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4934
 msgid "Title for sorting"
 msgstr ""
 
@@ -3899,7 +3954,7 @@ msgstr ""
 msgid "Title, author, date..."
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/OPDS.pm:44 lib/AmuseWikiFarm/Schema/Result/Site.pm:5006 root/src/layout.tt:252 root/src/layout.tt:796
+#: lib/AmuseWikiFarm/Controller/OPDS.pm:44 lib/AmuseWikiFarm/Schema/Result/Site.pm:5400 root/src/layout.tt:252 root/src/layout.tt:801
 msgid "Titles"
 msgstr ""
 
@@ -3912,15 +3967,15 @@ msgstr ""
 msgid "To display the PDFs, set or append the following string in the header"
 msgstr ""
 
-#: root/src/edit/edit.tt:566
+#: root/src/edit/edit.tt:563
 msgid "To preserve the whitespaces and line breakings, wrap the paragraphs with"
 msgstr ""
 
-#: root/src/edit/edit.tt:572
+#: root/src/edit/edit.tt:569
 msgid "To quickly format bibliographies wrap them in"
 msgstr ""
 
-#: root/src/edit/edit.tt:574
+#: root/src/edit/edit.tt:571
 msgid "To quickly format plays, use"
 msgstr ""
 
@@ -3928,8 +3983,8 @@ msgstr ""
 msgid "To resume the editing you can visit the following URL"
 msgstr ""
 
-#. (loc('Update')
 #. (loc("Update"))
+#. (loc('Update')
 #: root/src/bookbuilder/index.tt:264
 msgid ""
 "To save or update the templates, you need first to save\n"
@@ -3944,7 +3999,7 @@ msgstr ""
 msgid "Toggle"
 msgstr ""
 
-#: root/src/attachments/edit.tt:29 root/src/category-details-edit.tt:33 root/src/edit/edit.tt:142
+#: root/src/attachments/edit.tt:29 root/src/category-details-edit.tt:33
 msgid "Toggle fullscreen editor"
 msgstr ""
 
@@ -3960,11 +4015,11 @@ msgstr ""
 msgid "Top margin"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Title.pm:1905
+#: lib/AmuseWikiFarm/Schema/Result/Title.pm:1987
 msgid "Topic"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Title.pm:1905 root/src/edit/edit.tt:716 root/src/layout.tt:282
+#: lib/AmuseWikiFarm/Schema/Result/Title.pm:1987 root/src/edit/edit.tt:713 root/src/layout.tt:282
 msgid "Topics"
 msgstr ""
 
@@ -3976,11 +4031,11 @@ msgstr ""
 msgid "Total size (mm)"
 msgstr ""
 
-#: root/src/include/preamble.tt:292 root/src/include/preamble.tt:294
+#: root/src/include/preamble.tt:226 root/src/include/preamble.tt:228
 msgid "Translate this text"
 msgstr ""
 
-#: root/src/edit/edit.tt:681
+#: root/src/edit/edit.tt:678
 msgid "Triple bars"
 msgstr ""
 
@@ -3988,34 +4043,34 @@ msgstr ""
 msgid "Try a random text if unsure"
 msgstr ""
 
-#: root/src/admin/edit.tt:280
+#: root/src/admin/edit.tt:288
 msgid "Turn links to images into images (affects site display only, static formats have the link)"
 msgstr ""
 
-#: root/src/admin/edit.tt:288
+#: root/src/admin/edit.tt:296
 msgid ""
 "Turn links without description to YouTube, Vimeo,\n"
 "            Gmaps into widgets (affects site display only, static\n"
 "            formats have the link)"
 msgstr ""
 
-#: root/src/admin/edit.tt:1090 root/src/include/bbform.tt:581
+#: root/src/admin/edit.tt:1088 root/src/include/bbform.tt:581
 msgid "Two side layout"
 msgstr ""
 
-#: root/src/console/list_categories.tt:11 root/src/settings/annotations.tt:44
+#: root/src/console/list_categories.tt:11 root/src/settings/categories.tt:10
 msgid "Type"
 msgstr ""
 
-#: root/src/aggregation/manage.tt:13 root/src/aggregation/manage.tt:61 root/src/bookbuilder/index.tt:17 root/src/console/alias_display.tt:148 root/src/console/alias_display.tt:35 root/src/console/unpublished.tt:8 root/src/edit/revs.tt:15 root/src/nodes/node_root.tt:20
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1851 root/src/aggregation/manage.tt:13 root/src/aggregation/manage.tt:61 root/src/bookbuilder/index.tt:17 root/src/console/alias_display.tt:148 root/src/console/alias_display.tt:35 root/src/console/unpublished.tt:8 root/src/edit/newtext.tt:75 root/src/edit/revs.tt:15 root/src/nodes/node_root.tt:20
 msgid "URI"
 msgstr ""
 
-#: root/src/console/alias_display.tt:65 root/src/edit/newtext.tt:25 root/src/include/uri-checker.tt:3
+#: root/src/console/alias_display.tt:65 root/src/edit/newtext.tt:82 root/src/include/uri-checker.tt:3
 msgid "URI is available and valid"
 msgstr ""
 
-#: root/src/console/alias_display.tt:72 root/src/edit/newtext.tt:32
+#: root/src/console/alias_display.tt:72 root/src/edit/newtext.tt:93
 msgid "URI should be be an ASCII string, separated by hyphens, without spaces. E.g. my-author-title-1"
 msgstr ""
 
@@ -4027,7 +4082,7 @@ msgstr ""
 msgid "URL of the new remote repository (HTTPS, HTTP or GIT)"
 msgstr ""
 
-#: root/src/admin/edit.tt:733
+#: root/src/admin/edit.tt:731
 msgid "URL pointing to an embeddable webchat"
 msgstr ""
 
@@ -4048,7 +4103,7 @@ msgstr ""
 msgid "Unbranded PDF (hide site name, logo, etc.)"
 msgstr ""
 
-#: root/src/edit/edit.tt:264
+#: root/src/edit/edit.tt:261
 msgid ""
 "Unconditionally remove all the invisible non-breaking\n"
 "                spaces in the text"
@@ -4059,12 +4114,12 @@ msgstr ""
 msgid "Unfortunately, the shared repository located at %1 appeared out of sync."
 msgstr ""
 
-#: root/src/edit/newtext.tt:172
-msgid "Unique ID for the text"
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4951
+msgid "Unique ID"
 msgstr ""
 
-#. ('my-uri-1')
 #. ("my-uri-1")
+#. ('my-uri-1')
 #: root/src/aggregation/edit.tt:60 root/src/aggregation/edit_series.tt:33
 msgid "Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase characters and digits, optionally separated by a hyphen, e.g. %1"
 msgstr ""
@@ -4077,13 +4132,13 @@ msgstr ""
 msgid "Unordered List"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Console.pm:144
+#: lib/AmuseWikiFarm/Controller/Console.pm:148
 msgid "Unpublished texts"
 msgstr ""
 
 #. ($mime)
 #. ($mime_type)
-#: lib/AmuseWikiFarm/Controller/Edit.pm:381 lib/AmuseWikiFarm/Controller/Edit.pm:541 lib/AmuseWikiFarm/Schema/Result/Revision.pm:559
+#: lib/AmuseWikiFarm/Controller/Edit.pm:436 lib/AmuseWikiFarm/Controller/Edit.pm:596 lib/AmuseWikiFarm/Schema/Result/Revision.pm:559
 msgid "Unsupported file type %1"
 msgstr ""
 
@@ -4091,7 +4146,7 @@ msgstr ""
 msgid "Unused attachment"
 msgstr ""
 
-#: root/src/admin/edit.tt:1437 root/src/admin/jobs.tt:107 root/src/admin/show_user_details.tt:71 root/src/aggregation/aggregation.tt:8 root/src/aggregation/edit.tt:213 root/src/aggregation/edit_series.tt:96 root/src/aggregation/series.tt:9 root/src/attachments/edit.tt:38 root/src/bookbuilder/index.tt:239 root/src/bookbuilder/index.tt:264 root/src/category-details-edit.tt:41 root/src/include/annotation-editor.tt:50 root/src/include/edit_node.tt:161 root/src/include/preamble.tt:175 root/src/include/preamble.tt:228 root/src/settings/annotations.tt:105 root/src/settings/categories.tt:114 root/src/settings/edit_format.tt:38 root/src/user/edit.tt:72 root/src/user/edit_options.tt:33 root/src/user/reset_password_confirm.tt:32
+#: root/src/admin/edit.tt:1435 root/src/admin/jobs.tt:109 root/src/admin/show_user_details.tt:71 root/src/aggregation/aggregation.tt:8 root/src/aggregation/edit.tt:213 root/src/aggregation/edit_series.tt:96 root/src/aggregation/series.tt:9 root/src/attachments/edit.tt:38 root/src/bookbuilder/index.tt:239 root/src/bookbuilder/index.tt:264 root/src/category-details-edit.tt:41 root/src/include/annotation-editor.tt:52 root/src/include/edit_node.tt:161 root/src/include/preamble.tt:108 root/src/include/preamble.tt:162 root/src/settings/categories.tt:220 root/src/settings/edit_format.tt:38 root/src/user/edit.tt:72 root/src/user/edit_options.tt:33 root/src/user/reset_password_confirm.tt:32
 msgid "Update"
 msgstr ""
 
@@ -4123,15 +4178,15 @@ msgstr ""
 msgid "Update to current settings"
 msgstr ""
 
-#: root/src/edit/edit.tt:199
+#: root/src/edit/edit.tt:196
 msgid "Upload"
 msgstr ""
 
-#: root/src/edit/edit.tt:658
+#: root/src/edit/edit.tt:655
 msgid "Upload the image and note its name. Files are always renamed."
 msgstr ""
 
-#: root/src/edit/edit.tt:659
+#: root/src/edit/edit.tt:656
 msgid "Uploaded and available images are shown and listed below the text preview."
 msgstr ""
 
@@ -4139,23 +4194,23 @@ msgstr ""
 msgid "Url"
 msgstr ""
 
-#: root/src/admin/edit.tt:680
+#: root/src/admin/edit.tt:678
 msgid "Use JS syntax highlight for code blocks"
 msgstr ""
 
-#: root/src/admin/edit.tt:170
+#: root/src/admin/edit.tt:178
 msgid "Use LuaLaTeX instead of XeLaTeX (slower)"
 msgstr ""
 
-#: root/src/admin/edit.tt:1342
+#: root/src/admin/edit.tt:1340
 msgid "Use SSL for authenticated users"
 msgstr ""
 
-#: root/src/edit/edit.tt:668
+#: root/src/edit/edit.tt:665
 msgid "Use it as a teaser image adding to the header this line:"
 msgstr ""
 
-#: root/src/admin/edit.tt:591
+#: root/src/admin/edit.tt:589
 msgid "Use named table of contents anchors instead of numeric ones"
 msgstr ""
 
@@ -4180,11 +4235,11 @@ msgstr ""
 msgid "Use the site locale"
 msgstr ""
 
-#: root/src/admin/edit.tt:1236
+#: root/src/admin/edit.tt:1234
 msgid "Useful HTML snippets"
 msgstr ""
 
-#: root/src/edit/edit.tt:501
+#: root/src/edit/edit.tt:498
 msgid "Useful for footnotes or in the headers of the document, where you cannot put a blank line to mark a new paragraph."
 msgstr ""
 
@@ -4220,7 +4275,7 @@ msgstr ""
 msgid "Username, alphanumerical only, no special characters, no uppercase"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Admin.pm:217 root/src/layout.tt:575
+#: lib/AmuseWikiFarm/Controller/Admin.pm:217 root/src/layout.tt:580
 msgid "Users"
 msgstr ""
 
@@ -4240,7 +4295,11 @@ msgstr ""
 msgid "Verbatim block"
 msgstr ""
 
-#: root/src/admin/edit.tt:91 root/src/include/preamble.tt:272 root/src/include/preamble.tt:273
+#: root/src/include/posts.tt:71
+msgid "View all the details"
+msgstr ""
+
+#: root/src/admin/edit.tt:99 root/src/include/preamble.tt:206 root/src/include/preamble.tt:207
 msgid "View history"
 msgstr ""
 
@@ -4252,11 +4311,15 @@ msgstr ""
 msgid "Virtual hosts, one per line"
 msgstr ""
 
-#: root/src/include/preamble.tt:345 root/src/text.tt:239
+#: lib/AmuseWikiFarm/Controller/Console.pm:428
+msgid "We accept only CSV, XLS or XLSX files"
+msgstr ""
+
+#: root/src/include/preamble.tt:278 root/src/text.tt:249
 msgid "What links here"
 msgstr ""
 
-#: root/src/admin/edit.tt:579
+#: root/src/admin/edit.tt:577
 msgid "When creating a new text, do not populate the publication date if not provided by the user."
 msgstr ""
 
@@ -4268,15 +4331,15 @@ msgid ""
 "    doing."
 msgstr ""
 
-#: root/src/edit/edit.tt:215
+#: root/src/edit/edit.tt:212
 msgid "When you upload a PDF, split it into images to be inserted in the body"
 msgstr ""
 
-#: root/src/edit/edit.tt:729
+#: root/src/edit/edit.tt:726
 msgid "Where does this text come from?"
 msgstr ""
 
-#: root/src/admin/edit.tt:849
+#: root/src/admin/edit.tt:847
 msgid "Whitelisted IP (for backup, one per line)"
 msgstr ""
 
@@ -4296,7 +4359,7 @@ msgid ""
 "      and all its subsections."
 msgstr ""
 
-#: root/src/edit/edit.tt:517
+#: root/src/edit/edit.tt:514
 msgid ""
 "With the \"verbatim\" tag you can avoid the markup to\n"
 "          be interpreted, usually not needed"
@@ -4321,7 +4384,7 @@ msgstr ""
 msgid "Wrap Width (mm)"
 msgstr ""
 
-#: root/src/edit/edit.tt:444 root/src/edit/edit.tt:582
+#: root/src/edit/edit.tt:441 root/src/edit/edit.tt:579
 msgid ""
 "Wrapping tags cannot be used inside environments\n"
 "          which require leading space (notably, you cannot use them in\n"
@@ -4336,7 +4399,7 @@ msgstr ""
 msgid "Wrong username or password"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1253
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1255
 msgid "XeLaTeX source"
 msgstr ""
 
@@ -4344,7 +4407,7 @@ msgstr ""
 msgid "Year"
 msgstr ""
 
-#: root/src/admin/show_users.tt:40 root/src/bookbuilder/index.tt:29 root/src/federation/show.tt:56 root/src/settings/categories.tt:35 root/src/settings/categories.tt:41 root/src/settings/categories.tt:47 root/src/settings/categories.tt:90 root/src/siteadmin/show_users.tt:39
+#: root/src/admin/show_users.tt:40 root/src/bookbuilder/index.tt:29 root/src/federation/show.tt:56 root/src/settings/categories.tt:103 root/src/settings/categories.tt:156 root/src/settings/categories.tt:45 root/src/siteadmin/show_users.tt:39
 msgid "Yes"
 msgstr ""
 
@@ -4379,7 +4442,7 @@ msgid ""
 "    remove the texts later."
 msgstr ""
 
-#: root/src/edit/edit.tt:652
+#: root/src/edit/edit.tt:649
 msgid "You can also link to a part of the text. Please refer to the manual for this feature"
 msgstr ""
 
@@ -4396,8 +4459,16 @@ msgstr ""
 msgid "You can do so answering a simple question."
 msgstr ""
 
-#: root/src/admin/edit.tt:882
+#: root/src/edit/newtext.tt:308
+msgid "You can paste from a Word/OpenOffice/LibreOffice/HTML document and the most relevant formatting will be preserved (bold, italics, headers)"
+msgstr ""
+
+#: root/src/admin/edit.tt:880
 msgid "You can tune them editing them here."
+msgstr ""
+
+#: root/src/edit/newtext.tt:322
+msgid "You can upload only an HTML file. Any other format (.doc, .odt, .docx, etc.) needs to be converted to HTML first. You can do that easily with e.g. LibreOffice and upload the resulting .html file."
 msgstr ""
 
 #: root/src/search/index.tt:28
@@ -4416,7 +4487,7 @@ msgstr ""
 msgid "You may want to resume the editing of one of them"
 msgstr ""
 
-#: root/src/edit/newtext.tt:72
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:4933
 msgid "You may want to strip the leading “A”, “An”, “The”, and so on from the title"
 msgstr ""
 
@@ -4520,31 +4591,31 @@ msgstr ""
 msgid "active"
 msgstr ""
 
-#: root/src/admin/edit.tt:112
+#: root/src/admin/edit.tt:120
 msgid "affects only the frontend webserver configuration"
 msgstr ""
 
-#: root/src/admin/edit.tt:987
+#: root/src/admin/edit.tt:985
 msgid "any"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:147
+#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:148
 msgid "article"
 msgstr ""
 
-#: root/src/edit/newtext.tt:284
-msgid "automatically generated if not present, using author and title"
-msgstr ""
-
-#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:146
+#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:147
 msgid "book"
 msgstr ""
 
-#: root/src/edit/edit.tt:494 root/src/edit/edit.tt:495 root/src/edit/edit.tt:497
+#: root/src/include/bulk_job.tt:5
+msgid "catalog_upload"
+msgstr ""
+
+#: root/src/edit/edit.tt:491 root/src/edit/edit.tt:492 root/src/edit/edit.tt:494
 msgid "code and monospace"
 msgstr ""
 
-#: root/src/admin/edit.tt:507
+#: root/src/admin/edit.tt:515
 msgid "comma separated list"
 msgstr ""
 
@@ -4564,7 +4635,7 @@ msgstr ""
 msgid "description"
 msgstr ""
 
-#: root/src/edit/edit.tt:645
+#: root/src/edit/edit.tt:642
 msgid "displayed text"
 msgstr ""
 
@@ -4576,7 +4647,7 @@ msgstr ""
 msgid "editing"
 msgstr ""
 
-#: root/src/edit/edit.tt:476 root/src/edit/edit.tt:478
+#: root/src/edit/edit.tt:473 root/src/edit/edit.tt:475
 msgid "emphasis"
 msgstr ""
 
@@ -4588,15 +4659,11 @@ msgstr ""
 msgid "filtered from _MAX_ total entries"
 msgstr ""
 
-#: root/src/edit/edit.tt:569
+#: root/src/edit/edit.tt:566
 msgid "for code, monospaced"
 msgstr ""
 
-#: root/src/edit/newtext.tt:79
-msgid "for display"
-msgstr ""
-
-#: root/src/edit/edit.tt:567
+#: root/src/edit/edit.tt:564
 msgid "for poetry"
 msgstr ""
 
@@ -4608,29 +4675,37 @@ msgstr ""
 msgid "if you want to use a custom size, you need to set both width and height"
 msgstr ""
 
-#: root/src/edit/edit.tt:663 root/src/edit/edit.tt:666 root/src/edit/edit.tt:669
+#: root/src/edit/edit.tt:660 root/src/edit/edit.tt:663 root/src/edit/edit.tt:666
 msgid "image"
 msgstr ""
 
-#: root/src/admin/edit.tt:987
+#: root/src/admin/edit.tt:985
 msgid "left"
 msgstr ""
 
-#: root/src/bookbuilder/index.tt:101 root/src/edit/newtext.tt:40
+#: root/src/bookbuilder/index.tt:101 root/src/edit/newtext.tt:11
 msgid "mandatory"
 msgstr ""
 
-#: root/src/edit/edit.tt:511 root/src/edit/edit.tt:514
+#: root/src/edit/edit.tt:508 root/src/edit/edit.tt:511
 msgid "markup *not* interpreted"
 msgstr ""
 
 #. (site.binary_upload_max_size_in_mega)
-#: root/src/edit/edit.tt:186
+#: root/src/edit/edit.tt:183
 msgid "max %1 Mb"
+msgstr ""
+
+#: lib/AmuseWikiFarm/Archive/Xapian/Result.pm:142
+msgid "metadata_only"
 msgstr ""
 
 #: root/src/admin/jobs.tt:28
 msgid "minutes"
+msgstr ""
+
+#: root/src/include/bulk_job.tt:5
+msgid "mirror"
 msgstr ""
 
 #: root/src/help/faq.tt:93
@@ -4641,15 +4716,15 @@ msgstr ""
 msgid "only lowercase ASCII and hyphens"
 msgstr ""
 
-#: root/src/edit/edit.tt:451 root/src/edit/edit.tt:459 root/src/edit/edit.tt:467 root/src/edit/edit.tt:476 root/src/edit/edit.tt:482 root/src/edit/edit.tt:488 root/src/edit/edit.tt:494 root/src/edit/edit.tt:568 root/src/edit/edit.tt:569 root/src/edit/edit.tt:647
+#: root/src/edit/edit.tt:448 root/src/edit/edit.tt:456 root/src/edit/edit.tt:464 root/src/edit/edit.tt:473 root/src/edit/edit.tt:479 root/src/edit/edit.tt:485 root/src/edit/edit.tt:491 root/src/edit/edit.tt:565 root/src/edit/edit.tt:566 root/src/edit/edit.tt:644
 msgid "or"
 msgstr ""
 
-#: root/src/edit/edit.tt:628 root/src/edit/edit.tt:629
+#: root/src/edit/edit.tt:625 root/src/edit/edit.tt:626
 msgid "ordered item"
 msgstr ""
 
-#: root/src/edit/edit.tt:505 root/src/edit/edit.tt:508
+#: root/src/edit/edit.tt:502 root/src/edit/edit.tt:505
 msgid "overstriked"
 msgstr ""
 
@@ -4657,11 +4732,11 @@ msgstr ""
 msgid "pending"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1385
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1387
 msgid "plain PDF"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1261
+#: lib/AmuseWikiFarm/Schema/Result/Site.pm:1263
 msgid "plain text source"
 msgstr ""
 
@@ -4673,11 +4748,19 @@ msgstr ""
 msgid "published"
 msgstr ""
 
+#: root/src/include/bulk_job.tt:5
+msgid "rebuild"
+msgstr ""
+
+#: root/src/include/bulk_job.tt:5
+msgid "reindex"
+msgstr ""
+
 #: root/src/edit/diff.tt:5
 msgid "revision"
 msgstr ""
 
-#: root/src/admin/edit.tt:987
+#: root/src/admin/edit.tt:985
 msgid "right"
 msgstr ""
 
@@ -4686,7 +4769,7 @@ msgstr ""
 msgid "string"
 msgstr ""
 
-#: root/src/edit/edit.tt:482 root/src/edit/edit.tt:484
+#: root/src/edit/edit.tt:479 root/src/edit/edit.tt:481
 msgid "strong emphasis"
 msgstr ""
 
@@ -4694,7 +4777,7 @@ msgstr ""
 msgid "sub-sub-section"
 msgstr ""
 
-#: root/src/edit/edit.tt:503 root/src/edit/edit.tt:506
+#: root/src/edit/edit.tt:500 root/src/edit/edit.tt:503
 msgid "subscript"
 msgstr ""
 
@@ -4702,7 +4785,7 @@ msgstr ""
 msgid "subsection"
 msgstr ""
 
-#: root/src/edit/edit.tt:504 root/src/edit/edit.tt:507
+#: root/src/edit/edit.tt:501 root/src/edit/edit.tt:504
 msgid "superscript"
 msgstr ""
 
@@ -4718,11 +4801,11 @@ msgstr ""
 msgid "texts sorted by author"
 msgstr ""
 
-#: root/src/layout.tt:251 root/src/layout.tt:796
+#: root/src/layout.tt:251 root/src/layout.tt:801
 msgid "texts sorted by title"
 msgstr ""
 
-#: root/src/edit/edit.tt:694
+#: root/src/edit/edit.tt:691
 msgid "the author of the text (as displayed)"
 msgstr ""
 
@@ -4730,23 +4813,23 @@ msgstr ""
 msgid "this text will be unpublished"
 msgstr ""
 
-#: root/src/edit/edit.tt:715
+#: root/src/edit/edit.tt:712
 msgid "topic"
 msgstr ""
 
-#: root/src/edit/edit.tt:625 root/src/edit/edit.tt:626
+#: root/src/edit/edit.tt:622 root/src/edit/edit.tt:623
 msgid "unordered item"
 msgstr ""
 
-#: root/src/edit/edit.tt:488 root/src/edit/edit.tt:489 root/src/edit/edit.tt:491
+#: root/src/edit/edit.tt:485 root/src/edit/edit.tt:486 root/src/edit/edit.tt:488
 msgid "very strong emphasis"
 msgstr ""
 
-#: root/src/edit/edit.tt:646
+#: root/src/edit/edit.tt:643
 msgid "with description"
 msgstr ""
 
-#: root/src/edit/edit.tt:648
+#: root/src/edit/edit.tt:645
 msgid "without description"
 msgstr ""
 
