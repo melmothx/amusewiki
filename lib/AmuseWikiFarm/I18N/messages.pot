@@ -2178,12 +2178,12 @@ msgstr ""
 msgid "Message"
 msgstr ""
 
-#: lib/AmuseWikiFarm/Controller/Settings.pm:222 root/src/console/list_categories.tt:40 root/src/layout.tt:549
-msgid "Metadata definitions"
+#: root/src/include/show_type_and_number_of_pages.tt:36
+msgid "Metadata Only"
 msgstr ""
 
-#: root/src/include/show_type_and_number_of_pages.tt:36
-msgid "Metadata only"
+#: lib/AmuseWikiFarm/Controller/Settings.pm:222 root/src/console/list_categories.tt:40 root/src/layout.tt:549
+msgid "Metadata definitions"
 msgstr ""
 
 #. (8)

@@ -1769,10 +1769,10 @@ msgstr "上传的最大文件大小（Mb）"
 msgid "Message"
 msgstr "消息"
 
-msgid "Metadata definitions"
+msgid "Metadata Only"
 msgstr ""
 
-msgid "Metadata only"
+msgid "Metadata definitions"
 msgstr ""
 
 #. (8)
@@ -3825,7 +3825,7 @@ msgid "max %1 Mb"
 msgstr "最大 %1 Mb"
 
 msgid "metadata_only"
-msgstr ""
+msgstr "Metadata Only"
 
 msgid "minutes"
 msgstr "分钟"

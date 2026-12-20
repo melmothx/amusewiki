@@ -33,7 +33,7 @@ $(document).ready(function() {
      class="awm-show-text-type-icon fa fa-book"
      title="[% loc('This text is a book') %]"
      [% ELSIF text.text_qualification == 'metadata_only' %]
-     title="[% loc('Metadata only') %]"
+     title="[% loc('Metadata Only') %]"
      class="awm-show-text-type-icon fa fa-address-card-o"
      [% ELSE %]
      title="[% loc('This text is an article') %]"

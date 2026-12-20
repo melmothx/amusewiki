@@ -1824,10 +1824,10 @@ msgstr "Najveća veličina fajlova (Mb)"
 msgid "Message"
 msgstr "Poruka"
 
-msgid "Metadata definitions"
+msgid "Metadata Only"
 msgstr ""
 
-msgid "Metadata only"
+msgid "Metadata definitions"
 msgstr ""
 
 #. (8)
@@ -3944,7 +3944,7 @@ msgid "max %1 Mb"
 msgstr "Najviše %1 Mb"
 
 msgid "metadata_only"
-msgstr ""
+msgstr "Metadata Only"
 
 msgid "minutes"
 msgstr "minuta"

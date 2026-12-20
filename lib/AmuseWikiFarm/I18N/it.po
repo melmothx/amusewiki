@@ -1885,10 +1885,10 @@ msgstr "Dimensione massima dei file caricati in megabyte"
 msgid "Message"
 msgstr "Messaggio"
 
-msgid "Metadata definitions"
+msgid "Metadata Only"
 msgstr ""
 
-msgid "Metadata only"
+msgid "Metadata definitions"
 msgstr ""
 
 #. (8)
@@ -4082,7 +4082,7 @@ msgid "max %1 Mb"
 msgstr "massimo %1 Mb"
 
 msgid "metadata_only"
-msgstr ""
+msgstr "Metadata Only"
 
 msgid "minutes"
 msgstr "minuti"

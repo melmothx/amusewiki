@@ -1843,10 +1843,10 @@ msgstr "حداکثر اندازه برای آپلود به مگابایت"
 msgid "Message"
 msgstr "پیام‌"
 
-msgid "Metadata definitions"
+msgid "Metadata Only"
 msgstr ""
 
-msgid "Metadata only"
+msgid "Metadata definitions"
 msgstr ""
 
 #. (8)
@@ -3993,7 +3993,7 @@ msgid "max %1 Mb"
 msgstr "حداکثر %1 مگابایت"
 
 msgid "metadata_only"
-msgstr ""
+msgstr "Metadata Only"
 
 msgid "minutes"
 msgstr "دقیقه"

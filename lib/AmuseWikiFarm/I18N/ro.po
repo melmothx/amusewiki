@@ -1897,10 +1897,10 @@ msgstr "Dimensiunea maximă pentru încărcări în Mb"
 msgid "Message"
 msgstr "Mesaj"
 
-msgid "Metadata definitions"
+msgid "Metadata Only"
 msgstr ""
 
-msgid "Metadata only"
+msgid "Metadata definitions"
 msgstr ""
 
 #. (8)
@@ -4137,7 +4137,7 @@ msgid "max %1 Mb"
 msgstr "max %1 Mb"
 
 msgid "metadata_only"
-msgstr ""
+msgstr "Metadata Only"
 
 msgid "minutes"
 msgstr "minutes"

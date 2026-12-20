@@ -1868,10 +1868,10 @@ msgstr ""
 msgid "Message"
 msgstr "Bericht"
 
-msgid "Metadata definitions"
+msgid "Metadata Only"
 msgstr ""
 
-msgid "Metadata only"
+msgid "Metadata definitions"
 msgstr ""
 
 #. (8)
@@ -4047,7 +4047,7 @@ msgid "max %1 Mb"
 msgstr ""
 
 msgid "metadata_only"
-msgstr ""
+msgstr "Metadata Only"
 
 msgid "minutes"
 msgstr ""
