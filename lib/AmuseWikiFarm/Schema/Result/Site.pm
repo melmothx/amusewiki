@@ -1926,6 +1926,34 @@ sub spreadsheet_catalog_specification {
     return [ sort { $a->{priority} <=> $b->{priority} or $a->{name} cmp $b->{name} } @list ];
 }
 
+sub get_spreadsheet_catalog_records {
+    my ($self, $spec) = @_;
+    $spec ||= $self->spreadsheet_catalog_specification;
+    my @rows;
+    foreach my $title ($self->titles->texts_only->published_all
+                       ->search(undef,
+                                {
+                                 prefetch => [
+                                              { title_categories => 'category' },
+                                              'title_annotations',
+                                              'muse_headers',
+                                             ],
+                                })->all) {
+        my %row;
+        my $headers = $title->raw_headers;
+        foreach my $el (@$spec) {
+            if (my $method = $el->{method}) {
+                $row{$el->{name}} = $title->$method(@{$el->{args} || []});
+            }
+            else {
+                $row{$el->{name}} = $headers->{lc($el->{name})};
+            }
+        }
+        push @rows, \%row;
+    }
+    return \@rows;
+}
+
 sub generate_spreadsheet_catalog {
     my $self = shift;
     my $file = Path::Tiny->tempfile;
@@ -1939,26 +1967,9 @@ sub generate_spreadsheet_catalog {
     my $spec = $self->spreadsheet_catalog_specification({include_files => 1});
     my @headers = map { $_->{name} } @$spec;
     $csv->say($fh, \@headers);
-    foreach my $title ($self->titles->texts_only->published_or_deferred_all
-                       ->search(undef,
-                                {
-                                 prefetch => [
-                                              { title_categories => 'category' },
-                                              'title_annotations',
-                                              'muse_headers',
-                                             ],
-                                })->all) {
-        my @row;
-        my $headers = $title->raw_headers;
-        foreach my $el (@$spec) {
-            if (my $method = $el->{method}) {
-                push @row, $title->$method(@{$el->{args} || []});
-            }
-            else {
-                push @row, $headers->{lc($el->{name})};
-            }
-        }
-        $csv->say($fh, \@row);
+    foreach my $row (@{ $self->get_spreadsheet_catalog_records($spec) }) {
+        my %r = %$row;
+        $csv->say($fh, [ @r{@headers} ]);
     }
     close $fh;
     return $file;

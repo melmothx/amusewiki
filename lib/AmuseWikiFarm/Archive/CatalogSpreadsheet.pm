@@ -145,7 +145,25 @@ sub create_revisions_from_file {
     my @revs;
     my $now = DateTime->now;
     my $site = $self->site;
+    my %current = map { $_->{uri} => $_ } @{$site->get_spreadsheet_catalog_records};
+  RECORD:
     foreach my $rec (@{$self->get_records($file)}) {
+        if ($rec->{uri}) {
+            if (my $existing = $current{$rec->{uri}}) {
+                my $actual_update = 0;
+                foreach my $k (keys %$existing) {
+                    if (exists $rec->{$k}) {
+                        if (($rec->{$k} // '') ne ($existing->{$k} // '')) {
+                            $actual_update++;
+                        }
+                    }
+                }
+                unless ($actual_update) {
+                    $logger->("Skipping $rec->{uri}, no changes\n");
+                    next RECORD;
+                }
+            }
+        }
         my ($rev, $error) = $site->create_new_text({
                                                     %$rec,
                                                     no_muse_body => 1,
