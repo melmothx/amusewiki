@@ -2425,7 +2425,7 @@ sub compile_and_index_files {
                     # will rebuild them in the next job.
                     $cf->install_aliased_file($indexed);
                     next CUSTOMFORMAT if $opts{skip_custom_formats};
-                    if ($cf->needs_compile($indexed)) {
+                    if ($indexed->has_text_body and $cf->needs_compile($indexed)) {
                         my $job = $self->jobs->build_custom_format_add({
                                                                         id => $indexed->id,
                                                                         cf => $cf->custom_formats_id,
