@@ -11,6 +11,7 @@ use Text::CSV;
 use Data::Dumper::Concise;
 use AmuseWikiFarm::Utils::Amuse;
 use AmuseWikiFarm::Utils::Paths;
+use File::Copy qw/copy/;
 
 has site => (is => 'ro', required => 1, isa => Object);
 has specification => (is => 'ro', required => 0, isa => ArrayRef);
@@ -142,10 +143,10 @@ sub create_revisions_from_file {
     my ($self, $file, $opts) = @_;
     $opts ||= {};
     my $logger = $opts->{logger} || sub {};
-    my @revs;
     my $now = DateTime->now;
     my $site = $self->site;
     my %current = map { $_->{uri} => $_ } @{$site->get_spreadsheet_catalog_records};
+    my @revs;
   RECORD:
     foreach my $rec (@{$self->get_records($file)}) {
         if ($rec->{uri}) {
@@ -169,35 +170,42 @@ sub create_revisions_from_file {
                                                     no_muse_body => 1,
                                                    }, 'text');
         if ($rev) {
-            $rev->commit_version("CSV Import", $opts->{username});
-            push @revs, $rev->id;
+            push @revs, $rev;
         }
         else {
             $logger->("Failure importing record: $error " . Dumper($rec))
         }
     }
-    my $site_id = $site->id;
-    return $site->bulk_jobs->create({
-                                     task => 'catalog_upload',
-                                     created => $now,
-                                     status => (scalar(@revs) ? 'active' : 'completed'),
-                                     completed => (scalar(@revs) ? undef : $now),
-                                     username => $opts->{username},
-                                     jobs => [
-                                              map {
-                                                  +{
-                                                    payload => AmuseWikiFarm::Utils::Amuse::to_json({ id => $_ }),
-                                                    site_id => $site_id,
-                                                    task => 'publish',
-                                                    status => 'pending',
-                                                    created => $now,
-                                                    priority => 18,
-                                                    username => $opts->{username},
-                                                   }
-                                              }
-                                              @revs
-                                             ],
-                                    });
+    my $git = $self->site->git;
+    my @todo;
+    foreach my $rev (@revs) {
+        my %files = $rev->destination_paths;
+        foreach my $src (keys %files) {
+            my $target = $files{$src};
+            if ($target =~ m/\.muse$/) {
+                if (-f $src) {
+                    if (copy($src, $target)) {
+                        if ($git) {
+                            $git->add($target);
+                        }
+                        push @todo, $target;
+                        $rev->update({ status => 'published' });
+                    }
+                    else {
+                        $logger->("Cannot copy $src to $target $!");
+                    }
+                }
+                else {
+                    $logger->("$src does not exist");
+                }
+            }
+        }
+    }
+    if ($git and $git->status->get('indexed')) {
+        $git->commit({ message => "CSV Import" });
+    }
+    $site->sync_remote_repo;
+    $site->compile_and_index_files(\@todo, $logger);
 }
 
 1;

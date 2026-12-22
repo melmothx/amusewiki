@@ -8,7 +8,7 @@ BEGIN {
     $ENV{EMAIL_SENDER_TRANSPORT} = 'Test';
 };
 
-use Test::More tests => 106;
+use Test::More tests => 101;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -75,30 +75,18 @@ foreach my $ext (qw/csv xls xlsx/) {
     diag Dumper($current);
     is_deeply $csx->get_records(catfile(t => files => 'catalog-sample-altered.csv')), $current;
     my $file = catfile(t => files => 'catalog-sample-altered.csv');
-    my $bulk = $csx->create_revisions_from_file($file,
-                                                {
-                                                 logger => sub { diag @_ },
-                                                });
-    ok $bulk;
-    my $total_jobs = $bulk->jobs->count;
-    while (my $j = $site->jobs->dequeue) {
-        $j->dispatch_job;
-        diag $j->logs;
-    }
+    $csx->create_revisions_from_file($file,
+                                     {
+                                      logger => sub { diag @_ },
+                                     });
     $mech->get_ok('/logout');
     foreach my $r (@$current) {
         $mech->get_ok('/library/' . $r->{uri});
     }
-    $bulk = $csx->create_revisions_from_file($file,
-                                             {
-                                              logger => sub { diag @_ },
-                                             });
-    ok $bulk;
-    is $bulk->jobs->count, $total_jobs, "Reimport the sheet spawned same number of jobs";
-    while (my $j = $site->jobs->dequeue) {
-        $j->dispatch_job;
-        diag $j->logs;
-    }
+    $csx->create_revisions_from_file($file,
+                                     {
+                                      logger => sub { diag @_ },
+                                     });
     # now we pick one and add some text, another and we add an
     # attachment. Now the reimport would fail on those.
     my ($t1, $t2, $t3) = $site->titles->search(undef, { rows => 3 })->all;
@@ -144,16 +132,10 @@ foreach my $ext (qw/csv xls xlsx/) {
     foreach my $str (@expected) {
         like $content, qr{\Q$str\E}, "$str is present before sheet reimport" or die;
     }
-    $bulk = $csx->create_revisions_from_file($file,
-                                             {
-                                              logger => sub { diag @_ },
-                                             });
-    ok $bulk;
-    is $bulk->jobs->count, $total_jobs - 1, "Reimport the sheet spawned 1 jobs less (the body one)";
-    while (my $j = $site->jobs->dequeue) {
-        $j->dispatch_job;
-        diag $j->logs;
-    }
+    $csx->create_revisions_from_file($file,
+                                     {
+                                      logger => sub { diag @_ },
+                                     });
     $mech->get_ok('/oai-pmh?verb=ListRecords&metadataPrefix=marc21&set=web');
     $content = $mech->content;
     foreach my $str (@lacking) {

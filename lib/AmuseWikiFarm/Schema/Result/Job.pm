@@ -1068,11 +1068,14 @@ sub dispatch_job_catalog_spreadsheet_import {
                                                                  logger => $logger,
                                                                 );
     my $file = $site->cache_upload_location->child($job_data->{file});
-    my $bulk = $parser->create_revisions_from_file($file, {
-                                                           logger => $logger,
-                                                           username => $self->username,
-                                                          });
-    return "/tasks/job/" . $bulk->bulk_job_id . "/show";
+    local $ENV{GIT_COMMITTER_NAME}  = $self->committer_name;
+    local $ENV{GIT_COMMITTER_EMAIL} = $self->committer_mail;
+    local $ENV{GIT_AUTHOR_NAME}  = $self->committer_name;
+    local $ENV{GIT_AUTHOR_EMAIL} = $self->committer_mail;
+    $parser->create_revisions_from_file($file, {
+                                                logger => $logger,
+                                               });
+    return;
 }
 
 before delete => sub {
