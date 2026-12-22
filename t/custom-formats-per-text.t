@@ -65,6 +65,7 @@ my @with_all;
     my ($rev, $err) =  $site->create_new_text({ author => 'pinco',
                                                 title => "pallino all",
                                                 lang => 'en',
+                                                textbody => 'test',
                                               }, 'text');
     $rev->commit_version;
     $rev->publish_text;
