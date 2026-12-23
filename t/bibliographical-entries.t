@@ -8,7 +8,7 @@ BEGIN {
     $ENV{EMAIL_SENDER_TRANSPORT} = 'Test';
 };
 
-use Test::More tests => 96;
+use Test::More tests => 99;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -256,4 +256,10 @@ foreach my $ext (qw/csv xls xlsx/) {
     like $content, qr{this is another test};
     like $content, qr{12341234};
     diag $content;
+}
+foreach my $exp ([ author => 'Test&gt;, Me' ],
+                 [ author => '&lt;Testxx, me&gt;' ],
+                 [ topic => 'Pizza, More' ],
+                ) {
+    ok $site->categories->by_type($exp->[0])->search({ name => $exp->[1] })->count, "$exp->[1] found";
 }
