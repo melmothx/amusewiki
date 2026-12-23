@@ -8,7 +8,7 @@ BEGIN {
     $ENV{EMAIL_SENDER_TRANSPORT} = 'Test';
 };
 
-use Test::More tests => 101;
+use Test::More tests => 96;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -47,7 +47,7 @@ foreach my $ext (qw/csv xls xlsx/) {
     my $records = $cs->get_records(catfile(t => files => 'catalog-sample.' . $ext));
     ok $records->[0]->{title} or die Dumper($records) . " Missing title in records";
     if ($current) {
-        is_deeply($records, $current);
+        is_deeply($records, $current) or die;
     }
     else {
         diag Dumper($records);
@@ -71,9 +71,11 @@ foreach my $ext (qw/csv xls xlsx/) {
     diag Dumper($specification);
     my $csx = AmuseWikiFarm::Archive::CatalogSpreadsheet->new(site => $site,
                                                               specification => $specification,
+                                                              logger => sub { diag @_ },
                                                              );
-    diag Dumper($current);
-    is_deeply $csx->get_records(catfile(t => files => 'catalog-sample-altered.csv')), $current;
+    my $altered_records = $csx->get_records(catfile(t => files => 'catalog-sample-altered.csv'));
+    diag Dumper($altered_records);
+    is_deeply($altered_records, $current) or die;
     my $file = catfile(t => files => 'catalog-sample-altered.csv');
     $csx->create_revisions_from_file($file,
                                      {

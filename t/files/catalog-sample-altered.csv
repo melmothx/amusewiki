@@ -1,19 +1,14 @@
-"uri","xtitle","xsubtitle","xLISTtitle","author","authors","cat","test","date","datefirst","isbn","publisher","rights","seriesname","seriesnumber","sku","source","uid","lang","notes","annotation-text-slc-2"
-"1234-enxx","1234",,,,"","","",,,,,,,,,,,"en",,"test"
-"1234","1234",,,,"","","",,,,,,,,,,,"en",,""
-"12342","12341234",,,,"","","",,,,,,,,,,,"en",,""
-"dsafs","asdf",,,,"","","",,,,,,,,,,,"en",,""
-"asdfasdf","asdfasdf",,,,"","","",,,,,,,,,,,"en",,""
-"xxxasdfasdf-hr","asdfasdf",,,,"","","",,,,,,,,,,,"hr",,""
-"first-test","My first test","Test subtitle","First test","Marco","CPegula| Cikla| Ćao| ŽMarco| ZMario| CPegulaX","Žtopic| Zitopic| Zimba| Zurro| ecole| écoleX| Èmile","",,,,,,,,,"Source: My own work",,,"Note: This is just a test, however.",""
-"testx-my-blix-en-1","My blix",,,"Testx","Testx","","",,,,,,,,,,,"en","<strong>xxasdf</strong> asdfasd <em>adsfsaf</em>",""
-"123455","test",,,,"","","",,,,,,,,,,,"en",,"1234asdf"
-"xxxx","test",,,,"","","",,,,,,,,,,,"en",,"2341234"
-"author-test-en","test",,,"author","author","test2","","xx",,"12341234","12341234","afsdf",,,"1234",,,"en",,""
-"test-empty","test empty",,,,"","","",,,,,,,,,,,"hr",,""
-"xxx","test te",,,"test","test","","",,,,,,,,,,,"hr",,""
-"tex-en","tex",,,,"","test1| test2| test3","",,,,,,,,,,"xy zxx","en","TEst",""
-"deleted-text-in-the-future","Text in the future",,,"Marco P.","Marco P.","","",,,,,,,,,,,,,""
-"xxx-en","xxx",,,,"","","",,,,,,,,,,,"en",,""
-"second-test","Zu A Second test",,"Zu Second test","Marco & C.","CPegula| Cikla| Ćao| More| Ciao| ŽMarco| ZMario| CPegulaX","Žtopic| Zitopic| Zimba| Zurro| Miao| Bau| ecole| écoleX| Èmile","",,,,,,,,,,,,,""
-"do-this-by-yourself","Ža Third test",,"Ža Third test","Marco P.","CPegula| Cikla| Ćao| More| Ciao","Žtopic| Zitopic| Zimba| Zurro| Miao| Bau","",,,,,,,,,,,,,""
+"uri","xtitle","xsubtitle","author","lang","annotation-file-blob-31","annotation-identifier-asdf-11","annotation-text-price-21","isbn","topics","xLISTtitle","authors","date","publisher","rights","seriesname","source","notes"
+"author-author-en","author","subtitle","author","en","http://blog.amusewiki.org/annotation/download/31/text/author-author-en/author-author-en.jpeg","asd","price","isbn","test|",,"author1|","date","publisher","rights","series name","source",
+"first-test","My first test","Test subtitle","Marco",,"http://blog.amusewiki.org/annotation/download/31/text/first-test/first-test.png","xxxx <script>","txxx <script>","<script>x</script>","ecole|écoleX|Èmile|Zimba|Zitopic|Zurro|Žtopic|","First test","Cikla|CPegula|CPegulaX|Ćao|ZMario|ŽMarco|",,,,,"Source: My own work <script>","Note: This is just a test, however."
+"test","test",,,"hr","","asdf","<price>","<isbn>","&amp|gt|lt|x&amp|y&amp|",,"a&amp|&amp|b&amp|gt|lt|","first edition","publisher","(c)","series nate","Source",
+"test-en","test",,,"en","","","",,"",,"",,,,,,
+"test-1","test",,,"hr","","","",,"",,"",,,,,,
+"test-me-again-en","test me again",,,"en","http://blog.amusewiki.org/annotation/download/31/text/test-me-again-en/test-me-again-en.jpg","1234","asdfafds",,"More, Pizza|Pizza, More|",,"<Testxx, me>|Test>, Me|",,,,,,
+"test-test-en","testxxx","test YZX","test xysdf","en","http://blog.amusewiki.org/annotation/download/31/text/test-test-en/test-test-en.jpg","","",,"",,"test|",,,,,,
+"tset-en","tset",,,"it","http://blog.amusewiki.org/annotation/download/31/text/tset-en/tset-en.jpeg","xxxZY","1234ZY",,"",,"",,,,,,
+"xxx2-tst","xxx2 tst",,,"hr","","","",,"",,"",,,,,,
+"xxxx1","xxxx1",,,"hr","http://blog.amusewiki.org/annotation/download/31/text/xxxx1/xxxx1.png","xxx","1234",,"",,"",,,,,,
+"xyz-en","xyzx",,,"en","","yzxc","Price","12341234","",,"",,,,,,
+"second-test","Zu A Second test",,"Marco & C.",,"","","",,"Bau|ecole|écoleX|Èmile|Miao|Zimba|Zitopic|Zurro|Žtopic|","Zu Second test","Ciao|Cikla|CPegula|CPegulaX|Ćao|More|ZMario|ŽMarco|",,,,,,
+"do-this-by-yourself","Ža Third test",,"Marco P.",,"","","",,"Bau|Miao|Zimba|Zitopic|Zurro|Žtopic|","Ža Third test","Ciao|Cikla|CPegula|Ćao|More|",,,,,,

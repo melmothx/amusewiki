@@ -1891,8 +1891,8 @@ sub spreadsheet_catalog_specification {
                              label => $cct->generate_index ? $lh->loc($cct->name_plural) : $lh->loc($cct->name_singular),
                              help => $cct->description || '',
                              separator => $cct->generate_index ? ';' : '',
-                             method => 'category_listing',
-                             args => [ $cct->category_type, '; ' ],
+                             method => 'raw_category_listing',
+                             args => [ $cct->category_type ],
                              priority => $cct->priority,
                             };
             }

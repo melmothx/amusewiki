@@ -821,6 +821,20 @@ sub category_listing {
     @cats ? return join($sep, @cats) : return '';
 }
 
+sub raw_category_listing {
+    my ($self, $type) = @_;
+    my @cats;
+    foreach my $cat ($self->categories->by_type($type)->all) {
+        push @cats, decode_entities($cat->name);
+    }
+    if (@cats) {
+        return join('; ', @cats) . ";";
+    }
+    else {
+        return '';
+    }
+}
+
 sub get_annotation_value {
     my ($self, $annotation_id) = @_;
     return '' unless $annotation_id;

@@ -63,9 +63,10 @@ sub get_records {
         foreach my $mapped (keys %map) {
             foreach my $field (@{$map{$mapped}}) {
                 my $value = $r->{$mapped} // '';
-                if ($sheetsep{$field} and $sitesep{$field} and $sheetsep{$field} ne $sitesep{$field}) {
+                if ($value and $sheetsep{$field} and $sitesep{$field} and $sheetsep{$field} ne $sitesep{$field}) {
                     my $sep = $sheetsep{$field};
                     $value = join("$sitesep{$field} ", split(/\s*\Q$sep\E\s*/, $value))
+                      . $sitesep{$field};
                 }
                 $row{$field} = $value;
             }
