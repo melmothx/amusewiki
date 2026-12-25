@@ -4901,36 +4901,43 @@ sub built_in_directives {
                                      # loc('Copyright notice'),
                                      description => 'Copyright notice',
                                      oai_pmh_field => 'rights',
+                                     in_colophon => 1,
                                     },
                     isbn         => {
                                      # loc('ISBN')
                                      description => 'ISBN',
                                      oai_pmh_field => 'isbn',
+                                     in_colophon => 1,
                                     },
                     seriesnumber => {
                                      # loc('Series Number'),
                                      description => 'Series Number',
                                      oai_pmh_field => '',
+                                     in_colophon => 1,
                                     },
                     seriesname   => {
                                      # loc('Series Name'),
                                      description => 'Series Name',
                                      oai_pmh_field => '',
+                                     in_colophon => 1,
                                     },
                     publisher    => {
                                      # loc('Publisher'),
                                      description => 'Publisher',
                                      oai_pmh_field => 'publisher',
+                                     in_colophon => 1,
                                     },
                     sku          => {
                                      # loc('SKU'),
                                      description => 'SKU',
                                      oai_pmh_field => 'sku',
+                                     in_colophon => 0,
                                     },
                     datefirst    => {
                                      # loc('First Edition Date')
                                      description => 'First Edition Date',
                                      oai_pmh_field => '',
+                                     in_colophon => 0,
                                     },
                     date => {
                              # loc('Date of the original publication')
@@ -4939,6 +4946,7 @@ sub built_in_directives {
                              description => 'Date',
                              active_default => 1,
                              oai_pmh_field => 'date',
+                             in_colophon => 0,
                             },
                     LISTtitle => {
                                   # loc('You may want to strip the leading “A”, “An”, “The”, and so on from the title')
@@ -4949,6 +4957,7 @@ sub built_in_directives {
                                   description => 'Title for sorting',
                                   title_accessor => 'list_title',
                                   show_in_preamble => 0,
+                                  in_colophon => 0,
                                  },
                     source => {
                                # loc('Source')
@@ -4957,6 +4966,7 @@ sub built_in_directives {
                                oai_pmh_field => 'source',
                                help => 'For texts from the internet use: Retrieved on DATE from URL',
                                description => 'Source',
+                               in_colophon => 1,
                               },
                     uid => {
                             # loc('Unique ID')
@@ -4966,6 +4976,7 @@ sub built_in_directives {
                             description => 'Unique ID',
                             oai_pmh_field => '',
                             show_in_preamble => 0,
+                            in_colophon => 0,
                            },
                    );
     my %oai_pmh_descs = map { $_->{field} => $_->{desc} } @{ $self->oai_pmh_field_descriptions };
@@ -4999,6 +5010,7 @@ sub categories_and_annotations {
                             name => $_->{name},
                           } } @{ $self->built_in_directives_with_active_flag };
     my @categories = map { +{ data => $_,
+                              object => $_,
                               is_category => 1,
                               priority => $_->priority,
                               name => $_->category_type,

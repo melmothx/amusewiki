@@ -11,7 +11,6 @@
         <th>[% loc('Headers') %]</th>
         <th>[% loc('Active') %]</th>
         <th>[% loc('Internal') %]</th>
-        <th>[% loc('In Creation Form') %]</th>
         <th>[% loc('Generate Index Page') %]</th>
         <th>[% loc('Add to colophon') %]</th>
         <th>[% loc('Priority') %]</th>
@@ -42,7 +41,6 @@
             <input type="checkbox" name="category-active-[% ct.category_type %]" value="1" [% IF ct.active %]checked="checked"[% END %] />
           </td>
           <td>[% loc('No') %]</td>
-          <td>[% IF ct.active %][% loc('Yes') %][% ELSE %][% loc('No') %][% END %]</td>
           <td>
             <input type="checkbox" name="category-generate_index-[% ct.category_type %]" value="1" [% IF ct.generate_index %]checked="checked"[% END %] />
           </td>
@@ -100,13 +98,14 @@
             [% loc('Built-in') %]
           </td>
           <td><code>#[% builtindir.name %]</code></td>
-          <td>[% loc('Yes') %]</td>
-          <td>[% loc('No') %]</td>
           <td>
             <input type="checkbox" name="builtin-active-[% builtindir.name %]" value="1" [% IF builtindir.active %]checked="checked"[% END %] />
           </td>
           <td>[% loc('No') %]</td>
-          <td>[% loc('Built-in') %]</td>
+          <td>[% loc('No') %]</td>
+          <td>
+            [% IF builtindir.in_colophon %][% loc('Yes') %][% ELSE %][% loc('No') %][% END %]
+          </td>
           <td>
             <input type="number" name="builtin-priority-[% builtindir.name %]" required
                    style="width:70px"
@@ -152,8 +151,6 @@
           <td>
             <input type="checkbox" name="annotation-private-[% ann.annotation_id %]" value="1" [% IF ann.private %]checked="checked"[% END %] />
           </td>
-
-          <td>[% IF ann.active %][% loc('Yes') %][% ELSE %][% loc('No') %][% END %]</td>
           <td>[% loc('No') %]</td>
           <td>[% loc('No') %]</td>
           <td>
