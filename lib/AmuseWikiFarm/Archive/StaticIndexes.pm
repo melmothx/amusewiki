@@ -121,11 +121,11 @@ sub generate {
             }
             elsif ($thing->{is_annotation}) {
                 my $ann = $thing->{data};
-                if ($ann->{active}) {
+                if ($ann->{active} and !$ann->{private}) {
                     push @columns, {
                                     title => $lh->site_loc_html($ann->{label} || $ann->{annotation_name}),
                                     data => 'annotation_' . $ann->{annotation_id},
-                                   },
+                                   };
                 }
             }
         }
