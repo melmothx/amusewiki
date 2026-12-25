@@ -550,23 +550,41 @@ sub static_index_tokens {
                   {
                    result_class => 'DBIx::Class::ResultClass::HashRefInflator',
                    collapse => 1,
-                   join => {
-                            title_categories => 'category',
-                            title_attachments => 'attachment',
-                           },
+                   join => [
+                            (qw/title_annotations
+                                node_titles
+                               /),
+                            {
+                             title_categories => 'category',
+                             title_attachments => 'attachment',
+                            }
+                           ],
                    order_by => ["$me.sorting_pos",  "$me.title", "$me.id" ],
                    columns => [
-                               "$me.uri",
-                               "$me.title",
-                               "$me.f_archive_rel_path",
-                               "$me.author",
-                               "$me.lang",
-                               "$me.sorting_pos",
-                               "$me.pubdate",
-                               "$me.text_size",
-                               "$me.text_qualification",
-                               "$me.slides",
-                               "$me.attach",
+                               map { "$me.$_" } (qw/
+                                                   uri
+                                                   title
+                                                   f_archive_rel_path
+                                                   author
+                                                   lang
+                                                   sorting_pos
+                                                   pubdate
+                                                   text_size
+                                                   text_qualification
+                                                   slides
+                                                   attach
+                                                   rights
+                                                   isbn
+                                                   seriesnumber
+                                                   seriesname
+                                                   publisher
+                                                   sku
+                                                   datefirst
+                                                   date
+                                                   source
+                                                   uid
+                                                   list_title
+                                                   /)
                               ],
                    '+columns' => {
                                   'title_categories.title_id' => 'title_categories.title_id',
@@ -581,6 +599,11 @@ sub static_index_tokens {
                                   'title_attachments.attachment.attachment_id' => 'attachment.id',
                                   'title_attachments.attachment.uri' => 'attachment.uri',
                                   'title_attachments.attachment.f_archive_rel_path' => 'attachment.f_archive_rel_path',
+                                  'title_annotations.annotation_value' => 'title_annotations.annotation_value',
+                                  'title_annotations.annotation_id' => 'title_annotations.annotation_id',
+                                  'title_annotations.title_id' => 'title_annotations.title_id',
+                                  'node_titles.node_id' => 'node_titles.node_id',
+                                  'node_titles.title_id' => 'node_titles.title_id',
                                  }
                   });
 }

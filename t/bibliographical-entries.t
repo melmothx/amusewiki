@@ -8,7 +8,7 @@ BEGIN {
     $ENV{EMAIL_SENDER_TRANSPORT} = 'Test';
 };
 
-use Test::More tests => 99;
+use Test::More tests => 101;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -256,10 +256,32 @@ foreach my $ext (qw/csv xls xlsx/) {
     like $content, qr{this is another test};
     like $content, qr{12341234};
     diag $content;
+    $rev = $site->create_new_text({
+                                   title => 'this is another test',
+                                   isbn => '12341234',
+                                   no_muse_body => 1,
+                                   authors => 'Pippo',
+                                   $anx->html_form_name => 'This is the material description',
+                                  }, 'text');
+    $rev->commit_version;
+    $rev->publish_text;
 }
 foreach my $exp ([ author => 'Test&gt;, Me' ],
                  [ author => '&lt;Testxx, me&gt;' ],
                  [ topic => 'Pizza, More' ],
                 ) {
     ok $site->categories->by_type($exp->[0])->search({ name => $exp->[1] })->count, "$exp->[1] found";
+}
+{
+    my $indexes = $site->static_indexes_generator;
+    my $titles = $indexes->create_titles;
+    diag Dumper($titles);
+    $site->generate_static_indexes(sub { diag @_ });
+    while (my $j = $site->jobs->dequeue) {
+        $j->dispatch_job;
+        diag $j->logs;
+    }
+    my $produced = $indexes->output_file->slurp_utf8;
+    like $produced, qr{This is the material description};
+    like $produced, qr{/annotations/blob/text/this-is-another-test};
 }

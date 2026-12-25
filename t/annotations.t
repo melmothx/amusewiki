@@ -487,3 +487,9 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
         }
     }
 }
+{
+    my $indexes = $site->static_indexes_generator;
+    my $titles = $indexes->create_titles;
+    diag Dumper($titles);
+    diag Dumper($site->titles->static_index_tokens);
+}

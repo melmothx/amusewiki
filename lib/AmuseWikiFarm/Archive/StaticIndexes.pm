@@ -16,6 +16,7 @@ use Path::Tiny;
 use Date::Parse;
 use HTML::Packer;
 use Data::Dumper;
+use HTML::Entities;
 
 # when we bump the version, we make sure to copy the files again.
 sub version {
@@ -52,17 +53,6 @@ has site => (
              isa => Object,
             );
 
-has category_types => (
-                       is => 'lazy',
-                       isa => ArrayRef[Object],
-                      );
-
-sub _build_category_types {
-    my $self = shift;
-    my @all = $self->site->site_category_types->active->ordered->all;
-    return \@all;
-}
-
 sub output_file {
     my $self = shift;
     return path($self->site->repo_root, 'index.html');
@@ -92,8 +82,6 @@ sub generate {
     }
     log_debug { "Getting the titles" };
     if (my $titles = $self->create_titles) {
-        my $content;
-        log_debug { "Creating the file" };
         my @columns = (
                        {
                         title => $lh->loc_html('Title'),
@@ -107,13 +95,39 @@ sub generate {
                         data => "author",
                        },
                       );
-        foreach my $ctype (@{ $self->category_types }) {
-            push @columns, (
-                            {
-                             title => $lh->loc_html($ctype->name_plural),
-                             data => 'category_' . $ctype->category_type,
-                            }
-                           );
+
+        my $defs = $site->categories_and_annotations;
+        foreach my $thing (@{ $site->categories_and_annotations }) {
+            if ($thing->{is_builtin}) {
+                my $bi = $thing->{data};
+                if ($bi->{active}) {
+                    push @columns, {
+                                    title => $lh->loc_html($bi->{description}),
+                                    data => $bi->{title_accessor},
+                                   };
+                }
+            }
+            elsif ($thing->{is_category}) {
+                my $ctype = $thing->{data};
+                if ($ctype->active) {
+                    push @columns, {
+                                    title => $lh->loc_html($ctype->generate_index
+                                                           ? $ctype->name_plural
+                                                           : $ctype->name_singular
+                                                          ),
+                                    data => 'category_' . $ctype->category_type,
+                                   };
+                }
+            }
+            elsif ($thing->{is_annotation}) {
+                my $ann = $thing->{data};
+                if ($ann->{active}) {
+                    push @columns, {
+                                    title => $lh->site_loc_html($ann->{label} || $ann->{annotation_name}),
+                                    data => 'annotation_' . $ann->{annotation_id},
+                                   },
+                }
+            }
         }
         push @columns, ({
                          title => $lh->loc_html('Files'),
@@ -134,6 +148,8 @@ sub generate {
                          data => "pages_estimated",
                         };
         }
+        my $content;
+        log_debug { "Creating the file" };
         $tt->process('static-indexes.tt',
                            {
                             list => to_json($titles, canonical => 1),
@@ -176,14 +192,18 @@ sub create_titles {
       ->all;
     Dlog_debug { $_ } \@texts;
     my $locale = $site->locale || 'en';
-
-    my @ctypes = map { $_->category_type } @{ $self->category_types };
-    my @formats = @{ $site->formats_definitions(localize => 1) };
-    my $show_type_and_number_of_pages = $site->show_type_and_number_of_pages;
-
-    my %translations;
     my $lh = $site->localizer;
+    my @ctypes = map { $_->category_type } $self->site->site_category_types->active->ordered->all;
+    my @formats = @{ $site->formats_definitions(localize => 1) };
+    my %annotations = map { $_->annotation_id => {
+                                                  type => $_->annotation_type,
+                                                  label => $lh->site_loc_html($_->label || $_->annotation_name),
+                                                 }
+                        } $site->annotations->active_only->public_only;
+    Dlog_info { "Annotations: $_" } \%annotations;
 
+    my $show_type_and_number_of_pages = $site->show_type_and_number_of_pages;
+    my %translations;
     my $file_template = <<'TEMPLATE';
 <a class="force-black static-index-download-format-%s" target="_blank" href="%s%s">
 <span class="fa fa-2x fa-border %s" title="%s" aria-hidden="true">
@@ -214,7 +234,7 @@ TEMPLATE
                                       class => 'fa fa-file-text-o',
                                      },
                           metadata_only => {
-                                            title => $lh->loc_html('Metadata only'),
+                                            title => $lh->loc_html('Metadata Only'),
                                             class => 'fa fa-address-card-o',
                                            },
                          );
@@ -230,8 +250,26 @@ TEMPLATE
         $title->{pubdate} = $dt->format_cldr($dt->locale->date_format_medium);
         $title->{pages_estimated} = int($title->{text_size} / 2000);
 
-        # Dlog_debug { "Title is $_ " } $title;
+        Dlog_debug { "Title is $_ " } $title;
 
+        foreach my $ann (@{ delete($title->{title_annotations}) || []}) {
+            if (my $ann_id = $ann->{annotation_id}) {
+                if (my $atype = $annotations{$ann_id}) {
+                    if (length $ann->{annotation_value}) {
+                        my $v = encode_entities($ann->{annotation_value}, q{<>&"'});
+                        if ($atype->{type} eq 'file') {
+                            $v = sprintf('<a href="./%s">%s</a>',
+                                         $v,
+                                         $atype->{label});
+                        }
+                        $title->{"annotation_${ann_id}"} = $v;
+                    }
+                }
+            }
+        }
+        foreach my $k (keys %annotations) {
+            $title->{"annotation_$k"} //= '';
+        }
         my %cat_by_type;
         if (my $ct = delete $title->{title_categories}) {
             my @sorted = sort {
@@ -299,6 +337,7 @@ TEMPLATE
             }
         }
         $title->{files} = join(" ", @files);
+        delete $title->{title_attachments};
         my $title_icon_class = "no-icon";
         my $title_icon_title = "";
         if ($show_type_and_number_of_pages) {
