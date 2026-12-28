@@ -1880,6 +1880,16 @@ sub spreadsheet_catalog_specification {
                  label => $lh->loc("Additional Notes"),
                  priority => 100,
                 },
+                {
+                 name => 'pubdate',
+                 label => $lh->loc("Publication Date"),
+                 priority => 101,
+                },
+                {
+                 name => 'deleted',
+                 label => $lh->loc("Removal Reason"),
+                 priority => 102,
+                },
                );
   THING:
     foreach my $thing (@{ $self->categories_and_annotations }) {
@@ -1930,7 +1940,7 @@ sub get_spreadsheet_catalog_records {
     my ($self, $spec) = @_;
     $spec ||= $self->spreadsheet_catalog_specification;
     my @rows;
-    foreach my $title ($self->titles->texts_only->published_all
+    foreach my $title ($self->titles->texts_only
                        ->search(undef,
                                 {
                                  prefetch => [
@@ -2119,6 +2129,7 @@ sub import_text_from_html_params {
                               slides
                               lang
                               pubdate
+                              DELETED
                              /,
                            (map { $_->{name} }   @{ $self->built_in_directives }),
                            (map { @{$_->{fields}} } @{ $self->custom_category_types }),
