@@ -11,6 +11,7 @@ use Text::CSV;
 use Data::Dumper::Concise;
 use AmuseWikiFarm::Utils::Amuse;
 use AmuseWikiFarm::Utils::Paths;
+use AmuseWikiFarm::Log::Contextual;
 use File::Copy qw/copy/;
 
 has site => (is => 'ro', required => 1, isa => Object);
@@ -153,14 +154,34 @@ sub create_revisions_from_file {
         if ($rec->{uri}) {
             if (my $existing = $current{$rec->{uri}}) {
                 my $actual_update = 0;
+              ATTRIBUTE:
                 foreach my $k (keys %$existing) {
                     if (exists $rec->{$k}) {
                         if (($rec->{$k} // '') ne ($existing->{$k} // '')) {
+
+                            # special case, pubdate. A blank field
+                            # should not mean to update it and null it
+                            # out, as it can't be nulled out anyway.
+
+                            if ($k eq 'pubdate' and !$rec->{$k}) {
+                                next ATTRIBUTE;
+                            }
+                            Dlog_debug {
+                                sprintf("Detected change on %s: %s from %s to %s",
+                                        $rec->{uri},
+                                        $k,
+                                        $existing->{$k} // '',
+                                        $rec->{$k} // '',
+                                       )
+                            };
                             $actual_update++;
                         }
                     }
                 }
-                unless ($actual_update) {
+                if ($actual_update) {
+                    Dlog_debug { "Changed record is $_" } $rec;
+                }
+                else {
                     $logger->("Skipping $rec->{uri}, no changes\n");
                     next RECORD;
                 }
