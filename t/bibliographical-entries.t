@@ -8,7 +8,7 @@ BEGIN {
     $ENV{EMAIL_SENDER_TRANSPORT} = 'Test';
 };
 
-use Test::More tests => 101;
+use Test::More tests => 104;
 use AmuseWikiFarm::Schema;
 use File::Spec::Functions qw/catfile catdir/;
 use lib catdir(qw/t lib/);
@@ -89,6 +89,12 @@ foreach my $ext (qw/csv xls xlsx/) {
                                      {
                                       logger => sub { diag @_ },
                                      });
+    while (my $j = $site->jobs->dequeue) {
+        $j->dispatch_job;
+        diag $j->logs;
+    }
+    sleep 1;
+
     # now we pick one and add some text, another and we add an
     # attachment. Now the reimport would fail on those.
     my ($t1, $t2, $t3) = $site->titles->search(undef, { rows => 3 })->all;
@@ -122,6 +128,7 @@ foreach my $ext (qw/csv xls xlsx/) {
         # even attachment without a description will get the entry
         push @expected, $t3->discard_changes->attachments->first->full_uri;
     }
+    sleep 1;
     while (my $j = $site->jobs->dequeue) {
         $j->dispatch_job;
         diag $j->logs;
@@ -138,14 +145,27 @@ foreach my $ext (qw/csv xls xlsx/) {
                                      {
                                       logger => sub { diag @_ },
                                      });
+    sleep 1;
+
+    while (my $j = $site->jobs->dequeue) {
+        $j->dispatch_job;
+        diag $j->logs;
+    }
+
     $mech->get_ok('/oai-pmh?verb=ListRecords&metadataPrefix=marc21&set=web');
     $content = $mech->content;
+    diag $content;
     foreach my $str (@lacking) {
-        unlike $content, qr{\Q$str\E}, "$str not present";
+        unlike $content, qr{\Q$str\E}, "$str not present" or die;
     }
     foreach my $str (@expected) {
-        like $content, qr{\Q$str\E}, "$str is present";
+        like $content, qr{\Q$str\E}, "$str is present" or die;
     }
+    $mech->get_ok('/oai-pmh?verb=GetRecord&metadataPrefix=marc21&identifier=oai:0biblioentry0.amusewiki.org:/library/author-author-e');
+    $mech->content_lacks('<header status="deleted">');
+    diag $mech->content;
+    my $oai = $site->oai_pmh_records->search({ identifier => '/library/author-author-en' })->first;
+    ok $oai->title_id, "OAI record has still the title ID";
 }
 {
     $mech->get_ok('/logout');

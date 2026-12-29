@@ -1826,6 +1826,7 @@ sub create_new_text {
                 }
             }
             $existing_title->delete;
+            # here we are also nuking the OAI record references
         }
         else {
             return undef, "Such URI already exists";

@@ -452,6 +452,9 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
     my $content = $root->content;
     my %submit;
     foreach my $i (@{ $site->spreadsheet_catalog_specification({ include_files => 1 })}) {
+        if ($i->{name} eq 'deleted' or $i->{name} eq 'pubdate') {
+            next;
+        }
         like $content, qr{\Qname="$i->{name}"\E}, "Found $i->{name} in the page";
         $submit{$i->{name}} = $i->{name};
         if ($i->{name} =~ m/^annotation-file-/) {
@@ -470,7 +473,9 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
         foreach my $i (@{ $site->spreadsheet_catalog_specification({ include_files => 1 })}) {
             my $h = $i->{name};
             my $m = $i->{method};
-            next if $h eq 'uri';
+            if ($h eq 'uri' or $h eq 'deleted' or $h eq 'pubdate') {
+                next;
+            }
             if ($m and $m eq 'get_annotation_value') {
                 my $val = $title->$m(@{$i->{args}});
                 if ($h =~ m/^annotation-file/) {
