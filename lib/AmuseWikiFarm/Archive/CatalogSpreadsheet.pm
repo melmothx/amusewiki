@@ -35,6 +35,7 @@ sub get_records {
     elsif ($file =~ m/\.xlsx\z/i) {
         $out = $self->_get_records_excel(Spreadsheet::ParseXLSX->new, $file);
     }
+    # $self->logger->(Dumper($out));
     my $specification = $self->specification;
     my $site_specification = $self->site->spreadsheet_catalog_specification;
     unless ($specification) {
@@ -59,6 +60,7 @@ sub get_records {
     my %sitesep = map { $_->{name} => $_->{separator} } grep { $_->{separator} } @$site_specification;
     my %sheetsep = map { $_->{name} => $_->{separator} } grep { $_->{separator} } @$specification;
     my @converted;
+    # $self->logger->(Dumper(\%map));
     foreach my $r (@$out) {
         my %row;
         foreach my $mapped (keys %map) {

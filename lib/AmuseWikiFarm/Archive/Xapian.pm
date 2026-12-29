@@ -566,6 +566,7 @@ sub _do_faceted_search {
         log_debug { "Using $locale for stemming" };
     }
     else {
+        log_debug { "No stemming in use" };
         $locale = 'none';
     }
     $qp->set_stemmer($self->xapian_stemmer($locale));

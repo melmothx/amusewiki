@@ -114,6 +114,7 @@ foreach my $title ($site->titles->all) {
       $title->f_archive_rel_path . "/" . $title->uri . '.pdf';
 
     ok $res->{success} or diag Dumper($res);
+
     is $title->title_annotations->count, 3;
 
     foreach my $up (values %update) {
@@ -181,6 +182,7 @@ foreach my $title ($site->titles->all) {
         my (@relevant) = grep { $_->[0] =~ m/dc:(identifier|description)/ } @{$aoi->dublin_core_record};
         is scalar(@relevant), 5, "Found 5 records for DC " . $relevant[3][1];
     }
+
 
     # inactive
     $site->annotations->update({

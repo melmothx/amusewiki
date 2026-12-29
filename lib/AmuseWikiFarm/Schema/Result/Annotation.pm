@@ -244,6 +244,7 @@ sub annotate {
         if (-f $file) {
             my $mime = AmuseWikiFarm::Utils::Amuse::mimetype($file);
             my $all_mime = AmuseWikiFarm::Utils::Paths::served_mime_types();
+            # this is not so stable for jpg/jpeg
             my %mimes = reverse %$all_mime;
             if (my $ext = $mimes{$mime}) {
                 my $storage = Path::Tiny::path(@path, $object->uri . ".$ext");

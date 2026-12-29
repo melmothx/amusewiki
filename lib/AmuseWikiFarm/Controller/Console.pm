@@ -458,6 +458,16 @@ sub download_spreadsheet :Chained('root') :PathPart('download-catalog-spreadshee
     $c->response->body($file->slurp_utf8);
 }
 
+sub download_empty_spreadsheet :Chained('root') :PathPart('download-empty-spreadsheet') :Args(0) {
+    my ($self, $c) = @_;
+    my $site = $c->stash->{site};
+    my $file = $site->generate_spreadsheet_catalog({ empty => 1 });
+    $c->response->content_type('text/csv');
+    my $filename = join('-', qw/catalog template/ => $site->id);
+    $filename =~ s/\W/-/g;
+    $c->response->headers->header('Content-Disposition', "attachment; filename=$filename.csv");
+    $c->response->body($file->slurp_utf8);
+}
 
 =head1 AUTHOR
 

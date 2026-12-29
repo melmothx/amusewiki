@@ -445,6 +445,7 @@ sub marc21_record {
         $rec{subtitle} = [ $title->subtitle ];
         # add the formats and the attachments here if we are the landing page
         if ($self->is_landing_page) {
+            log_debug { "In landing page" };
             if ($title->has_text_body) {
                 foreach my $r ($title->oai_pmh_records->not_deleted) {
                     if ($r->identifier ne $self->identifier) {
@@ -458,7 +459,9 @@ sub marc21_record {
             }
             # also add the attachments
             foreach my $attachment ($title->attachments->public_only->all) {
+                log_debug { "Adding attachment?" };
                 foreach my $r ($attachment->oai_pmh_records->not_deleted) {
+                    log_debug { "Adding attachment" . $r->identifier };
                     push @{ $rec{full_uri} }, {
                                                u => $base_url . $r->identifier,
                                                q => $r->metadata_format || '',
@@ -467,6 +470,7 @@ sub marc21_record {
                 }
             }
         }
+        log_debug { "Checking annotations" };
       ANNOTATION:
         foreach my $ann ($title->title_annotations->public->with_exposed_oai_pmh_field) {
             my $annotation = $ann->annotation;

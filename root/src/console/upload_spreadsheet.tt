@@ -24,6 +24,10 @@
 
 
 <p class="text-center">
+  <a class="btn btn-primary" href="[% c.uri_for_action('/console/download_empty_spreadsheet') %]">
+    [% loc('Download CSV Template') %]
+  </a>
+  <span> </span>
   <a class="btn btn-primary" href="[% c.uri_for_action('/console/download_spreadsheet') %]">
     [% loc('Download Current Catalog CSV') %]
   </a>

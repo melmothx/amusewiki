@@ -138,6 +138,7 @@ sub muse_file_info {
     }
 
     # defaults
+    # see where this is missing
     my $default_ctypes = [
                           {
                            name => 'author',

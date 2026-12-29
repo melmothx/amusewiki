@@ -1966,7 +1966,8 @@ sub get_spreadsheet_catalog_records {
 }
 
 sub generate_spreadsheet_catalog {
-    my $self = shift;
+    my ($self, $opts) = @_;
+    $opts ||= {};
     my $file = Path::Tiny->tempfile;
     my $csv = Text::CSV->new({
                               binary => 1,
@@ -1978,9 +1979,11 @@ sub generate_spreadsheet_catalog {
     my $spec = $self->spreadsheet_catalog_specification({include_files => 1});
     my @headers = map { $_->{name} } @$spec;
     $csv->say($fh, \@headers);
-    foreach my $row (@{ $self->get_spreadsheet_catalog_records($spec) }) {
-        my %r = %$row;
-        $csv->say($fh, [ @r{@headers} ]);
+    unless ($opts->{empty}) {
+        foreach my $row (@{ $self->get_spreadsheet_catalog_records($spec) }) {
+            my %r = %$row;
+            $csv->say($fh, [ @r{@headers} ]);
+        }
     }
     close $fh;
     return $file;
@@ -5673,6 +5676,7 @@ sub edit_annotations_from_params {
 sub edit_category_types_from_params {
     my ($self, $args) = @_;
     my %params = %$args;
+    Dlog_debug { "Passing $_ " } \%params;
     my $count = 0;
     my $changed = 0;
     my $guard = $self->result_source->schema->txn_scope_guard;
