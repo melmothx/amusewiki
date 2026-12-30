@@ -1,4 +1,10 @@
 [% INCLUDE 'include/breadcrumbs.tt' %]
+<style>
+ .built-in-desc {
+     max-height: 50px;
+     overflow-y: scroll;
+ }
+</style>
 <div class="page-header">
   <h2>[% page_title | html %]</h2>
 </div>
@@ -20,6 +26,114 @@
         <th>[% loc('OAI-PMH Field') %]</th>
         <th>[% loc('Help Text') %]</th>
       </tr>
+      <tr>
+        <td></td>
+        <td>[% loc('Built-in') %]</td>
+        <td><code>#title</code></td>
+        <td>[% loc('Yes') %]</td>
+        <td>[% loc('No') %]</td>
+        <td></td>
+        <td>[% loc('Yes') %]</td>
+        <td></td>
+        <td>[% loc('Title') %]</td>
+        <td></td>
+        <td></td>
+        <td>[% loc('Title') %]</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td>[% loc('Built-in') %]</td>
+        <td><code>#subtitle</code></td>
+        <td>[% loc('Yes') %]</td>
+        <td>[% loc('No') %]</td>
+        <td></td>
+        <td>[% loc('Yes') %]</td>
+        <td></td>
+        <td>[% loc('Subtitle') %]</td>
+        <td></td>
+        <td></td>
+        <td>[% loc('Title') %]</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td>[% loc('Built-in') %]</td>
+        <td><code>#author</code></td>
+        <td>[% loc('Yes') %]</td>
+        <td>[% loc('No') %]</td>
+        <td></td>
+        <td>[% loc('Yes') %]</td>
+        <td></td>
+        <td>[% loc('Author') %]</td>
+        <td></td>
+        <td></td>
+        <td>[% loc('Creator') %]</td>
+        <td>
+          <div class="built-in-desc">
+            [% loc('Display only, this goes into the title page') %]
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td></td>
+        <td>[% loc('Built-in') %]</td>
+        <td><code>#lang</code></td>
+        <td>[% loc('Yes') %]</td>
+        <td>[% loc('No') %]</td>
+        <td></td>
+        <td>[% loc('No') %]</td>
+        <td></td>
+        <td>[% loc('Language') %]</td>
+        <td></td>
+        <td></td>
+        <td>[% loc('Language') %]</td>
+        <td>
+          <div class="built-in-desc">
+            [% loc('Language ISO 639-1 (2-letter) code, only one per document') %]
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td></td>
+        <td>[% loc('Built-in') %]</td>
+        <td></td>
+        <td>[% loc('Yes') %]</td>
+        <td>[% loc('No') %]</td>
+        <td></td>
+        <td>[% loc('No') %]</td>
+        <td></td>
+        <td>[% loc('URI') %]</td>
+        <td></td>
+        <td></td>
+        <td>[% loc('Identifier') %]</td>
+        <td>
+          <div class="built-in-desc">
+            [% loc('Storage filename and identifier.') %]
+          </div>
+        </td>
+      </tr>
+      [% IF site.fixed_category_list %]
+      <tr>
+        <td></td>
+        <td>[% loc('Built-in') %]</td>
+        <td><code>#cat</code></td>
+        <td>[% loc('Yes') %]</td>
+        <td>[% loc('No') %]</td>
+        <td>[% loc('Yes') %]</td>
+        <td>[% loc('No') %]</td>
+        <td></td>
+        <td></td>
+        <td>[% loc('Categories') %]</td>
+        <td></td>
+        <td>[% loc('Subject') %]</td>
+        <td>
+          <div class="built-in-desc">
+            [% loc('List of categories, space separated, chosen from a list defined in the admin') %]
+          </div>
+        </td>
+      </tr>
+      [% END %]
       [% FOREACH thing IN site.categories_and_annotations %]
 
       [% IF thing.is_category %]
