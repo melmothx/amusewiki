@@ -9,23 +9,85 @@
 </div>
 <script>
  $(document).ready(function(data) {
-     $('.ajax-check-uri').on('keyup', function() {
-         var el = $(this);
-         var query = {
+     function check_uri(el) {
+         const query = {
              "uri": el.val(),
              "type": el.data('uri-type'),
          };
+         const label = el.closest('.form-group').find('label');
+         if (label) {
+             label.removeClass('mandatory');
+         }
+         console.log("Sending query");
+         console.log(query);
          $.post(el.data('check-target'), query, function(data) {
              $('.check-uri-failure').hide();
              $('.check-uri-success').hide();
              if (data.success) {
                  $('.check-uri-success').show();
+                 el.closest('form').find('button[type=submit]').prop('disabled', false);
              }
              else {
-                 $('.check-uri-failure').find('.check-uri-message').text(data.error)
+                 if (label) {
+                     label.addClass('mandatory');
+                 }
+                 el.closest('form').find('button[type=submit]').prop('disabled', true);
+                 $('.check-uri-failure').find('.check-uri-message').text(data.error);
                  $('.check-uri-failure').show();
              }
          });
+     }
+     $('.ajax-check-uri').on('input', function() {
+         console.log("Manually updated uri");
+         const el = $(this);
+         if (el.val() && !el.data('has_manual_uri')) {
+             console.log("Setting has_manual_uri to true");
+             el.data('has_manual_uri', true);
+         }
+         else if (!$(this).val() && el.data('has_manual_uri')) {
+             console.log("Setting has_manual_uri to false");
+             el.data('has_manual_uri', false);
+         }
+         check_uri(el);
+     });
+     function build_uri(el) {
+         // find the check uri input with the target
+         const target = el.closest('form').find('.ajax-check-uri');
+         if (target.data('has_manual_uri')) {
+             console.log("target has a manual uri");
+             return;
+         }
+         var data = {};
+         el.closest('form').find('.uri-maker').each(function() {
+             const elx = $(this);
+             data[elx.attr('name')] = elx.val();
+         });
+         console.log("Sending data to build the uri");
+         console.log(data);
+         $.post(target.data('uri-builder'), data, function(res) {
+             console.log(res);
+             if (res.uri) {
+                 target.val(res.uri);
+                 check_uri(target);
+             }
+             else if (data.error) {
+                 alert(data.error);
+             }
+         });
+     }
+     $('.uri-maker').on('input', function() {
+         build_uri($(this));
+     });
+     // initialize
+     $('.ajax-check-uri').each(function() {
+         const elx = $(this);
+         if (elx.val()) {
+             elx.data('has_manual_uri', true);
+             check_uri(elx);
+         }
+         else {
+             build_uri(elx);
+         }
      });
  });
 </script>

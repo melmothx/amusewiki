@@ -74,17 +74,18 @@
   <div id="choose-uri" class="form-group">
     <label class="col-sm-2 control-label mandatory" for="uri">[% loc('URI') %]</label>
     <div class="col-sm-10">
-    <input class="form-control ajax-check-uri" type="text" name="uri" id="uri" size="50"
-           value="[% processed_params.uri | html %]"
-           required />
-    <div class="check-success" style="display:none; color:green">
-      <i class="fa fa-check"></i>
-      [% loc('URI is available and valid') %]
-    </div>
-    <div class="check-failure" style="display:none">
-      <i class="fa fa-warning" style="color:red"></i>
-      <span class="check-message" style="color:red"></span>
-    </div>
+      <input class="form-control ajax-check-uri"
+             type="text"
+             name="uri"
+             id="uri"
+             size="95"
+             data-uri-type="title"
+             data-check-target="[% c.uri_for_action('/api/check_existing_uri') | html %]"
+             data-uri-builder="[% c.uri_for_action('/api/get_generated_uri') | html %]"
+             value="[% processed_params.uri | html %]"
+             pattern="[a-z0-9][a-z0-9\-]*[a-z0-9]"
+             required />
+    [% INCLUDE 'include/uri-checker.tt' %]
     <p class="help-block">
       [% loc('Please set the URI you desire. Author (if present),
         title and eventually a number if the URI already exists is
@@ -417,64 +418,6 @@
               height: 120,
           });
       }
-     function check_uri() {
-          var query = { uri: $('#uri').val() };
-          var label = $('#choose-uri').find('label');
-          $.post("[% c.uri_for_action('/api/check_existing_uri') %]", query, function(data) {
-              console.log(data);
-              label.removeClass('mandatory');
-              $('.check-failure').hide();
-              $('.check-success').hide();
-              if (data.success) {
-                  $('#create-form-button').prop('disabled', false);
-                  $('.check-success').show();
-                  has_manual_uri = true;
-              }
-              else {
-                  if (!query.uri) {
-                      has_manual_uri = false;
-                  }
-                  label.addClass('mandatory');
-                  $('#create-form-button').prop('disabled', true);
-                  $('.check-failure').find('.check-message').text(data.error)
-                  $('.check-failure').show();
-              }
-          });
-     }
-       function build_uri() {
-           if ($('#uri').data('has_manual_uri')) {
-               return;
-           }
-           var data = {};
-           $('.uri-maker').each(function() {
-               var el = $(this);
-               data[el.attr('name')] = el.val();
-           })
-           $.post("[% c.uri_for_action('/api/get_generated_uri') %]", data, function(data) {
-               console.log(data);
-               if (data.uri) {
-                   $('#uri').val(data.uri);
-                   check_uri();
-               }
-               else if (data.error) {
-                   alert(data.error);
-               }
-           });
-       }
-      build_uri();
-     $('.uri-maker').on('input', build_uri);
-     $('#uri').on('input', function() {
-         console.log("Updated #uri");
-         if ($(this).val() && !$('#uri').data('has_manual_uri')) {
-             console.log("Setting has_manual_uri to true");
-             $('#uri').data('has_manual_uri', true);
-         }
-         else if (!$(this).val() && $('#uri').data('has_manual_uri')) {
-             console.log("Setting has_manual_uri to false");
-             $('#uri').data('has_manual_uri', false);
-         }
-         check_uri();
-     });
       function muse_body_needed() {
           if ($('#biblioentry-only-toggler').prop('checked')) {
               $('#create-block-muse-body').hide();
@@ -486,9 +429,6 @@
           }
       }
       muse_body_needed();
-      if ($('#uri').val()) {
-          check_uri();
-      }
       $('#biblioentry-only-toggler').on('change', muse_body_needed);
   });
 </script>

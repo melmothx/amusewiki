@@ -91,6 +91,33 @@ sub check_existing_uri :Chained('api') :PathPart('check-existing-uri') :Args(0) 
             $out{error} = $c->loc("Invalid URI");
         }
     }
+    else {
+        $out{error} = $c->loc("Missing URI");
+    }
+    Dlog_debug { "Checked uri: $_" } \%out;
+    $c->stash(json => \%out);
+    $c->detach($c->view('JSON'));
+}
+
+sub get_generic_uri :Chained('api') :PathPart('get-generic-uri') :Args(0) {
+    my ($self, $c) = @_;
+    my %out;
+    my $params = {
+                  %{$c->request->query_params},
+                  %{$c->request->body_params}
+                 };
+    if (%$params) {
+        my @vals;
+        # let's collect all the values passed
+        foreach my $k (sort keys %$params) {
+            if (length($params->{$k})) {
+                push @vals, $params->{$k};
+            }
+        }
+        if (@vals) {
+            $out{uri} = AmuseWikiFarm::Utils::Amuse::muse_naming_algo(join(' ', @vals));
+        }
+    }
     $c->stash(json => \%out);
     $c->detach($c->view('JSON'));
 }

@@ -16,6 +16,15 @@
             class="form-horizontal"
             id="create-node-form" action="[% c.uri_for_action('/nodes/create') %]">
         <div class="form-group">
+          <label class="col-sm-2 control-label" for="canonical_title">
+            [% loc('Title') %]
+          </label>
+          <div class="col-sm-10">
+            <input type="text" name="canonical_title" class="form-control uri-maker"
+                   id="canonical_title">
+          </div>
+        </div>
+        <div class="form-group">
           <label class="col-sm-2 control-label" for="create_node">
             [% loc('URI') %]
           </label>
@@ -24,22 +33,14 @@
                    class="form-control ajax-check-uri"
                    data-uri-type="nodes"
                    data-check-target="[% c.uri_for_action('/api/check_existing_uri') | html %]"
+                   data-uri-builder="[% c.uri_for_action('/api/get_generic_uri') | html %]"
                    id="create_node"
-                   pattern="[a-z0-9][a-z0-9-]*[a-z0-9]" required/>
+                   pattern="[a-z0-9][a-z0-9\-]*[a-z0-9]" required/>
             <small>[% loc('only lowercase ASCII and hyphens') %]</small>
 
           </div>
           <div class="col-sm-3">
             [% INCLUDE 'include/uri-checker.tt' %]
-          </div>
-        </div>
-        <div class="form-group">
-          <label class="col-sm-2 control-label" for="canonical_title">
-            [% loc('Title') %]
-          </label>
-          <div class="col-sm-10">
-            <input type="text" name="canonical_title" class="form-control"
-                   id="canonical_title">
           </div>
         </div>
         <div class="form-group">

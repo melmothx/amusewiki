@@ -15,6 +15,35 @@
 
 <div>
   <form action="[% c.uri_for_action('/aggregation/edit_series') %]" method="POST" class="form-horizontal">
+    <div class="form-group">
+      <label class="col-sm-2 control-label" for="aggregation_series_name">[% loc('Name') %]</label>
+      <div class="col-sm-10">
+        <input type="text" class="form-control uri-maker"
+               id="aggregation_series_name" name="aggregation_series_name"
+               value="[% series.aggregation_series_name | html %]"
+               required/>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="col-sm-2 control-label" for="publication_place">[% loc('Publication Place') %]</label>
+      <div class="col-sm-10">
+        <input type="text" class="form-control uri-maker"
+               id="publication_place"
+               name="publication_place"
+               value="[% series.publication_place | html %]"
+        />
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="col-sm-2 control-label" for="publisher">[% loc('Publisher') %]</label>
+      <div class="col-sm-10">
+        <input type="text" class="form-control uri-maker"
+               id="publisher"
+               name="publisher"
+               value="[% series.publisher | html %]"
+        />
+      </div>
+    </div>
     [% IF series.aggregation_series_uri %]
       <input type="hidden" name="aggregation_series_uri" value="[% series.aggregation_series_uri | html %]" />
       <input type="hidden" name="is_update" value="1" />
@@ -27,8 +56,9 @@
                id="aggregation_series_uri"
                data-uri-type="aggregation_series"
                data-check-target="[% c.uri_for_action('/api/check_existing_uri') | html %]"
+               data-uri-builder="[% c.uri_for_action('/api/get_generic_uri') | html %]"
                name="aggregation_series_uri"
-               pattern="[0-9a-z-]{3,}" required>
+               pattern="[0-9a-z\-]{3,}" required>
         <small>
           [% loc('Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase characters and digits, optionally separated by a hyphen, e.g. [_1]', 'my-uri-1') %]
         </small>
@@ -38,32 +68,6 @@
       </div>
     </div>
     [% END %]
-    <div class="form-group">
-      <label class="col-sm-2 control-label" for="aggregation_series_name">[% loc('Name') %]</label>
-      <div class="col-sm-10">
-        <input type="text" class="form-control" id="aggregation_series_name" name="aggregation_series_name"
-               value="[% series.aggregation_series_name | html %]"
-               required/>
-      </div>
-    </div>
-    <div class="form-group">
-      <label class="col-sm-2 control-label" for="publication_place">[% loc('Publication Place') %]</label>
-      <div class="col-sm-10">
-        <input type="text" class="form-control" id="publication_place"
-               name="publication_place"
-               value="[% series.publication_place | html %]"
-        />
-      </div>
-    </div>
-    <div class="form-group">
-      <label class="col-sm-2 control-label" for="publisher">[% loc('Publisher') %]</label>
-      <div class="col-sm-10">
-        <input type="text" class="form-control" id="publisher"
-               name="publisher"
-               value="[% series.publisher | html %]"
-        />
-      </div>
-    </div>
     <div class="form-group">
       <label class="col-sm-2 control-label" for="comment_muse">[% loc('Description') %]</label>
       <div class="col-sm-10">

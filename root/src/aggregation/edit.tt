@@ -36,7 +36,7 @@
     <div class="form-group periodical">
       <label class="col-sm-2 control-label" for="issue">[% loc('Issue') %]</label>
       <div class="col-sm-10">
-        <input type="text" class="form-control" id="issue"
+        <input type="text" class="form-control uri-maker" id="issue"
                name="issue"
                value="[% aggregation.issue | html %]"
         />
@@ -54,8 +54,9 @@
                id="aggregation_uri"
                data-uri-type="aggregation"
                data-check-target="[% c.uri_for_action('/api/check_existing_uri') | html %]"
+               data-uri-builder="[% c.uri_for_action('/api/get_generic_uri') | html %]"
                name="aggregation_uri"
-               pattern="[0-9a-z-]{3,}" required>
+               pattern="[0-9a-z\-]{3,}" required>
         <small>
           [% loc('Unique identifier. This cannot be changed later. Minimum 4 ASCII lowercase characters and digits, optionally separated by a hyphen, e.g. [_1]', 'my-uri-1') %]
         </small>
@@ -68,7 +69,7 @@
     <div class="form-group anthology">
       <label class="col-sm-2 control-label" for="aggregation_name">[% loc('Anthology Name') %]</label>
       <div class="col-sm-10">
-        <input type="text" class="form-control" id="aggregation_name" name="aggregation_name"
+        <input type="text" class="form-control uri-maker" id="aggregation_name" name="aggregation_name"
                value="[% aggregation.aggregation_name | html %]"
                required/>
       </div>
@@ -76,7 +77,7 @@
     <div class="form-group">
       <label class="col-sm-2 control-label" for="publication_place">[% loc('Publication Place') %]</label>
       <div class="col-sm-10">
-        <input type="text" class="form-control" id="publication_place"
+        <input type="text" class="form-control uri-maker" id="publication_place"
                name="publication_place"
                value="[% aggregation.publication_place | html %]"
         />
@@ -85,7 +86,7 @@
     <div class="form-group">
       <label class="col-sm-2 control-label" for="publication_date">[% loc('Publication Date') %]</label>
       <div class="col-sm-10">
-        <input type="text" class="form-control" id="publication_date"
+        <input type="text" class="form-control uri-maker" id="publication_date"
                name="publication_date"
                value="[% aggregation.publication_date | html %]"
         />
@@ -94,21 +95,21 @@
     <div class="form-group">
       <label class="col-sm-2 control-label" for="publication_date_year">[% loc('Year') %]</label>
       <div class="col-sm-2">
-        <input type="number" step="1" class="form-control" id="publication_date_year"
+        <input type="number" step="1" class="form-control uri-maker" id="publication_date_year"
                name="publication_date_year"
                value="[% aggregation.publication_date_year | html %]"
         />
       </div>
       <label class="col-sm-2 control-label" for="publication_date_month">[% loc('Month') %]</label>
       <div class="col-sm-2">
-        <input type="number" step="1" min="0" max="12" class="form-control" id="publication_date_month"
+        <input type="number" step="1" min="0" max="12" class="form-control uri-maker" id="publication_date_month"
                name="publication_date_month"
                value="[% aggregation.publication_date_month | html %]"
         />
       </div>
       <label class="col-sm-2 control-label" for="publication_date_day">[% loc('Day') %]</label>
       <div class="col-sm-2">
-        <input type="number" step="1" min="0" max="31" class="form-control" id="publication_date_day"
+        <input type="number" step="1" min="0" max="31" class="form-control uri-maker" id="publication_date_day"
                name="publication_date_day"
                value="[% aggregation.publication_date_day | html %]"
         />
