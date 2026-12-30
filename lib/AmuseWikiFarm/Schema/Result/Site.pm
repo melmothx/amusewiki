@@ -1976,7 +1976,7 @@ sub generate_spreadsheet_catalog {
                               always_quote => 1,
                              }) or die Text::CSV->error_diag;
     my $fh = $file->filehandle('>', ':encoding(utf-8)');
-    my $spec = $self->spreadsheet_catalog_specification({include_files => 1});
+    my $spec = $self->spreadsheet_catalog_specification({ include_files => $opts->{empty} ? 0 : 1 });
     my @headers = map { $_->{name} } @$spec;
     $csv->say($fh, \@headers);
     unless ($opts->{empty}) {
