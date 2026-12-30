@@ -298,8 +298,9 @@ sub annotate {
 
 sub html_form_name {
     my $self = shift;
-    return join('-', annotation => $self->annotation_type,
+    return join('-',
                 $self->annotation_name, # checked when creating it, ascii no space
+                annotation => $self->annotation_type,
                 $self->annotation_id);
 }
 

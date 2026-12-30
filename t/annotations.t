@@ -459,7 +459,7 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
         }
         like $content, qr{\Qname="$i->{name}"\E}, "Found $i->{name} in the page";
         $submit{$i->{name}} = $i->{name};
-        if ($i->{name} =~ m/^annotation-file-/) {
+        if ($i->{name} =~ m/-annotation-file-/) {
             $submit{$i->{name}} = 't/files/shot.pdf';
         }
     }
@@ -480,7 +480,7 @@ ok path($site->repo_root, 'annotations', '.gitignore')->exists;
             }
             if ($m and $m eq 'get_annotation_value') {
                 my $val = $title->$m(@{$i->{args}});
-                if ($h =~ m/^annotation-file/) {
+                if ($h =~ m/-annotation-file-/) {
                     my $path = path($site->repo_root, $val);
                     ok $root->get_ok($val, "$val accessible from the web");
                 }
