@@ -815,6 +815,7 @@ CREATE TABLE annotation (
     annotation_name VARCHAR(255) NOT NULL,
     annotation_type VARCHAR(32) NOT NULL,
     oai_pmh_field VARCHAR(64),
+    description TEXT,
     label VARCHAR(255) NOT NULL DEFAULT '',
     priority INTEGER NOT NULL DEFAULT 0,
     active INTEGER(1) NOT NULL DEFAULT 1,

@@ -69,6 +69,11 @@ __PACKAGE__->table("annotation");
   is_nullable: 1
   size: 64
 
+=head2 description
+
+  data_type: 'text'
+  is_nullable: 1
+
 =head2 label
 
   data_type: 'varchar'
@@ -109,6 +114,8 @@ __PACKAGE__->add_columns(
   { data_type => "varchar", is_nullable => 0, size => 32 },
   "oai_pmh_field",
   { data_type => "varchar", is_nullable => 1, size => 64 },
+  "description",
+  { data_type => "text", is_nullable => 1 },
   "label",
   { data_type => "varchar", default_value => "", is_nullable => 0, size => 255 },
   "priority",
@@ -198,8 +205,8 @@ __PACKAGE__->has_many(
 );
 
 
-# Created by DBIx::Class::Schema::Loader v0.07053 @ 2026-11-16 15:52:15
-# DO NOT MODIFY THIS OR ANYTHING ABOVE! md5sum:Nfa2JPzFD3ZOlO1hdF5qEQ
+# Created by DBIx::Class::Schema::Loader v0.07053 @ 2026-12-30 14:58:32
+# DO NOT MODIFY THIS OR ANYTHING ABOVE! md5sum:gZQhno9jKgL/MTZoUa+9Xg
 
 use Path::Tiny ();
 use AmuseWikiFarm::Utils::Paths ();
