@@ -116,7 +116,11 @@
           <td>-</td>
           <td>[% loc('No') %]</td>
           <td>[% builtindir.oai_pmh_field_desc %]</td>
-          <td></td>
+          <td>
+            <div style="max-height: 100px; overflow-y: scroll">
+              [% loc(builtindir.help || builtindir.description) %]
+            </div>
+          </td>
         </tr>
       [% END %]
 
@@ -179,6 +183,8 @@
             </select>
           </td>
           <td>
+            <textarea class="form-control"
+                      name="annotation-description-[% ann.annotation_id %]">[% ann.description | html %]</textarea>
           </td>
         </tr>
       [% END %]

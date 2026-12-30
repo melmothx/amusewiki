@@ -203,6 +203,11 @@
                 name="[% anno_name %]"
                 class="form-control">[% processed_params.$anno_name | html %]</textarea>
           [% END %]
+          [% IF annotation.description %]
+            <p class="help-block">
+              [% annotation.description %]
+            </p>
+          [% END %]
         </div>
       </div>
     [% END %]

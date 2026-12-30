@@ -5641,7 +5641,9 @@ sub edit_annotations_from_params {
             my $passed_type = $params{"annotation-annotation_type-$id"};
             if (my $type = $valid_types{$passed_type}) {
                 my %orig = $ann->get_columns;
-                foreach my $col (qw/annotation_type oai_pmh_field label priority active private/) {
+                foreach my $col (qw/annotation_type oai_pmh_field label priority
+                                    description
+                                    active private/) {
                     $ann->$col($params{join('-', annotation => $col, $id)}
                                //
                                ($numeric{$col} ? 0 : '' ));
