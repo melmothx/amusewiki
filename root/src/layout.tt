@@ -538,15 +538,15 @@
                   </a>
                 </li>
                 <li>
-                  <a href="[% c.uri_for_action('/settings/formats') %]">
-                    <span class="fa fa-book fa-fw" aria-hidden="true"></span>
-                    [% loc('Custom formats') %]
-                  </a>
-                </li>
-                <li>
                   <a href="[% c.uri_for_action('/settings/categories') %]">
                     <span class="fa fa-cogs fa-fw" aria-hidden="true"></span>
                     [% loc('Metadata definitions') %]
+                  </a>
+                </li>
+                <li>
+                  <a href="[% c.uri_for_action('/settings/formats') %]">
+                    <span class="fa fa-book fa-fw" aria-hidden="true"></span>
+                    [% loc('Custom formats') %]
                   </a>
                 </li>
                 <li>
@@ -570,7 +570,7 @@
                 <li>
                   <a href="[% c.uri_for_action('/federation/show') %]">
                     <i class="fa fa-handshake-o fa-fw"></i>
-                    [% loc('Federation') %] [EXP]
+                    [% loc('Federation') %]
                   </a>
                 </li>
                 <li>
