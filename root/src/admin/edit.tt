@@ -373,8 +373,9 @@ kpsewhich mylogo.pdf
         <input type="text"
                id="home_page"
                name="home_page"
-               pattern="/[a-z][a-z0-9/-]*"
+               pattern="/[a-z][a-z0-9\/\-]*"
                value="[% esite.home_page | html %]"
+               placeholder="/test/url"
                class="form-control" />
       </div>
     </div>

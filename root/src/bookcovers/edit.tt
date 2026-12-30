@@ -228,7 +228,7 @@
                  id="[% token.token_name | html %]"
                  class="form-control"
                  type="text"
-                 pattern="[0-9-]+"
+                 pattern="[0-9\-]+"
                  value="[% token.token_value_for_form | html %]" />
           [% IF token.token_value %]
             <a href="[% c.uri_for_action('/bookcovers/attached', [ bookcover.bookcover_id, token.token_value ]) %]">

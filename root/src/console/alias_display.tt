@@ -44,7 +44,7 @@ Text...
         <i class="fa fa-arrow-right"></i>
       </div>
       <div class="form-group">
-        <input class="form-control ajax-check-uri" type="text" name="rename_to" id="rename_to" pattern="[a-z0-9-]+"
+        <input class="form-control ajax-check-uri" type="text" name="rename_to" id="rename_to" pattern="[a-z0-9\-]+"
                onCopy="return false"
                onDrag="return false"
                onDrop="return false"
