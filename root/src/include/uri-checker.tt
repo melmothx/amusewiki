@@ -60,7 +60,8 @@
          var data = {};
          el.closest('form').find('.uri-maker').each(function() {
              const elx = $(this);
-             data[elx.attr('name')] = elx.val();
+             const attr_name = elx.data('uri-maker-key') || elx.attr('name');
+             data[attr_name] = elx.val();
          });
          console.log("Sending data to build the uri");
          console.log(data);
