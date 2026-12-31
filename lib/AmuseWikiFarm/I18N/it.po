@@ -1400,7 +1400,7 @@ msgid ""
 msgstr ""
 "Se per caso esite un altro testo con lo stesso autore e lo stesso titolo, "
 "scegli tu stesso un URI usando il campo più in basso, inserendo autore, "
-"titolo e un numero, ad esempio “autore-titlo-1”"
+"titolo e un numero, ad esempio “autore-titolo-1”"
 
 msgid ""
 "If it was not your intention, please just ignore this mail and\n"
