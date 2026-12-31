@@ -1942,15 +1942,16 @@ sub get_spreadsheet_catalog_records {
     my ($self, $spec) = @_;
     $spec ||= $self->spreadsheet_catalog_specification;
     my @rows;
-    foreach my $title ($self->titles->texts_only
-                       ->search(undef,
-                                {
-                                 prefetch => [
-                                              { title_categories => 'category' },
-                                              'title_annotations',
-                                              'muse_headers',
-                                             ],
-                                })->all) {
+    my $rs = $self->titles->texts_only
+      ->search(undef,
+               {
+                prefetch => [
+                             { title_categories => 'category' },
+                             { title_annotations => 'annotation' },
+                             qw/muse_headers/,
+                            ],
+               });
+    while (my $title = $rs->next) {
         my %row;
         my $headers = $title->raw_headers;
         foreach my $el (@$spec) {

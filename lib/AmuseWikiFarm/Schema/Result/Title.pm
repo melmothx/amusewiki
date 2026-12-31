@@ -824,8 +824,11 @@ sub category_listing {
 sub raw_category_listing {
     my ($self, $type, $separator) = @_;
     my @cats;
-    foreach my $cat ($self->categories->by_type($type)->all) {
-        push @cats, decode_entities($cat->name);
+    # we do this because if prefetched we save a query
+    foreach my $cat ($self->categories->all) {
+        if ($cat->type eq $type) {
+            push @cats, decode_entities($cat->name);
+        }
     }
     if (@cats) {
         if ($separator) {
@@ -845,12 +848,20 @@ sub get_annotation_value {
     my ($self, $annotation_id) = @_;
     return '' unless $annotation_id;
     my $val = '';
-    # same as above
-    if (my $ta = $self->title_annotations->search({ annotation_id => $annotation_id })->first) {
-        my $values = $ta->annotation->values_for_object($self, sub {
-                                                            $self->site->canonical_url . $_[0],
-                                                        });
-        return $values->{url} // $values->{value} // '';
+    # same as above, optimization
+    foreach my $ta ($self->title_annotations->all) {
+        if ($ta->annotation_id == $annotation_id) {
+            if ($ta->annotation->annotation_type eq 'file') {
+                my $values = $ta->annotation->values_for_object($self, sub {
+                                                                    $self->site->canonical_url . $_[0],
+                                                                });
+                $val = $values->{url} // $values->{value} // '';
+            }
+            else {
+                $val = $ta->annotation_value;
+            }
+            last;
+        }
     }
     return $val;
 }
