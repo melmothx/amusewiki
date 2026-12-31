@@ -224,6 +224,11 @@
           <option value="[% node.value %]"[% IF node.checked %] selected="selected"[% END %]>[% node.title %]</option>
         [% END %]
       </select>
+      <div>
+        <a href="[% c.uri_for_action('/nodes/node_root') | html %]">
+          <small>[% loc('Missing? Create one') %]</small>
+        </a>
+      </div>
       </div>
     </div>
   [% END %]
@@ -237,6 +242,11 @@
           <option value="[% agg.value | html %]"[% IF agg.checked %] selected="selected"[% END %]>[% agg.title | html %]</option>
         [% END %]
       </select>
+      <div>
+        <a href="[% c.uri_for_action('/aggregation/edit') | html %]">
+          <small>[% loc('Missing? Create one') %]</small>
+        </a>
+      </div>
       </div>
     </div>
   [% END %]
