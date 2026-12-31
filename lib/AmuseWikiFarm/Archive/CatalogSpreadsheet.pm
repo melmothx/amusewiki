@@ -40,6 +40,7 @@ sub get_records {
     my $site_specification = $self->site->spreadsheet_catalog_specification;
     unless ($specification) {
         $specification = $self->site->spreadsheet_catalog_specification;
+        # if coming from user input, it's already set.
         $_->{column} = $_->{name} for @$specification;
     }
     my %map;

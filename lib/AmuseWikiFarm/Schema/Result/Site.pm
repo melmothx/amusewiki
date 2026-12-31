@@ -1897,13 +1897,14 @@ sub spreadsheet_catalog_specification {
         if ($thing->{is_category}) {
             my $cct = $thing->{data};
             if ($cct->active) {
+                my $separator = $cct->generate_index ? ';' : '';
                 push @list, {
                              name => $cct->header,
                              label => $cct->generate_index ? $lh->loc($cct->name_plural) : $lh->loc($cct->name_singular),
                              help => $cct->description || '',
-                             separator => $cct->generate_index ? ';' : '',
+                             separator => $separator,
                              method => 'raw_category_listing',
-                             args => [ $cct->category_type ],
+                             args => [ $cct->category_type, $separator ],
                              priority => $cct->priority,
                             };
             }

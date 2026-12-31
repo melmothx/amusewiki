@@ -822,13 +822,19 @@ sub category_listing {
 }
 
 sub raw_category_listing {
-    my ($self, $type) = @_;
+    my ($self, $type, $separator) = @_;
     my @cats;
     foreach my $cat ($self->categories->by_type($type)->all) {
         push @cats, decode_entities($cat->name);
     }
     if (@cats) {
-        return join('; ', @cats) . ";";
+        if ($separator) {
+            return join("$separator ", @cats) . $separator;
+        }
+        else {
+            # it's not supposed to be multiple
+            return join(" ", @cats);
+        }
     }
     else {
         return '';
