@@ -203,6 +203,7 @@ sub newtext :Chained('root') :PathPart('new') :Args(0) {
         }
     }
     else {
+        $c->stash(processed_params => { %{ $c->request->query_params } });
         log_debug { "Nothing to do, rendering form" };
     }
     if ($site->nodes->count) {
